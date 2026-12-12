@@ -1,0 +1,65 @@
+items,size,count,support
+"[""genre:Drama"", ""keyword:independent film""]",2,222,0.0462211118051218
+"[""genre:Drama"", ""keyword:woman director""]",2,198,0.04122423485321674
+"[""genre:Comedy"", ""keyword:duringcreditsstinger""]",2,191,0.0397668124089111
+"[""genre:Comedy"", ""keyword:independent film""]",2,154,0.03206329377472413
+"[""genre:Comedy"", ""keyword:woman director""]",2,137,0.028523839267124713
+"[""genre:Science Fiction"", ""keyword:dystopia""]",2,122,0.02540079117218405
+"[""genre:Thriller"", ""keyword:murder""]",2,120,0.024984384759525295
+"[""genre:Drama"", ""keyword:based on novel""]",2,118,0.024567978346866543
+"[""genre:Romance"", ""keyword:woman director""]",2,105,0.021861336664584636
+"[""genre:Drama"", ""keyword:biography""]",2,97,0.020195711013949614
+"[""genre:Action"", ""keyword:dystopia""]",2,93,0.019362898188632106
+"[""genre:Drama"", ""keyword:murder""]",2,92,0.01915469498230273
+"[""genre:Crime"", ""keyword:murder""]",2,89,0.018530085363314595
+"[""genre:Comedy"", ""genre:Drama"", ""keyword:independent film""]",3,89,0.018530085363314595
+"[""genre:Action"", ""genre:Science Fiction"", ""keyword:dystopia""]",3,87,0.01811367895065584
+"[""genre:Comedy"", ""keyword:aftercreditsstinger""]",2,86,0.017905475744326462
+"[""genre:Thriller"", ""keyword:violence""]",2,86,0.017905475744326462
+"[""genre:Drama"", ""keyword:sport""]",2,84,0.017489069331667707
+"[""genre:Action"", ""keyword:duringcreditsstinger""]",2,82,0.01707266291900895
+"[""genre:Adventure"", ""keyword:duringcreditsstinger""]",2,76,0.015823443681032688
+"[""genre:Drama"", ""genre:Romance"", ""keyword:woman director""]",3,76,0.015823443681032688
+"[""genre:Family"", ""keyword:duringcreditsstinger""]",2,74,0.015407037268373933
+"[""genre:Science Fiction"", ""keyword:alien""]",2,72,0.014990630855715179
+"[""genre:Drama"", ""keyword:sex""]",2,71,0.014782427649385801
+"[""genre:Thriller"", ""keyword:suspense""]",2,71,0.014782427649385801
+"[""genre:Action"", ""keyword:violence""]",2,70,0.014574224443056423
+"[""genre:Thriller"", ""keyword:revenge""]",2,70,0.014574224443056423
+"[""genre:Drama"", ""keyword:love""]",2,69,0.014366021236727046
+"[""genre:Romance"", ""keyword:independent film""]",2,69,0.014366021236727046
+"[""genre:Thriller"", ""keyword:dystopia""]",2,69,0.014366021236727046
+"[""genre:Comedy"", ""genre:Romance"", ""keyword:woman director""]",3,66,0.013741411617738912
+"[""genre:Drama"", ""keyword:duringcreditsstinger""]",2,65,0.013533208411409536
+"[""genre:Adventure"", ""keyword:aftercreditsstinger""]",2,62,0.012908598792421403
+"[""genre:Comedy"", ""genre:Drama"", ""keyword:woman director""]",3,62,0.012908598792421403
+"[""genre:Crime"", ""genre:Thriller"", ""keyword:murder""]",3,62,0.012908598792421403
+"[""genre:Science Fiction"", ""genre:Thriller"", ""keyword:dystopia""]",3,62,0.012908598792421403
+"[""genre:Thriller"", ""keyword:independent film""]",2,61,0.012700395586092025
+"[""genre:Action"", ""keyword:superhero""]",2,60,0.012492192379762648
+"[""genre:Drama"", ""keyword:friendship""]",2,60,0.012492192379762648
+"[""genre:Drama"", ""keyword:musical""]",2,60,0.012492192379762648
+"[""genre:Action"", ""keyword:revenge""]",2,59,0.012283989173433272
+"[""genre:Drama"", ""keyword:violence""]",2,59,0.012283989173433272
+"[""genre:Comedy"", ""keyword:friendship""]",2,58,0.012075785967103894
+"[""genre:Action"", ""keyword:aftercreditsstinger""]",2,57,0.011867582760774516
+"[""genre:Crime"", ""genre:Drama"", ""keyword:murder""]",3,57,0.011867582760774516
+"[""genre:Adventure"", ""keyword:3d""]",2,56,0.011659379554445138
+"[""genre:Comedy"", ""genre:Family"", ""keyword:duringcreditsstinger""]",3,56,0.011659379554445138
+"[""genre:Mystery"", ""keyword:murder""]",2,55,0.01145117634811576
+"[""genre:Drama"", ""genre:Thriller"", ""keyword:murder""]",3,55,0.01145117634811576
+"[""genre:Drama"", ""keyword:suspense""]",2,54,0.011242973141786383
+"[""genre:Drama"", ""keyword:teenager""]",2,54,0.011242973141786383
+"[""genre:Action"", ""genre:Thriller"", ""keyword:dystopia""]",3,54,0.011242973141786383
+"[""genre:Comedy"", ""keyword:sex""]",2,53,0.011034769935457007
+"[""genre:Romance"", ""keyword:love""]",2,53,0.011034769935457007
+"[""genre:Comedy"", ""keyword:sport""]",2,52,0.010826566729127629
+"[""genre:Horror"", ""keyword:murder""]",2,52,0.010826566729127629
+"[""genre:Thriller"", ""keyword:based on novel""]",2,52,0.010826566729127629
+"[""genre:Comedy"", ""keyword:musical""]",2,51,0.010618363522798251
+"[""genre:Drama"", ""keyword:world war ii""]",2,51,0.010618363522798251
+"[""genre:Comedy"", ""keyword:high school""]",2,50,0.010410160316468874
+"[""genre:Music"", ""keyword:musical""]",2,50,0.010410160316468874
+"[""genre:Action"", ""keyword:sequel""]",2,49,0.010201957110139496
+"[""genre:Crime"", ""keyword:police""]",2,49,0.010201957110139496
+"[""genre:Crime"", ""keyword:violence""]",2,49,0.010201957110139496

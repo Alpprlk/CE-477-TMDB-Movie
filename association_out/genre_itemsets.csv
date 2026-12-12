@@ -1,0 +1,50 @@
+items,size,count,support
+"[""genre:Drama""]",1,2297,0.47824276493858003
+"[""genre:Comedy""]",1,1722,0.35852592129918803
+"[""genre:Thriller""]",1,1274,0.2652508848636269
+"[""genre:Action""]",1,1154,0.2402665001041016
+"[""genre:Romance""]",1,894,0.18613366645846346
+"[""genre:Adventure""]",1,790,0.1644805330002082
+"[""genre:Crime""]",1,696,0.14490943160524672
+"[""genre:Drama"", ""genre:Romance""]",2,603,0.12554653341661462
+"[""genre:Comedy"", ""genre:Drama""]",2,576,0.11992504684572143
+"[""genre:Drama"", ""genre:Thriller""]",2,554,0.11534457630647511
+"[""genre:Action"", ""genre:Thriller""]",2,547,0.11388715386216948
+"[""genre:Science Fiction""]",1,535,0.11138871538621695
+"[""genre:Horror""]",1,519,0.1080574640849469
+"[""genre:Family""]",1,513,0.10680824484697064
+"[""genre:Comedy"", ""genre:Romance""]",2,484,0.10077035186341869
+"[""genre:Action"", ""genre:Adventure""]",2,465,0.09681449094316052
+"[""genre:Fantasy""]",1,424,0.08827815948365605
+"[""genre:Crime"", ""genre:Thriller""]",2,414,0.08619612742036227
+"[""genre:Crime"", ""genre:Drama""]",2,381,0.07932542161149282
+"[""genre:Mystery""]",1,348,0.07245471580262336
+"[""genre:Action"", ""genre:Drama""]",2,339,0.07058088694565896
+"[""genre:Comedy"", ""genre:Family""]",2,299,0.06225275869248387
+"[""genre:Horror"", ""genre:Thriller""]",2,291,0.060587133041848845
+"[""genre:Action"", ""genre:Science Fiction""]",2,277,0.05767228815323756
+"[""genre:Action"", ""genre:Crime""]",2,276,0.05746408494690818
+"[""genre:Action"", ""genre:Comedy""]",2,258,0.05371642723297939
+"[""genre:Mystery"", ""genre:Thriller""]",2,242,0.050385175931709346
+"[""genre:Comedy"", ""genre:Drama"", ""genre:Romance""]",3,235,0.048927753487403705
+"[""genre:Animation""]",1,234,0.04871955028107433
+"[""genre:Crime"", ""genre:Drama"", ""genre:Thriller""]",3,227,0.04726212783676868
+"[""genre:Adventure"", ""genre:Comedy""]",2,223,0.04642931501145118
+"[""genre:Adventure"", ""genre:Family""]",2,211,0.043930876535498646
+"[""genre:Science Fiction"", ""genre:Thriller""]",2,211,0.043930876535498646
+"[""genre:Adventure"", ""genre:Science Fiction""]",2,205,0.04268165729752238
+"[""genre:Adventure"", ""genre:Thriller""]",2,203,0.042265250884863624
+"[""genre:History""]",1,197,0.041016031646887365
+"[""genre:Animation"", ""genre:Family""]",2,195,0.04059962523422861
+"[""genre:Adventure"", ""genre:Fantasy""]",2,190,0.03955860920258172
+"[""genre:Music""]",1,185,0.03851759317093483
+"[""genre:Adventure"", ""genre:Drama""]",2,183,0.038101186758276076
+"[""genre:Action"", ""genre:Crime"", ""genre:Thriller""]",3,183,0.038101186758276076
+"[""genre:Action"", ""genre:Adventure"", ""genre:Thriller""]",3,182,0.0378929835519467
+"[""genre:Comedy"", ""genre:Crime""]",2,180,0.037476577139287946
+"[""genre:Drama"", ""genre:History""]",2,175,0.03643556110764106
+"[""genre:Drama"", ""genre:Mystery""]",2,175,0.03643556110764106
+"[""genre:Action"", ""genre:Drama"", ""genre:Thriller""]",3,169,0.035186341869664794
+"[""genre:Comedy"", ""genre:Fantasy""]",2,166,0.03456173225067666
+"[""genre:Family"", ""genre:Fantasy""]",2,149,0.031022277743077243
+"[""genre:Action"", ""genre:Adventure"", ""genre:Science Fiction""]",3,148,0.030814074536747865

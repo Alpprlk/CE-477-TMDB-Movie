@@ -1,0 +1,47 @@
+{
+  "dataset": "data/tmdb_5000_movies.csv",
+  "algorithm": "mlxtend Apriori",
+  "transactions": 4803,
+  "movies_without_genres": 28,
+  "movies_without_keywords": 412,
+  "movies_without_genres_or_keywords": 26,
+  "malformed_genre_rows": 0,
+  "malformed_keyword_rows": 2,
+  "max_itemset_size": 3,
+  "min_confidence": 0.4,
+  "lift_filter": "> 1",
+  "cross_type_scope": "Mixed genre-keyword itemsets and all directional splits.",
+  "highlight_selection": "Ranked by leverage. Highlights have one consequent item, one rule per union, and no nested antecedents for the same consequent. Added conditions must improve confidence.",
+  "analyses": {
+    "genre": {
+      "min_support": 0.03,
+      "min_cooccurrence_count": 145,
+      "frequent_itemsets": 49,
+      "itemsets_size_1": 15,
+      "itemsets_size_2": 28,
+      "itemsets_size_3": 6,
+      "positive_rules": 28,
+      "highlighted_rules": 6
+    },
+    "keyword": {
+      "min_support": 0.005,
+      "min_cooccurrence_count": 25,
+      "frequent_itemsets": 200,
+      "itemsets_size_1": 190,
+      "itemsets_size_2": 10,
+      "itemsets_size_3": 0,
+      "positive_rules": 6,
+      "highlighted_rules": 5
+    },
+    "genre_keyword": {
+      "min_support": 0.01,
+      "min_cooccurrence_count": 49,
+      "frequent_itemsets": 64,
+      "itemsets_size_1": 0,
+      "itemsets_size_2": 53,
+      "itemsets_size_3": 11,
+      "positive_rules": 58,
+      "highlighted_rules": 6
+    }
+  }
+}

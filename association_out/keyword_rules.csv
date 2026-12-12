@@ -1,0 +1,7 @@
+antecedent,consequent,direction,antecedent_count,consequent_count,cooccurrence_count,support,confidence,lift,leverage,conviction,highlight_rank
+"[""keyword:aftercreditsstinger""]","[""keyword:duringcreditsstinger""]",keyword -> keyword,170,307,69,0.014366021236727046,0.40588235294117647,6.350009580379383,0.012103659100909804,1.575582917442275,1
+"[""keyword:based on comic book""]","[""keyword:superhero""]",keyword -> keyword,52,69,32,0.006662502602540079,0.6153846153846154,42.836120401337794,0.006506967914988589,2.56264834478451,2
+"[""keyword:superhero""]","[""keyword:based on comic book""]",keyword -> keyword,69,52,32,0.006662502602540079,0.463768115942029,42.836120401337794,0.006506967914988589,1.8446747809646,
+"[""keyword:nudity""]","[""keyword:sex""]",keyword -> keyword,71,111,31,0.0064542993962107015,0.43661971830985913,18.89265321659688,0.00611266927564401,1.7339787632729542,3
+"[""keyword:marvel comic""]","[""keyword:superhero""]",keyword -> keyword,34,69,27,0.005621486570893191,0.7941176470588235,55.27749360613811,0.005519790813647987,4.787365039707325,4
+"[""keyword:post-apocalyptic""]","[""keyword:dystopia""]",keyword -> keyword,30,139,26,0.0054132833645638145,0.8666666666666667,29.946762589928056,0.005232519806289089,7.282948157401625,5

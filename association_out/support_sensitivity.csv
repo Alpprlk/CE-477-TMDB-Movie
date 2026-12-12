@@ -1,0 +1,10 @@
+analysis,baseline,min_support,min_cooccurrence_count,frequent_itemsets,itemsets_size_1,itemsets_size_2,itemsets_size_3,positive_rules
+genre,False,0.02,97,68,17,39,12,45
+genre,True,0.03,145,49,15,28,6,28
+genre,False,0.04,193,37,14,21,2,19
+keyword,False,0.004,20,275,258,16,1,15
+keyword,True,0.005,25,200,190,10,0,6
+keyword,False,0.0075,37,106,103,3,0,1
+genre_keyword,False,0.0075,37,126,0,98,28,118
+genre_keyword,True,0.01,49,64,0,53,11,58
+genre_keyword,False,0.015,73,22,0,19,3,21

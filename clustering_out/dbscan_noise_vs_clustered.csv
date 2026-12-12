@@ -1,0 +1,8 @@
+,mean_z_clustered,mean_z_noise,mean_abs_z_clustered,mean_abs_z_noise,share_noise_beyond_2sd_pct,share_clustered_beyond_2sd_pct
+log_budget,0.184,-1.255,0.655,1.457,28.362,0.966
+log_revenue,0.162,-1.104,0.667,1.36,22.983,1.717
+runtime,-0.063,0.432,0.669,1.261,18.826,2.147
+release_year,0.176,-1.202,0.561,1.571,33.007,1.002
+vote_average,-0.023,0.157,0.735,1.172,13.936,2.469
+log_vote_count,0.13,-0.888,0.707,1.345,25.428,1.288
+log_popularity,0.129,-0.88,0.701,1.356,23.716,1.789

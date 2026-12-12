@@ -1,0 +1,148 @@
+Clustering data: 3204 films x 7 features
+
+K-Means model selection
+  k    inertia  silhouette  davies_bouldin  calinski_harabasz
+ 2 16039.7183      0.2674          1.4468          1275.2891
+ 3 13782.0333      0.1949          1.5710          1004.0522
+ 4 12022.4032      0.1981          1.4511           923.2184
+ 5 11045.1618      0.1818          1.4879           824.2002
+ 6 10132.2653      0.1775          1.4369           776.1692
+ 7  9499.0317      0.1821          1.3977           725.2303
+ 8  9029.9505      0.1739          1.4069           677.4308
+ 9  8585.7848      0.1755          1.4294           643.8823
+10  8176.0557      0.1655          1.3923           618.6194
+
+K-Means (k=4) silhouette = 0.1981
+Centroids (original units)
+          budget_musd  revenue_musd  runtime_min  release_year  vote_average  vote_count  popularity
+cluster                                                                                            
+0               6.19          3.78       103.01       2002.62          5.99       65.28        5.39
+1               3.90         22.15       123.69       1971.02          7.00      233.52       13.62
+2              28.22         53.26       103.25       2005.13          5.90      400.38       18.30
+3              50.50        177.86       122.02       2005.64          6.86     1738.39       47.79
+Centroids (z-scores)
+          log_budget  log_revenue  runtime  release_year  vote_average  log_vote_count  log_popularity
+cluster                                                                                              
+0            -0.883       -1.355   -0.373         0.068        -0.374          -1.296          -1.245
+1            -1.215       -0.370    0.614        -2.324         0.799          -0.415          -0.353
+2             0.209        0.119   -0.362         0.259        -0.476          -0.041          -0.053
+3             0.628        0.791    0.534         0.298         0.632           0.981           0.947
+Profile
+          size  budget_median_musd  revenue_median_musd  runtime_mean  release_year_mean  vote_average_mean  vote_count_median  popularity_median  share_pct                            top_genres
+cluster                                                                                                                                                                                          
+0         611                 8.0                 5.53        103.01            2002.62               5.99               72.0               5.65      19.07   Drama 56%, Comedy 40%, Thriller 23%
+1         291                 4.0                24.60        123.69            1971.02               7.00              270.0              15.36       9.08    Drama 54%, Comedy 22%, Romance 21%
+2        1317                30.0                56.93        103.25            2005.13               5.90              400.0              18.66      41.10   Comedy 42%, Drama 36%, Thriller 33%
+3         985                55.0               186.05        122.02            2005.64               6.86             1698.0              45.72      30.74  Drama 46%, Action 37%, Adventure 32%
+ARI vs. 10 other seeds: min 0.9934, mean 0.9990
+
+Knee of the 14-distance curve: film #2500, distance 1.233
+
+DBSCAN parameter scan
+  min_samples  eps  n_clusters  n_noise  noise_pct  largest_cluster  silhouette_non_noise
+           7  0.6          13     2161     67.447              956                -0.112
+           7  0.7           5     1467     45.787             1707                -0.029
+           7  0.8           3      994     31.024             2199                -0.065
+           7  0.9           1      709     22.129             2495                   NaN
+           7  1.0           1      558     17.416             2646                   NaN
+           7  1.1           3      412     12.859             2778                 0.401
+           7  1.2           1      316      9.863             2888                   NaN
+           7  1.3           3      212      6.617             2983                 0.341
+           7  1.4           1      151      4.713             3053                   NaN
+           7  1.5           1      113      3.527             3091                   NaN
+           7  1.6           1       86      2.684             3118                   NaN
+           7  1.7           1       61      1.904             3143                   NaN
+           7  1.8           1       41      1.280             3163                   NaN
+           7  1.9           1       29      0.905             3175                   NaN
+           7  2.0           1       25      0.780             3179                   NaN
+          14  0.6           1     2734     85.331              470                   NaN
+          14  0.7           2     2043     63.764             1149                 0.156
+          14  0.8           1     1391     43.414             1813                   NaN
+          14  0.9           1      941     29.370             2263                   NaN
+          14  1.0           1      706     22.035             2498                   NaN
+          14  1.1           1      524     16.355             2680                   NaN
+          14  1.2           1      409     12.765             2795                   NaN
+          14  1.3           1      319      9.956             2885                   NaN
+          14  1.4           1      246      7.678             2958                   NaN
+          14  1.5           1      177      5.524             3027                   NaN
+          14  1.6           1      118      3.683             3086                   NaN
+          14  1.7           1       87      2.715             3117                   NaN
+          14  1.8           1       67      2.091             3137                   NaN
+          14  1.9           1       44      1.373             3160                   NaN
+          14  2.0           1       37      1.155             3167                   NaN
+          21  0.6           3     3001     93.664              120                 0.221
+          21  0.7           1     2336     72.909              868                   NaN
+          21  0.8           3     1664     51.935             1512                 0.024
+          21  0.9           1     1130     35.268             2074                   NaN
+          21  1.0           1      822     25.655             2382                   NaN
+          21  1.1           1      617     19.257             2587                   NaN
+          21  1.2           1      475     14.825             2729                   NaN
+          21  1.3           1      369     11.517             2835                   NaN
+          21  1.4           1      296      9.238             2908                   NaN
+          21  1.5           1      228      7.116             2976                   NaN
+          21  1.6           1      166      5.181             3038                   NaN
+          21  1.7           1      113      3.527             3091                   NaN
+          21  1.8           1       84      2.622             3120                   NaN
+          21  1.9           1       61      1.904             3143                   NaN
+          21  2.0           1       41      1.280             3163                   NaN
+
+DBSCAN eps=1.2, min_samples=14
+Sizes
+ -1     409
+ 0    2795
+Profile
+          size  budget_median_musd  revenue_median_musd  runtime_mean  release_year_mean  vote_average_mean  vote_count_median  popularity_median  share_pct                           top_genres
+cluster                                                                                                                                                                                         
+-1        409                 4.0                 7.90        119.88            1985.84               6.45               97.0                7.0      12.77    Drama 55%, Comedy 24%, Action 21%
+ 0       2795                30.0                67.63        109.50            2004.03               6.29              527.0               22.5      87.23  Drama 43%, Comedy 36%, Thriller 30%
+
+Noise vs clustered (z-scores)
+                 mean_z_clustered  mean_z_noise  mean_abs_z_clustered  mean_abs_z_noise  share_noise_beyond_2sd_pct  share_clustered_beyond_2sd_pct
+log_budget                 0.184        -1.255                 0.655             1.457                      28.362                           0.966
+log_revenue                0.162        -1.104                 0.667             1.360                      22.983                           1.717
+runtime                   -0.063         0.432                 0.669             1.261                      18.826                           2.147
+release_year               0.176        -1.202                 0.561             1.571                      33.007                           1.002
+vote_average              -0.023         0.157                 0.735             1.172                      13.936                           2.469
+log_vote_count             0.130        -0.888                 0.707             1.345                      25.428                           1.288
+log_popularity             0.129        -0.880                 0.701             1.356                      23.716                           1.789
+Most extreme attribute of noise films
+ release year        110
+log10 budget         65
+log10 revenue        65
+runtime              61
+vote average         38
+log10 popularity     36
+log10 vote count     34
+Noise films with |z|>2 in at least one attribute: 91.9%  (clustered: 10.2%)
+Most extreme noise films
+               title  release_year   budget   revenue  runtime  vote_average  vote_count  popularity most_extreme_attribute  max_abs_z
+             Carlos        2010.0 18000000    871279    338.0           6.7          50    1.138383                runtime      10.85
+          Cleopatra        1963.0 31115000  71000000    248.0           6.7         146   13.244365                runtime       6.55
+        Intolerance        1916.0   385907   8394751    197.0           7.4          60    3.232447           release year       6.49
+ Gone with the Wind        1939.0  4000000 400176459    238.0           7.7         970   48.982550                runtime       6.07
+     The Big Parade        1925.0   245000  22000000    151.0           7.0          21    0.785744           release year       5.81
+         Metropolis        1927.0 92620000    650422    153.0           8.0         657   32.351527           release year       5.66
+         Eraserhead        1977.0    10000   7000000     89.0           7.5         485   20.399578           log10 budget       5.51
+The Broadway Melody        1929.0   379000   4358000    100.0           5.0          19    0.968865           release year       5.51
+          Woodstock        1970.0   600000  34505110    225.0           7.1          66    3.409764                runtime       5.45
+      Hell's Angels        1930.0  3950000   8000000    127.0           6.1          19    8.484123           release year       5.43
+     Pink Flamingos        1972.0    12000   6000000     93.0           6.2         110    4.553644           log10 budget       5.38
+Paranormal Activity        2007.0    15000 193355800     86.0           5.9        1316   47.456823           log10 budget       5.22
+ She Done Him Wrong        1933.0   200000   2200000     66.0           5.1          27    0.622752           release year       5.20
+        42nd Street        1933.0   439000   2281000     89.0           6.1          37    1.933366           release year       5.20
+      Heaven's Gate        1980.0 44000000   3484331    219.0           6.4          55    5.380124                runtime       5.16
+
+K-Means x DBSCAN
+ dbscan   -1     0
+kmeans           
+0       181   430
+1       169   122
+2        24  1293
+3        35   950
+Noise share in each K-Means cluster (%)
+ 0    29.62
+1    58.08
+2     1.82
+3     3.55
+
+Saved results to C:\Users\alpsa\OneDrive\Desktop\Data Science\CE-477-TMDB-Movie\clustering_out and figures to C:\Users\alpsa\OneDrive\Desktop\Data Science\CE-477-TMDB-Movie\figures

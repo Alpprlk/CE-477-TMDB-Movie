@@ -1,0 +1,62 @@
+{
+  "n_films": 3204,
+  "features": [
+    "log_budget",
+    "log_revenue",
+    "runtime",
+    "release_year",
+    "vote_average",
+    "log_vote_count",
+    "log_popularity"
+  ],
+  "pca_variance_pc1_pc2": [
+    0.45591428973662423,
+    0.22260209095453115
+  ],
+  "kmeans": {
+    "k": 4,
+    "silhouette": 0.19808415252156006,
+    "inertia": 12022.403187198519,
+    "sizes": {
+      "0": 611,
+      "1": 291,
+      "2": 1317,
+      "3": 985
+    },
+    "seed_stability_ari_min": 0.9934306427027246,
+    "seed_stability_ari_mean": 0.9990010279085209
+  },
+  "dbscan": {
+    "eps": 1.2,
+    "knee_distance": 1.2333377006360047,
+    "min_samples": 14,
+    "sizes": {
+      "-1": 409,
+      "0": 2795
+    },
+    "n_noise": 409,
+    "noise_pct": 12.765293383270912,
+    "k_distance_percentiles_50_90_99": [
+      0.9033958748735236,
+      1.6157838772219901,
+      2.7242892080412715
+    ],
+    "noise_most_extreme_attribute": {
+      "release year": 110,
+      "log10 budget": 65,
+      "log10 revenue": 65,
+      "runtime": 61,
+      "vote average": 38,
+      "log10 popularity": 36,
+      "log10 vote count": 34
+    },
+    "noise_share_with_abs_z_gt_2": 91.93154034229829,
+    "clustered_share_with_abs_z_gt_2": 10.196779964221825,
+    "noise_pct_by_kmeans_cluster": {
+      "0": 29.623567921440262,
+      "1": 58.075601374570454,
+      "2": 1.8223234624145785,
+      "3": 3.5532994923857872
+    }
+  }
+}

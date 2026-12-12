@@ -1,0 +1,5 @@
+cluster,size,budget_median_musd,revenue_median_musd,runtime_mean,release_year_mean,vote_average_mean,vote_count_median,popularity_median,share_pct,top_genres
+0,611,8.0,5.53,103.01,2002.62,5.99,72.0,5.65,19.07,"Drama 56%, Comedy 40%, Thriller 23%"
+1,291,4.0,24.6,123.69,1971.02,7.0,270.0,15.36,9.08,"Drama 54%, Comedy 22%, Romance 21%"
+2,1317,30.0,56.93,103.25,2005.13,5.9,400.0,18.66,41.1,"Comedy 42%, Drama 36%, Thriller 33%"
+3,985,55.0,186.05,122.02,2005.64,6.86,1698.0,45.72,30.74,"Drama 46%, Action 37%, Adventure 32%"

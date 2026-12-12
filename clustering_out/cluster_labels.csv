@@ -1,0 +1,3205 @@
+id,title,kmeans,dbscan
+19995,Avatar,3,0
+285,Pirates of the Caribbean: At World's End,3,0
+206647,Spectre,3,0
+49026,The Dark Knight Rises,3,0
+49529,John Carter,3,0
+559,Spider-Man 3,3,0
+38757,Tangled,3,0
+99861,Avengers: Age of Ultron,3,0
+767,Harry Potter and the Half-Blood Prince,3,0
+209112,Batman v Superman: Dawn of Justice,3,0
+1452,Superman Returns,3,0
+10764,Quantum of Solace,3,0
+58,Pirates of the Caribbean: Dead Man's Chest,3,0
+57201,The Lone Ranger,3,0
+49521,Man of Steel,3,0
+2454,The Chronicles of Narnia: Prince Caspian,3,0
+24428,The Avengers,3,0
+1865,Pirates of the Caribbean: On Stranger Tides,3,0
+41154,Men in Black 3,3,0
+122917,The Hobbit: The Battle of the Five Armies,3,0
+1930,The Amazing Spider-Man,3,0
+20662,Robin Hood,3,0
+57158,The Hobbit: The Desolation of Smaug,3,0
+2268,The Golden Compass,3,0
+254,King Kong,3,-1
+597,Titanic,3,-1
+271110,Captain America: Civil War,3,0
+44833,Battleship,3,0
+135397,Jurassic World,3,0
+37724,Skyfall,3,0
+558,Spider-Man 2,3,0
+68721,Iron Man 3,3,0
+12155,Alice in Wonderland,3,0
+36668,X-Men: The Last Stand,2,-1
+62211,Monsters University,3,0
+8373,Transformers: Revenge of the Fallen,3,0
+91314,Transformers: Age of Extinction,3,0
+68728,Oz: The Great and Powerful,3,0
+102382,The Amazing Spider-Man 2,3,0
+20526,TRON: Legacy,3,0
+49013,Cars 2,3,0
+44912,Green Lantern,3,0
+10193,Toy Story 3,3,0
+534,Terminator Salvation,3,0
+168259,Furious 7,3,0
+72190,World War Z,3,0
+127585,X-Men: Days of Future Past,3,0
+54138,Star Trek Into Darkness,3,0
+81005,Jack the Giant Slayer,3,0
+64682,The Great Gatsby,3,0
+9543,Prince of Persia: The Sands of Time,3,0
+68726,Pacific Rim,3,0
+38356,Transformers: Dark of the Moon,3,0
+217,Indiana Jones and the Kingdom of the Crystal Skull,3,0
+105864,The Good Dinosaur,3,0
+62177,Brave,3,0
+188927,Star Trek Beyond,3,0
+10681,WALL·E,3,0
+5174,Rush Hour 3,2,0
+14161,2012,3,-1
+17979,A Christmas Carol,3,0
+76757,Jupiter Ascending,3,0
+258489,The Legend of Tarzan,3,0
+411,"The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",3,0
+246655,X-Men: Apocalypse,3,0
+155,The Dark Knight,3,0
+14160,Up,3,0
+15512,Monsters vs Aliens,3,0
+1726,Iron Man,3,0
+44826,Hugo,3,0
+8487,Wild Wild West,2,0
+1735,The Mummy: Tomb of the Dragon Emperor,3,0
+297761,Suicide Squad,3,0
+2698,Evan Almighty,2,0
+137113,Edge of Tomorrow,3,0
+9804,Waterworld,3,0
+14869,G.I. Joe: The Rise of Cobra,3,0
+150540,Inside Out,3,0
+278927,The Jungle Book,3,0
+10138,Iron Man 2,3,0
+58595,Snow White and the Huntsman,3,0
+102651,Maleficent,3,0
+119450,Dawn of the Planet of the Apes,3,0
+64686,47 Ronin,3,0
+100402,Captain America: The Winter Soldier,3,0
+10192,Shrek Forever After,3,0
+158852,Tomorrowland,3,0
+177572,Big Hero 6,3,0
+82690,Wreck-It Ralph,3,0
+5255,The Polar Express,3,0
+47933,Independence Day: Resurgence,3,0
+10191,How to Train Your Dragon,3,0
+296,Terminator 3: Rise of the Machines,3,0
+118340,Guardians of the Galaxy,3,-1
+157336,Interstellar,3,-1
+27205,Inception,3,0
+315011,Shin Godzilla,2,0
+49051,The Hobbit: An Unexpected Journey,3,0
+9799,The Fast and the Furious,2,0
+4922,The Curious Case of Benjamin Button,3,0
+49538,X-Men: First Class,3,-1
+131634,The Hunger Games: Mockingjay - Part 2,3,0
+27022,The Sorcerer's Apprentice,3,0
+503,Poseidon,2,0
+241259,Alice Through the Looking Glass,3,0
+810,Shrek the Third,3,0
+68735,Warcraft,3,0
+87101,Terminator Genisys,3,0
+10140,The Chronicles of Narnia: The Voyage of the Dawn Treader,3,0
+676,Pearl Harbor,3,0
+1858,Transformers,3,0
+1966,Alexander,3,-1
+675,Harry Potter and the Order of the Phoenix,3,0
+674,Harry Potter and the Goblet of Fire,3,0
+8960,Hancock,3,0
+6479,I Am Legend,3,0
+118,Charlie and the Chocolate Factory,3,0
+2062,Ratatouille,3,0
+272,Batman Begins,3,0
+10527,Madagascar: Escape 2 Africa,3,0
+18360,Night at the Museum: Battle of the Smithsonian,3,0
+2080,X-Men Origins: Wolverine,2,0
+605,The Matrix Revolutions,3,0
+109445,Frozen,3,0
+604,The Matrix Reloaded,3,0
+76338,Thor: The Dark World,3,0
+76341,Mad Max: Fury Road,3,0
+13448,Angels & Demons,3,0
+10195,Thor,3,0
+13053,Bolt,3,0
+19585,G-Force,2,0
+57165,Wrath of the Titans,2,0
+62213,Dark Shadows,3,0
+177677,Mission: Impossible - Rogue Nation,3,0
+5559,Bee Movie,2,0
+49444,Kung Fu Panda 2,3,0
+10196,The Last Airbender,2,0
+956,Mission: Impossible III,3,0
+117251,White House Down,3,0
+50321,Mars Needs Moms,2,0
+11619,Flushed Away,2,0
+266647,Pan,3,0
+82703,Mr. Peabody & Sherman,3,0
+652,Troy,3,0
+80321,Madagascar 3: Europe's Most Wanted,3,0
+36669,Die Another Day,3,0
+43074,Ghostbusters,3,0
+95,Armageddon,3,0
+608,Men in Black II,3,0
+2310,Beowulf,2,0
+140300,Kung Fu Panda 3,3,0
+56292,Mission: Impossible - Ghost Protocol,3,0
+81188,Rise of the Guardians,3,0
+7552,Fun with Dick and Jane,2,0
+616,The Last Samurai,3,0
+147441,Exodus: Gods and Kings,3,0
+13475,Star Trek,3,0
+557,Spider-Man,3,0
+82702,How to Train Your Dragon 2,3,0
+205584,Gods of Egypt,3,0
+10048,Stealth,2,0
+13183,Watchmen,3,0
+944,Lethal Weapon 4,3,0
+1927,Hulk,3,0
+72559,G.I. Joe: Retaliation,3,0
+7364,Sahara,2,0
+2114,Final Fantasy: The Spirits Within,2,0
+1771,Captain America: The First Avenger,3,0
+36643,The World Is Not Enough,3,0
+8619,Master and Commander: The Far Side of the World,3,0
+50620,The Twilight Saga: Breaking Dawn - Part 2,3,0
+65759,Happy Feet Two,2,0
+1724,The Incredible Hulk,3,0
+267935,The BFG,3,0
+281957,The Revenant,3,0
+77950,Turbo,3,0
+44896,Rango,3,0
+270946,Penguins of Madagascar,3,0
+2503,The Bourne Ultimatum,3,0
+9502,Kung Fu Panda,3,0
+102899,Ant-Man,3,0
+101299,The Hunger Games: Catching Fire,3,0
+228161,Home,3,0
+74,War of the Worlds,3,0
+8961,Bad Boys II,3,0
+417859,Puss in Boots,2,0
+27576,Salt,3,0
+86834,Noah,3,0
+17578,The Adventures of Tintin,3,0
+673,Harry Potter and the Prisoner of Azkaban,3,0
+6972,Australia,3,0
+82700,After Earth,2,0
+10567,Dinosaur,2,0
+181533,Night at the Museum: Secret of the Tomb,3,0
+38055,Megamind,3,0
+671,Harry Potter and the Philosopher's Stone,3,0
+49524,R.I.P.D.,2,0
+22,Pirates of the Caribbean: The Curse of the Black Pearl,3,0
+131631,The Hunger Games: Mockingjay - Part 1,3,0
+591,The Da Vinci Code,3,0
+172385,Rio 2,3,0
+36658,X2,3,-1
+51497,Fast Five,3,-1
+58574,Sherlock Holmes: A Game of Shadows,3,0
+18823,Clash of the Titans,3,0
+861,Total Recall,3,0
+1911,The 13th Warrior,2,0
+49040,The Bourne Legacy,3,0
+415,Batman & Robin,2,-1
+8871,How the Grinch Stole Christmas,3,0
+435,The Day After Tomorrow,3,0
+955,Mission: Impossible II,3,0
+2133,The Perfect Storm,3,0
+1979,Fantastic 4: Rise of the Silver Surfer,3,0
+87827,Life of Pi,3,0
+1250,Ghost Rider,3,0
+324668,Jason Bourne,3,0
+9471,Charlie's Angels: Full Throttle,2,0
+70981,Prometheus,3,0
+10996,Stuart Little 2,2,0
+68724,Elysium,3,0
+2789,The Chronicles of Riddick,3,0
+97020,RoboCop,3,0
+7459,Speed Racer,2,0
+42888,How Do You Know,2,0
+37834,Knight and Day,3,0
+75612,Oblivion,3,0
+1895,Star Wars: Episode III - Revenge of the Sith,3,0
+1894,Star Wars: Episode II - Attack of the Clones,3,0
+585,"Monsters, Inc.",3,0
+76170,The Wolverine,3,0
+1893,Star Wars: Episode I - The Phantom Menace,3,0
+49519,The Croods,3,0
+2395,Asterix at the Olympic Games,2,0
+12100,Windtalkers,2,0
+290595,The Huntsman: Winter's War,3,0
+98566,Teenage Mutant Ninja Turtles,3,0
+49047,Gravity,3,0
+9619,Dante's Peak,2,0
+308531,Teenage Mutant Ninja Turtles: Out of the Shadows,3,0
+166424,Fantastic Four,2,0
+1593,Night at the Museum,3,0
+254128,San Andreas,3,0
+714,Tomorrow Never Dies,3,0
+2024,The Patriot,3,0
+163,Ocean's Twelve,3,0
+787,Mr. & Mrs. Smith,3,0
+262500,Insurgent,3,0
+2567,The Aviator,3,0
+38745,Gulliver's Travels,2,0
+40805,The Green Hornet,3,0
+53182,300: Rise of an Empire,3,0
+41513,The Smurfs,2,0
+13700,Home on the Range,2,0
+262504,Allegiant,3,0
+39254,Real Steel,3,0
+77931,The Smurfs 2,2,0
+1639,Speed 2: Cruise Control,2,0
+80274,Ender's Game,3,0
+1571,Live Free or Die Hard,3,0
+120,The Lord of the Rings: The Fellowship of the Ring,3,0
+10204,Around the World in 80 Days,2,0
+8489,Ali,3,0
+2048,"I, Robot",3,0
+1495,Kingdom of Heaven,3,0
+10137,Stuart Little,2,0
+10198,The Princess and the Frog,3,0
+286217,The Martian,3,0
+1635,The Island,3,0
+24113,Town & Country,0,-1
+9679,Gone in Sixty Seconds,3,0
+98,Gladiator,3,0
+180,Minority Report,3,0
+672,Harry Potter and the Chamber of Secrets,3,0
+36557,Casino Royale,3,0
+869,Planet of the Apes,3,0
+280,Terminator 2: Judgment Day,3,0
+11322,Public Enemies,3,0
+4982,American Gangster,3,0
+36955,True Lies,3,0
+18487,The Taking of Pelham 1 2 3,3,0
+39451,Little Fockers,2,0
+27581,The Other Guys,3,0
+9268,Eraser,2,0
+68718,Django Unchained,3,0
+10545,The Hunchback of Notre Dame,3,0
+11688,The Emperor's New Groove,3,0
+76163,The Expendables 2,3,0
+2059,National Treasure,3,0
+2486,Eragon,2,0
+16523,Where the Wild Things Are,2,0
+116711,Epic,3,0
+37710,The Tourist,3,0
+9946,End of Days,2,0
+1372,Blood Diamond,3,0
+106646,The Wolf of Wall Street,3,0
+414,Batman Forever,3,0
+563,Starship Troopers,3,0
+83542,Cloud Atlas,3,0
+41216,Legend of the Guardians: The Owls of Ga'Hoole,2,0
+314,Catwoman,2,0
+184315,Hercules,3,0
+9016,Treasure Planet,3,0
+18162,Land of the Lost,2,0
+138103,The Expendables 3,3,0
+257088,Point Break,2,0
+205775,In the Heart of the Sea,3,0
+11692,The Adventures of Pluto Nash,2,0
+22972,Green Zone,3,0
+227973,The Peanuts Movie,2,0
+29193,The Spanish Prisoner,0,0
+1734,The Mummy Returns,3,0
+3131,Gangs of New York,3,0
+76758,The Flowers of War,3,0
+9408,Surf's Up,2,0
+9890,The Stepford Wives,2,0
+855,Black Hawk Down,3,0
+18,The Fifth Element,3,0
+37786,Sex and the City 2,2,0
+10501,The Road to El Dorado,3,0
+57800,Ice Age: Continental Drift,3,0
+150689,Cinderella,3,0
+7980,The Lovely Bones,3,0
+12,Finding Nemo,3,0
+122,The Lord of the Rings: The Return of the King,3,-1
+121,The Lord of the Rings: The Two Towers,3,0
+68737,Seventh Son,2,0
+1995,Lara Croft: Tomb Raider,3,0
+157353,Transcendence,3,0
+331,Jurassic Park III,2,-1
+61791,Rise of the Planet of the Apes,3,0
+8204,The Spiderwick Chronicles,2,0
+47964,A Good Day to Die Hard,3,0
+10733,The Alamo,2,0
+9806,The Incredibles,3,0
+1408,Cutthroat Island,2,0
+32657,Percy Jackson & the Olympians: The Lightning Thief,3,0
+607,Men in Black,3,0
+863,Toy Story 2,3,0
+44048,Unstoppable,3,0
+5175,Rush Hour 2,3,0
+2655,What Lies Beneath,3,0
+22794,Cloudy with a Chance of Meatballs,3,0
+8355,Ice Age: Dawn of the Dinosaurs,3,0
+116745,The Secret Life of Walter Mitty,3,0
+4327,Charlie's Angels,2,0
+1422,The Departed,3,0
+10674,Mulan,3,0
+7446,Tropic Thunder,3,0
+65754,The Girl with the Dragon Tattoo,3,0
+1572,Die Hard: With a Vengeance,3,0
+10528,Sherlock Holmes,3,0
+271969,Ben-Hur,2,0
+10865,Atlantis: The Lost Empire,3,0
+2253,Valkyrie,3,0
+10661,You Don't Mess with the Zohan,2,0
+257344,Pixels,3,0
+644,A.I. Artificial Intelligence,3,0
+10756,The Haunted Mansion,2,0
+686,Contact,3,0
+9383,Hollow Man,2,0
+179,The Interpreter,2,0
+76285,Percy Jackson: Sea of Monsters,3,0
+1996,Lara Croft Tomb Raider: The Cradle of Life,3,0
+291805,Now You See Me 2,3,0
+10003,The Saint,2,0
+1535,Spy Game,3,0
+2067,Mission to Mars,2,0
+46195,Rio,3,0
+2277,Bicentennial Man,3,0
+4477,The Devil's Own,2,0
+8665,K-19: The Widowmaker,2,0
+9387,Conan the Barbarian,1,0
+921,Cinderella Man,3,0
+49852,The Nutcracker: The Untold Story,0,0
+4464,Seabiscuit,3,0
+664,Twister,3,0
+8358,Cast Away,3,0
+9836,Happy Feet,3,0
+2502,The Bourne Supremacy,3,0
+9772,Air Force One,3,0
+161,Ocean's Eleven,3,0
+52451,The Three Musketeers,2,0
+76492,Hotel Transylvania,3,0
+4523,Enchanted,3,0
+59961,Safe House,3,0
+10481,102 Dalmatians,2,0
+59108,Tower Heist,2,0
+1581,The Holiday,3,0
+9798,Enemy of the State,3,0
+22897,It's Complicated,2,0
+298,Ocean's Thirteen,3,0
+7484,Open Season,2,0
+157350,Divergent,3,0
+853,Enemy at the Gates,3,0
+10159,The Rundown,2,0
+9593,Last Action Hero,3,0
+1904,Memoirs of a Geisha,3,0
+9615,The Fast and the Furious: Tokyo Drift,2,0
+297,Meet Joe Black,3,0
+9884,Collateral Damage,2,0
+62764,Mirror Mirror,2,0
+22538,Scott Pilgrim vs. the World,3,0
+9341,The Core,2,0
+12107,Nutty Professor II: The Klumps,2,0
+9637,Scooby-Doo,2,0
+49049,Dredd,3,0
+9339,Click,3,0
+16281,Creepshow,1,0
+39691,Cats & Dogs 2 : The Revenge of Kitty Galore,2,0
+8247,Jumper,2,0
+11253,Hellboy II: The Golden Army,3,0
+1949,Zodiac,3,0
+8452,The 6th Day,2,0
+310,Bruce Almighty,3,0
+27578,The Expendables,3,0
+954,Mission: Impossible,3,0
+70160,The Hunger Games,3,0
+45243,The Hangover Part II,3,0
+364,Batman Returns,3,0
+7518,Over the Hedge,2,0
+11544,Lilo & Stitch,3,0
+9986,Charlotte's Web,2,0
+8656,Deep Impact,3,0
+9291,The Longest Yard,3,0
+55301,Alvin and the Chipmunks: Chipwrecked,2,0
+109418,Grown Ups 2,2,0
+11665,Get Smart,2,0
+6964,Something's Gotta Give,3,0
+11324,Shutter Island,3,0
+12193,Four Christmases,2,0
+9928,Robots,2,0
+754,Face/Off,3,0
+10202,Bedtime Stories,2,0
+4147,Road to Perdition,3,0
+50546,Just Go with It,3,0
+1701,Con Air,3,0
+13027,Eagle Eye,3,0
+2289,Cold Mountain,3,0
+20504,The Book of Eli,3,0
+9574,Flubber,2,0
+11618,The Haunting,2,0
+2300,Space Jam,3,0
+10200,The Day the Earth Stood Still,2,0
+8834,Conspiracy Theory,3,0
+228150,Fury,3,0
+6068,Six Days Seven Nights,2,0
+41515,Yogi Bear,2,0
+9023,Spirit: Stallion of the Cimarron,3,0
+38317,Zookeeper,2,0
+2157,Lost in Space,2,0
+14462,The Manchurian Candidate,2,0
+159824,Hotel Transylvania 2,3,0
+49948,Fantasia 2000,2,0
+2135,The Time Machine,2,0
+9705,Swordfish,2,0
+1656,The Legend of Zorro,3,0
+12159,What Dreams May Come,3,0
+4442,The Brothers Grimm,2,0
+75,Mars Attacks!,3,0
+19959,Surrogates,2,0
+11973,Thirteen Days,3,0
+11228,Daylight,2,0
+77951,Walking With Dinosaurs,2,0
+5491,Battlefield Earth,2,-1
+10715,Looney Tunes: Back in Action,2,0
+10197,Nine,2,0
+9562,Timeline,2,0
+9922,The Postman,3,-1
+9447,Babe: Pig in the City,2,0
+274854,The Last Witch Hunter,3,0
+8870,Red Planet,2,0
+9992,Arthur and the Invisibles,2,0
+10077,A Sound of Thunder,2,0
+76649,Pompeii,2,0
+453,A Beautiful Mind,3,0
+8587,The Lion King,3,0
+72545,Journey 2: The Mysterious Island,2,0
+109451,Cloudy with a Chance of Meatballs 2,3,0
+9533,Red Dragon,3,0
+2023,Hidalgo,3,0
+71880,Jack and Jill,2,0
+584,2 Fast 2 Furious,2,0
+309809,The Little Prince,3,0
+4858,The Invasion,2,0
+17711,The Adventures of Rocky & Bullwinkle,2,0
+328111,The Secret Life of Pets,3,0
+8698,The League of Extraordinary Gentlemen,3,0
+93456,Despicable Me 2,3,0
+602,Independence Day,3,0
+330,The Lost World: Jurassic Park,2,-1
+953,Madagascar,3,0
+9693,Children of Men,3,0
+36657,X-Men,3,0
+8909,Wanted,3,0
+9802,The Rock,3,0
+950,Ice Age: The Meltdown,3,0
+1824,50 First Dates,3,0
+2976,Hairspray,3,0
+11026,Exorcist: The Beginning,2,0
+75656,Now You See Me,3,0
+38365,Grown Ups,3,0
+594,The Terminal,3,0
+15189,Hotel for Dogs,2,0
+11678,Vertical Limit,2,0
+6538,Charlie Wilson's War,2,0
+10555,Shark Tale,2,0
+1125,Dreamgirls,3,0
+4551,Be Cool,2,0
+612,Munich,3,0
+9567,Tears of the Sun,3,0
+37821,Killers,2,0
+203801,The Man from U.N.C.L.E.,3,0
+2539,Spanglish,2,0
+9297,Monster House,2,0
+3172,Bandits,2,0
+6520,First Knight,2,0
+37958,Immortals,2,0
+2026,Hostage,2,0
+7450,Titan A.E.,2,0
+11375,Hollywood Homicide,2,0
+9425,Soldier,2,0
+23685,Monkeybone,0,0
+11866,Flight of the Phoenix,2,0
+9741,Unbreakable,3,0
+211672,Minions,3,-1
+23629,Sucker Punch,3,0
+8688,Snake Eyes,2,0
+10153,Sphere,2,0
+153518,The Angry Birds Movie,3,0
+8676,Fool's Gold,2,0
+20829,Funny People,2,0
+4349,The Kingdom,2,0
+9718,Talladega Nights: The Ballad of Ricky Bobby,2,0
+10808,Dr. Dolittle 2,2,0
+197,Braveheart,3,0
+25,Jarhead,3,0
+35,The Simpsons Movie,3,0
+11086,The Majestic,2,0
+10477,Driven,2,0
+1997,Two Brothers,2,0
+6947,The Village,3,0
+3050,Doctor Dolittle,2,0
+2675,Signs,3,0
+809,Shrek 2,3,0
+920,Cars,3,0
+4806,Runaway Bride,2,0
+7451,xXx,3,0
+228165,The SpongeBob Movie: Sponge Out of Water,2,0
+3595,Ransom,2,0
+16869,Inglourious Basterds,3,0
+879,Hook,3,0
+1573,Die Hard 2,3,0
+9257,S.W.A.T.,2,0
+1903,Vanilla Sky,3,0
+9697,Lady in the Water,2,0
+395,AVP: Alien vs. Predator,2,0
+23398,Alvin and the Chipmunks: The Squeakquel,2,0
+10590,We Were Soldiers,3,0
+117263,Olympus Has Fallen,3,0
+200,Star Trek: Insurrection,2,0
+44943,Battle: Los Angeles,3,0
+587,Big Fish,3,0
+57212,War Horse,3,0
+152760,The Monuments Men,3,0
+2756,The Abyss,3,0
+33909,Wall Street: Money Never Sleeps,2,0
+49017,Dracula Untold,3,0
+9882,The Siege,2,0
+2270,Stardust,3,0
+978,Seven Years in Tibet,3,0
+44564,The Dilemma,2,0
+3132,Bad Company,2,0
+8814,Doom,2,0
+8427,I Spy,2,0
+52520,Underworld: Awakening,3,0
+80585,Rock of Ages,2,0
+10592,Hart's War,2,0
+49021,Killer Elite,2,0
+10550,Ballistic: Ecks vs. Sever,2,0
+11258,Hard Rain,2,0
+12610,Osmosis Jones,2,0
+59981,Legends of Oz: Dorothy's Return,2,0
+201088,Blackhat,2,0
+5137,Sky Captain and the World of Tomorrow,2,0
+3093,Basic Instinct 2,2,0
+107846,Escape Plan,3,0
+188207,The Legend of Hercules,2,0
+4614,The Sum of All Fears,2,0
+24021,The Twilight Saga: Eclipse,3,0
+11371,The Score,3,0
+20352,Despicable Me,3,0
+11517,Money Train,2,0
+214756,Ted 2,3,0
+26428,Agora,3,0
+9824,Mystery Men,2,0
+48988,Hall Pass,2,0
+9008,The Insider,3,0
+300673,The Finest Hours,2,0
+12113,Body of Lies,3,0
+38778,Dinner for Schmucks,2,0
+72331,Abraham Lincoln: Vampire Hunter,2,0
+1844,Entrapment,2,0
+846,The X Files,3,0
+9703,The Last Legion,2,0
+857,Saving Private Ryan,3,0
+136797,Need for Speed,3,0
+3981,What Women Want,3,0
+425,Ice Age,3,0
+6171,Dreamcatcher,2,0
+72976,Lincoln,3,0
+603,The Matrix,3,0
+568,Apollo 13,3,0
+9021,The Santa Clause 2,2,0
+82695,Les Misérables,3,0
+9489,You've Got Mail,3,0
+12133,Step Brothers,2,0
+9342,The Mask of Zorro,3,0
+41733,Due Date,3,0
+227306,Unbroken,3,0
+5551,Space Cowboys,2,0
+9350,Cliffhanger,2,0
+9208,Broken Arrow,2,0
+4244,The Kid,2,0
+1852,World Trade Center,2,0
+76493,The Dictator,2,0
+345,Eyes Wide Shut,3,0
+196867,Annie,2,0
+256591,Focus,3,0
+59962,This Means War,2,0
+36648,Blade: Trinity,3,0
+1880,Red Dawn,1,0
+71679,Resident Evil: Retribution,2,0
+10483,Death Race,2,0
+11412,The Long Kiss Goodnight,2,0
+6795,Zathura: A Space Adventure,2,0
+550,Fight Club,3,0
+11170,We Are Marshall,2,0
+9292,Hudson Hawk,2,0
+100241,"I, Frankenstein",2,0
+257,Oliver Twist,2,0
+9947,Elektra,2,0
+189,Sin City: A Dame to Kill For,3,0
+12618,Random Hearts,2,0
+253412,Everest,3,0
+1427,Perfume: The Story of a Murderer,3,0
+818,Austin Powers in Goldmember,2,0
+16577,Astro Boy,2,0
+329,Jurassic Park,3,0
+12160,Wyatt Earp,3,-1
+9331,Clear and Present Danger,3,0
+300168,Dragon Blade,2,0
+9072,Little Man,2,0
+3536,U-571,2,0
+9087,The American President,2,0
+12177,The Love Guru,2,0
+12138,3000 Miles to Graceland,2,0
+273248,The Hateful Eight,3,0
+50359,Hop,2,0
+1271,300,3,0
+693,Meet the Fockers,3,0
+14306,Marley & Me,3,0
+497,The Green Mile,3,-1
+9982,Chicken Little,2,0
+210577,Gone Girl,3,0
+2501,The Bourne Identity,3,0
+710,GoldenEye,3,0
+2275,The General's Daughter,2,0
+37165,The Truman Show,3,0
+9837,The Prince of Egypt,3,0
+10708,Daddy Day Care,2,0
+136400,2 Guns,3,0
+10992,Cats & Dogs,2,0
+9654,The Italian Job,3,0
+2642,Two Weeks Notice,2,0
+8916,Antz,2,0
+19899,Couples Retreat,2,0
+2119,Days of Thunder,2,0
+9641,Cheaper by the Dozen 2,2,0
+294254,Maze Runner: The Scorch Trials,3,0
+38167,Eat Pray Love,3,0
+39514,RED,3,0
+9563,Any Given Sunday,3,0
+547,The Horse Whisperer,3,0
+1538,Collateral,3,0
+9334,The Scorpion King,2,0
+11128,Ladder 49,2,0
+75780,Jack Reacher,3,0
+8914,Deep Blue Sea,2,0
+39538,Contagion,3,0
+14836,Coraline,3,0
+8645,The Happening,2,0
+9509,Man on Fire,3,0
+10067,The Shaggy Dog,2,0
+9384,Starsky & Hutch,2,0
+9279,Jingle All the Way,2,0
+1487,Hellboy,3,0
+9422,A Civil Action,2,0
+77174,ParaNorman,2,0
+4824,The Jackal,2,0
+9620,Paycheck,2,0
+10199,The Tale of Despereaux,2,0
+3512,Under Siege 2: Dark Territory,2,0
+137094,Jack Ryan: Shadow Recruit,2,0
+274479,Joy,3,0
+267860,London Has Fallen,3,0
+8078,Alien: Resurrection,3,0
+7485,Shooter,3,0
+170687,The Boxtrolls,2,0
+6435,Practical Magic,2,0
+137106,The Lego Movie,3,0
+6278,Reign of Fire,2,0
+82682,Gangster Squad,3,0
+17610,Year One,2,0
+22954,Invictus,3,0
+16995,State of Play,3,0
+16558,Duplicity,2,0
+9849,My Favorite Martian,2,0
+5820,The Sentinel,2,0
+16866,Planet 51,2,0
+201,Star Trek: Nemesis,2,0
+11775,Intolerable Cruelty,2,0
+12201,Edge of Darkness,2,0
+11015,The Relic,2,0
+9932,Analyze That,2,0
+13389,Righteous Kill,2,0
+17332,The Soloist,2,0
+4958,The Legend of Bagger Vance,2,0
+786,Almost Famous,3,0
+11679,xXx: State of the Union,2,0
+38321,Priest,2,0
+14411,Sinbad: Legend of the Seven Seas,2,0
+8413,Event Horizon,2,0
+10052,Dragonfly,2,0
+9676,The Black Dahlia,2,0
+9664,Flyboys,2,0
+2100,The Last Castle,2,0
+10384,Supernova,2,0
+137321,Winter's Tale,2,0
+123553,The Mortal Instruments: City of Bones,3,0
+11260,Meet Dave,2,0
+9009,Dark Water,2,0
+2309,Inkheart,2,0
+8285,The Spirit,2,0
+210860,Mortdecai,2,0
+381902,The Monkey King 2,2,-1
+13922,The Great Raid,2,0
+293660,Deadpool,3,-1
+190859,American Sniper,3,0
+257445,Goosebumps,3,0
+9007,Just Like Heaven,2,0
+889,The Flintstones in Viva Rock Vegas,2,0
+1370,Rambo III,2,0
+4942,Leatherheads,2,0
+24438,Did You Hear About the Morgans?,2,0
+116741,The Internship,2,-1
+35791,Resident Evil: Afterlife,2,-1
+72431,Red Tails,2,0
+1813,The Devil's Advocate,3,0
+87428,That's My Boy,2,0
+8840,DragonHeart,2,0
+10589,After the Sunset,2,0
+71676,Ghost Rider: Spirit of Vengeance,2,0
+1722,Captain Corelli's Mandolin,2,0
+10022,The Pacifier,2,0
+11358,Walking Tall,2,0
+13,Forrest Gump,3,0
+6477,Alvin and the Chipmunks,2,0
+1597,Meet the Parents,3,0
+10530,Pocahontas,3,0
+1924,Superman,3,0
+9327,The Nutty Professor,2,0
+8488,Hitch,3,0
+8273,American Wedding,2,0
+109424,Captain Phillips,3,0
+35056,Date Night,2,0
+8839,Casper,2,0
+156022,The Equalizer,3,0
+7303,Maid in Manhattan,2,0
+8963,Crimson Tide,3,0
+1402,The Pursuit of Happyness,3,0
+9315,Flightplan,2,0
+8984,Disclosure,2,0
+795,City of Angels,2,0
+24,Kill Bill: Vol. 1,3,0
+393,Kill Bill: Vol. 2,3,0
+9618,Tango & Cash,2,0
+9374,Death Becomes Her,2,0
+8584,Shanghai Noon,2,0
+2320,Executive Decision,2,0
+58224,Mr. Popper's Penguins,2,0
+1729,The Forbidden Kingdom,2,0
+175574,Free Birds,2,0
+8077,Alien³,3,0
+8818,Evita,2,0
+8195,Ronin,3,0
+10586,The Ghost and the Darkness,2,0
+116149,Paddington,3,0
+80035,The Watch,2,0
+10632,The Hunted,2,0
+1792,Stuck on You,2,0
+72197,The Pirates! In an Adventure with Scientists!,2,0
+3580,Changeling,3,0
+12123,Chain Reaction,2,0
+9566,The Fan,2,0
+9833,The Phantom of the Opera,3,0
+4517,Elizabeth: The Golden Age,2,0
+8202,Æon Flux,2,0
+16072,Gods and Generals,0,-1
+34314,Turbulence,0,0
+145220,Muppets Most Wanted,2,0
+14623,Thunderbirds,2,0
+42297,Burlesque,3,0
+802,Lolita,1,-1
+10375,D-Tox,2,0
+36586,Blade II,3,0
+11321,Seven Pounds,3,0
+70074,Bullet to the Head,2,0
+242,The Godfather: Part III,3,0
+9621,Elizabethtown,2,0
+1819,"You, Me and Dupree",2,0
+8536,Superman II,3,0
+8046,Gigli,2,-1
+1717,All the King's Men,2,0
+479,Shaft,2,0
+9444,Anastasia,3,0
+824,Moulin Rouge!,3,0
+11456,Domestic Disturbance,2,0
+261023,Black Mass,3,0
+3683,Flags of Our Fathers,3,0
+22803,Law Abiding Citizen,3,0
+285923,Grindhouse,3,-1
+640,Catch Me If You Can,3,0
+97630,Zero Dark Thirty,3,0
+9767,The Break-Up,2,0
+11631,Mamma Mia!,3,0
+32856,Valentine's Day,3,0
+6519,The Dukes of Hazzard,2,0
+8741,The Thin Red Line,3,0
+49520,The Change-Up,2,0
+1850,Man on the Moon,3,0
+524,Casino,3,0
+26389,From Paris with Love,2,0
+2123,"Me, Myself & Irene",3,0
+9907,Barnyard,2,0
+18239,The Twilight Saga: New Moon,3,0
+808,Shrek,3,0
+38050,The Adjustment Bureau,3,0
+8367,Robin Hood: Prince of Thieves,3,0
+9390,Jerry Maguire,3,0
+72105,Ted,3,0
+2898,As Good as It Gets,3,0
+10312,Patch Adams,3,0
+109443,Anchorman 2: The Legend Continues,3,0
+2022,Mr. Deeds,2,0
+37686,Super 8,3,0
+462,Erin Brockovich,3,0
+9919,How to Lose a Guy in 10 Days,3,0
+187017,22 Jump Street,3,0
+628,Interview with the Vampire,3,0
+10201,Yes Man,3,0
+302699,Central Intelligence,3,0
+274167,Daddy's Home,2,0
+224141,Into the Woods,3,0
+388,Inside Man,3,0
+2112,Payback,2,0
+10329,Congo,2,0
+74465,We Bought a Zoo,3,0
+13811,Knowing,3,0
+6877,Failure to Launch,2,0
+10320,The Ring Two,2,0
+50646,"Crazy, Stupid, Love.",3,0
+8920,Garfield,2,0
+60308,Moneyball,3,0
+6950,Outbreak,3,0
+225574,Non-Stop,3,0
+13836,Race to Witch Mountain,2,0
+752,V for Vendetta,3,0
+6038,Shanghai Knights,2,0
+9975,Curious George,2,0
+11451,Herbie Fully Loaded,2,0
+12103,Don't Say a Word,2,0
+60304,Hansel & Gretel: Witch Hunters,3,0
+2251,Unfaithful,2,0
+46529,I Am Number Four,3,0
+231,Syriana,2,0
+300671,13 Hours: The Secret Soldiers of Benghazi,3,0
+228326,The Book of Life,3,0
+9754,Firewall,2,0
+66,Absolute Power,2,0
+4421,G.I. Jane,2,0
+2649,The Game,3,0
+588,Silent Hill,3,0
+71552,American Reunion,3,0
+9631,The Negotiator,3,0
+216282,Into the Storm,2,0
+306,Beverly Hills Cop III,2,0
+928,Gremlins 2: The New Batch,2,0
+205587,The Judge,3,0
+1577,Resident Evil: Apocalypse,2,0
+9801,Bridget Jones: The Edge of Reason,2,0
+2116,Out of Time,2,0
+9624,On Deadly Ground,2,0
+14199,The Adventures of Sharkboy and Lavagirl,2,0
+1907,The Beach,3,0
+4599,Raising Helen,2,0
+22832,Ninja Assassin,2,0
+9879,Striptease,2,0
+38579,Marmaduke,2,0
+44603,Hereafter,2,0
+11892,Murder by Numbers,2,0
+9691,Assassins,2,0
+1248,Hannibal Rising,2,0
+12220,The Story of Us,2,0
+72710,The Host,3,0
+10782,Basic,2,0
+9573,Blood Work,2,0
+4959,The International,2,0
+10061,Escape from L.A.,2,0
+10386,The Iron Giant,3,0
+421,The Life Aquatic with Steve Zissou,3,0
+316152,Free State of Jones,3,0
+11615,The Life of David Gale,3,0
+241554,Run All Night,3,0
+2252,Eastern Promises,3,0
+11968,Into the Blue,2,0
+10047,The Messenger: The Story of Joan of Arc,3,0
+38319,Your Highness,2,0
+69668,Dream House,2,0
+9770,Mad City,0,0
+11212,Baby's Day Out,2,0
+10533,The Scarlet Letter,2,0
+38363,Fair Game,2,0
+9923,Domino,2,0
+11863,Jade,0,0
+18501,Gamer,2,0
+109491,Beautiful Creatures,2,0
+329833,Zoolander 2,2,0
+12634,The Big Bounce,0,0
+47327,Drive Angry,2,0
+15268,Street Fighter: The Legend of Chun-Li,2,0
+10796,The One,2,0
+9548,The Adventures of Ford Fairlane,0,0
+18947,The Boat That Rocked,3,0
+1900,Traffic,3,0
+89,Indiana Jones and the Last Crusade,3,0
+198184,Chappie,3,0
+9481,The Bone Collector,3,0
+4547,Panic Room,3,0
+6415,Three Kings,3,0
+181283,Child 44,2,-1
+9896,Rat Race,2,0
+167,K-PAX,3,0
+1636,Bedazzled,2,0
+2148,The Cotton Club,1,0
+5176,3:10 to Yuma,3,0
+260346,Taken 3,3,0
+1389,Out of Sight,2,0
+9894,The Cable Guy,2,0
+8592,Dick Tracy,2,0
+913,The Thomas Crown Affair,2,0
+11091,Riding in Cars with Boys,2,0
+1368,First Blood,3,0
+5393,Happily N'Ever After,2,0
+9095,Mary Reilly,0,0
+8874,My Best Friend's Wedding,2,0
+320,Insomnia,3,0
+199,Star Trek: First Contact,3,0
+20533,Jonah Hex,2,0
+10684,Courage Under Fire,2,0
+1624,Liar Liar,2,0
+325789,The Infiltrator,2,0
+113464,Inchon,0,-1
+888,The Flintstones,2,0
+82675,Taken 2,3,0
+4256,Scary Movie 3,2,0
+1493,Miss Congeniality,3,0
+88751,Journey to the Center of the Earth,2,0
+11130,The Princess Diaries 2: Royal Engagement,2,0
+9944,The Pelican Brief,3,0
+10731,The Client,2,0
+7350,The Bucket List,3,0
+9869,Patriot Games,2,0
+4379,Monster-in-Law,2,0
+146233,Prisoners,3,0
+2034,Training Day,3,0
+926,Galaxy Quest,3,0
+4248,Scary Movie 2,2,0
+64328,The Muppets,2,0
+36647,Blade,3,0
+7214,Coach Carter,3,0
+1537,Changing Lanes,2,0
+9360,Anaconda,2,0
+6282,Coyote Ugly,2,0
+508,Love Actually,3,0
+9487,A Bug's Life,3,0
+768,From Hell,3,0
+2636,The Specialist,2,0
+10478,Tin Cup,2,0
+9981,Kicking & Screaming,2,0
+7453,The Hitchhiker's Guide to the Galaxy,3,0
+7737,Resident Evil: Extinction,2,0
+232672,Blended,3,0
+17379,Last Holiday,2,0
+82525,Savages,3,0
+9759,Cellular,2,0
+9486,Johnny English,2,0
+9906,The Ant Bully,2,0
+841,Dune,1,0
+4148,Revolutionary Road,3,0
+2207,16 Blocks,2,0
+9381,Babylon A.D.,2,0
+20856,Aliens in the Attic,2,0
+5955,The Pledge,2,0
+9899,The Producers,2,0
+9826,The Phantom,2,0
+10858,Nixon,1,-1
+11439,The Ghost Writer,3,0
+9457,Deep Rising,2,0
+12412,Miracle at St. Anna,2,-1
+13184,Bangkok Dangerous,2,0
+2185,Big Trouble,0,0
+6639,Love in the Time of Cholera,0,0
+38153,Shadow Conspiracy,0,-1
+58233,Johnny English Reborn,2,0
+116977,Foodfight!,0,-1
+68734,Argo,3,0
+5503,The Fugitive,3,0
+27573,The Bounty Hunter,2,0
+819,Sleepers,3,0
+1369,Rambo: First Blood Part II,2,0
+10895,Pinocchio,1,-1
+10935,Heaven's Gate,1,-1
+834,Underworld: Evolution,3,0
+228066,Victor Frankenstein,2,0
+711,Finding Forrester,3,0
+10027,Unleashed,2,0
+11812,The Sweetest Thing,2,0
+37233,The Firm,3,0
+37950,Charlie St. Cloud,2,0
+27582,The Mechanic,2,0
+64688,21 Jump Street,3,0
+509,Notting Hill,3,0
+7443,Chicken Run,2,0
+5966,Along Came Polly,2,0
+11066,Boomerang,2,0
+136795,The Heat,3,0
+8095,Cleopatra,1,-1
+11560,High Crimes,2,0
+2637,The Mothman Prophecies,2,0
+709,Licence to Kill,2,0
+49730,Red Riding Hood,2,0
+2749,15 Minutes,2,0
+9607,Super Mario Bros.,2,0
+1830,Lord of War,3,0
+79,Hero,3,0
+54054,One for the Money,2,0
+228967,The Interview,3,0
+46528,The Warrior's Way,2,0
+27936,Micmacs,2,0
+65,8 Mile,3,0
+9476,A Knight's Tale,3,0
+745,The Sixth Sense,3,0
+49527,Man on a Ledge,2,0
+73937,The Big Year,2,0
+1885,The Karate Kid,1,0
+168672,American Hustle,3,0
+18240,The Proposal,3,0
+10398,Double Jeopardy,2,0
+165,Back to the Future Part II,3,0
+240832,Lucy,3,0
+216015,Fifty Shades of Grey,3,0
+12279,Spy Kids 3-D: Game Over,2,0
+1645,A Time to Kill,3,0
+11007,Cheaper by the Dozen,2,0
+193756,Lone Survivor,3,0
+11287,A League of Their Own,3,0
+259693,The Conjuring 2,3,0
+37799,The Social Network,3,0
+10184,He's Just Not That Into You,3,0
+4257,Scary Movie 4,2,0
+4234,Scream 3,2,0
+196,Back to the Future Part III,3,0
+257091,Get Hard,2,0
+6114,Dracula,3,0
+24803,Julie & Julia,3,0
+109410,42,3,0
+1213,The Talented Mr. Ripley,3,0
+100042,Dumb and Dumber To,2,0
+9036,Eight Below,3,0
+257211,The Intern,3,0
+323675,Ride Along 2,2,0
+9361,The Last of the Mohicans,3,0
+1677,Ray,3,0
+187,Sin City,3,0
+7461,Vantage Point,2,0
+16538,"I Love You, Man",2,0
+9889,Shallow Hal,2,0
+820,JFK,3,-1
+11565,Big Momma's House 2,2,0
+6073,The Mexican,2,0
+16996,17 Again,3,0
+193610,The Other Woman,3,0
+19912,The Final Destination,2,0
+296098,Bridge of Spies,3,0
+8007,Behind Enemy Lines,2,0
+32823,Get Him to the Greek,2,0
+4380,Shall We Dance?,2,0
+11551,Small Soldiers,2,0
+10336,Spawn,2,0
+11362,The Count of Monte Cristo,3,0
+50348,The Lincoln Lawyer,3,0
+48138,Unknown,3,0
+1124,The Prestige,3,0
+227159,Horrible Bosses 2,3,0
+68179,Escape from Planet Earth,2,0
+1579,Apocalypto,3,0
+708,The Living Daylights,3,0
+34851,Predators,3,0
+1586,Secret Window,2,0
+2044,The Lake House,2,0
+9913,The Skeleton Key,2,0
+10761,Made of Honor,2,0
+209451,Jersey Boys,2,0
+11975,The Rainmaker,2,0
+4970,Gothika,2,0
+11831,Amistad,2,-1
+440,Aliens vs Predator: Requiem,2,0
+11172,Music and Lyrics,2,0
+39513,Paul,3,0
+82687,The Guilt Trip,2,0
+41446,Scream 4,2,0
+8224,8MM,2,0
+10537,The Doors,2,0
+225886,Sex Tape,2,0
+10385,Hanging Up,0,0
+55779,Final Destination 5,2,0
+10647,Pay It Forward,3,0
+11431,Fever Pitch,2,0
+8850,The Shadow,2,0
+64685,Extremely Loud & Incredibly Close,3,0
+38357,Morning Glory,2,0
+10060,Get Rich or Die Tryin',2,0
+11398,The Art of War,2,0
+1833,Rent,2,0
+8970,The Out-of-Towners,2,0
+9306,The Island of Dr. Moreau,2,0
+11370,The Musketeer,0,0
+1921,Sweet November,2,0
+1683,The Reaping,2,0
+203,Mean Streets,1,-1
+11858,Renaissance Man,0,0
+62835,Colombiana,2,0
+18937,Quest for Camelot,2,0
+13536,City By The Sea,0,0
+10718,Torque,2,0
+10802,Showgirls,2,0
+1887,Marie Antoinette,2,0
+10461,Get Carter,2,0
+80278,The Impossible,3,0
+12704,Ishtar,0,-1
+10315,Fantastic Mr. Fox,3,0
+16643,Life or Something Like It,2,0
+2687,Memoirs of an Invisible Man,2,0
+194,Amélie,3,0
+8849,Alfie,2,0
+78698,Big Miracle,2,0
+30943,The Deep End of the Ocean,0,0
+9544,FearDotCom,2,-1
+24418,Cirque du Freak: The Vampire's Assistant,2,0
+7288,Duplex,2,0
+10366,Universal Soldier: The Return,2,0
+19898,Pandorum,2,0
+15074,Extreme Ops,0,0
+1272,Sunshine,3,0
+72358,A Thousand Words,2,0
+266396,The Gunman,2,0
+9978,Stormbreaker,2,0
+8271,Disturbia,3,0
+10428,Hackers,2,0
+110415,Snowpiercer,3,0
+9495,The Crow,3,0
+256040,Baahubali: The Beginning,3,0
+24420,The Time Traveler's Wife,3,0
+62214,Frankenweenie,2,0
+16320,Serenity,3,0
+8842,Against the Ropes,0,0
+9531,Superman III,2,0
+64807,Grudge Match,2,0
+12289,Red Cliff,3,0
+11529,Sweet Home Alabama,2,0
+20943,The Ugly Truth,2,0
+9488,Spy Kids 2: The Island of Lost Dreams,2,0
+193,Star Trek: Generations,2,0
+44865,The Grandmaster,2,0
+55787,Water for Elephants,3,0
+10400,The Hurricane,3,0
+1957,Enough,2,0
+256961,Paul Blart: Mall Cop 2,2,0
+5852,Angel Eyes,2,0
+622,The Ninth Gate,3,0
+11306,Extreme Measures,0,0
+12508,Rock Star,2,0
+25793,Precious,2,0
+10534,White Squall,0,0
+1091,The Thing,1,0
+87421,Riddick,3,0
+10871,Switchback,0,0
+13600,City of Ember,2,0
+68722,The Master,3,0
+14324,Virgin Territory,0,0
+14325,The Express,0,0
+299687,The 5th Wave,3,0
+312221,Creed,3,0
+23168,The Town,3,0
+76494,What to Expect When You're Expecting,2,0
+4944,Burn After Reading,2,0
+10488,Nim's Island,2,0
+96721,Rush,3,0
+334,Magnolia,3,0
+23742,Cop Out,2,0
+259694,How to Be Single,3,0
+62837,Dolphin Tale,2,0
+8966,Twilight,3,0
+8470,John Q,3,0
+11001,Blue Streak,2,0
+138832,We're the Millers,3,0
+16911,The Inhabited Island,0,0
+2163,Breakdown,2,0
+36670,Never Say Never Again,2,0
+23048,Hot Tub Time Machine,2,0
+227735,Dolphin Tale 2,2,0
+2155,Reindeer Games,2,0
+8409,A Man Apart,2,0
+222936,Aloha,2,0
+48171,The Rite,2,0
+782,Gattaca,3,0
+75531,Isn't She Great,0,0
+11802,Space Chimps,2,0
+18785,The Hangover,3,0
+365222,Ip Man 3,2,0
+817,Austin Powers: The Spy Who Shagged Me,2,0
+268,Batman,3,0
+943,Lethal Weapon 3,3,0
+22881,The Blind Side,3,0
+10054,Spy Kids,2,0
+51540,Horrible Bosses,3,0
+44264,True Grit,3,0
+350,The Devil Wears Prada,3,0
+152,Star Trek: The Motion Picture,1,0
+109431,Identity Thief,2,0
+1598,Cape Fear,3,0
+8065,21,3,0
+271718,Trainwreck,3,0
+11638,Guess Who,2,0
+409,The English Patient,3,0
+2118,L.A. Confidential,3,0
+11459,Sky High,2,0
+9348,Species,2,0
+377,A Nightmare on Elm Street,1,0
+8843,The Cell,2,0
+39486,Secretariat,2,0
+1273,TMNT,2,0
+13920,Radio,2,0
+50544,Friends with Benefits,3,0
+325133,Neighbors 2: Sorority Rising,2,0
+140823,Saving Mr. Banks,3,0
+1883,Malcolm X,3,-1
+89492,This Is 40,3,0
+22949,Old Dogs,2,0
+12437,Underworld: Rise of the Lycans,2,0
+2959,License to Wed,2,0
+11648,Must Love Dogs,2,0
+9366,Donnie Brasco,3,0
+1576,Resident Evil,3,0
+609,Poltergeist,1,0
+13051,Max Payne,2,0
+49530,In Time,3,0
+34806,The Back-Up Plan,2,0
+49022,Something Borrowed,2,0
+23479,The Bad News Bears,1,0
+11667,Street Fighter,2,0
+423,The Pianist,3,0
+10066,House of Wax,2,0
+2288,Closer,2,0
+88794,J. Edgar,3,0
+13515,Mirrors,2,0
+11979,Queen of the Damned,2,0
+169,Predator 2,2,0
+8090,Untraceable,2,0
+11622,Blast from the Past,2,0
+3604,Flash Gordon,2,0
+9541,Jersey Girl,2,0
+94348,Alex Cross,2,0
+8197,Midnight in the Garden of Good and Evil,2,0
+336004,Heist,0,0
+35019,Nanny McPhee and the Big Bang,2,0
+8836,The X Files: I Want to Believe,2,0
+14442,Ella Enchanted,2,0
+321741,Concussion,3,0
+59965,Abduction,2,0
+14175,Valiant,2,0
+11918,Superhero Movie,2,0
+98357,Broken City,2,0
+10012,Cursed,2,0
+49526,Premium Rush,2,0
+268920,Hot Pursuit,2,0
+9093,The Four Feathers,2,0
+119283,Parker,2,0
+11823,Wimbledon,2,0
+35169,Furry Vengeance,2,0
+849,Krull,2,0
+4515,Lions for Lambs,2,0
+6575,Walk Hard: The Dewey Cox Story,2,0
+13496,American Outlaws,0,0
+18320,The Young Victoria,2,0
+22787,Whiteout,2,0
+8967,The Tree of Life,3,0
+144336,Sabotage,2,0
+9616,The Order,0,0
+13056,Punisher: War Zone,2,0
+14113,Zoom,2,0
+285783,The Walk,3,0
+9726,A Good Year,2,0
+20763,Radio Flyer,0,0
+9280,Femme Fatale,2,0
+11876,The Horseman on the Roof,0,-1
+22267,Ride with the Devil,0,-1
+1969,Bandidas,2,0
+198663,The Maze Runner,3,0
+239573,Unfinished Business,2,0
+10436,The Age of Innocence,1,0
+1381,The Fountain,2,0
+2162,Chill Factor,0,0
+127493,Stolen,2,0
+12429,Ponyo,3,0
+228205,The Longest Ride,3,0
+2900,The Astronaut's Wife,2,0
+192136,Mandela: Long Walk to Freedom,2,0
+18254,Reds,1,-1
+881,A Few Good Men,3,0
+10877,Exit Wounds,2,0
+9600,Big Momma's House,2,0
+71469,The Darkest Hour,2,0
+85446,Step Up Revolution,2,0
+326,Snakes on a Plane,2,0
+7220,The Punisher,2,0
+9763,Goal!: The Dream Begins,2,0
+72387,Safe,2,0
+1892,Return of the Jedi,3,0
+13460,Doomsday,2,0
+8055,The Reader,3,0
+50647,Wanderlust,2,0
+10719,Elf,2,0
+9294,Phenomenon,2,0
+9353,Nacho Libre,2,0
+55721,Bridesmaids,3,0
+109414,This Is the End,3,0
+10307,Stigmata,2,0
+11978,Men of Honor,3,0
+22907,Takers,2,0
+87567,The Big Wedding,2,0
+38322,"Big Mommas: Like Father, Like Son",2,0
+45612,Source Code,3,0
+7305,Alive,2,0
+3594,The Number 23,2,0
+157841,The Young and Prodigious T.S. Spivet,2,0
+11519,1941,2,0
+59,A History of Violence,2,0
+9335,Transporter 2,2,0
+12106,The Quick and the Dead,2,0
+11141,Laws of Attraction,2,0
+31867,Repo Men,2,0
+10253,Dragon Wars: D-War,2,0
+124459,The Incredible Burt Wonderstone,2,0
+24662,Cats Don't Dance,0,-1
+182,The Good German,0,0
+28,Apocalypse Now,3,-1
+38073,Going the Distance,2,0
+302156,Criminal,2,0
+606,Out of Africa,1,0
+87502,Flight,3,0
+698,Moonraker,2,0
+120467,The Grand Budapest Hotel,3,0
+11313,Hearts in Atlantis,2,0
+6488,Arachnophobia,2,0
+10559,Frequency,2,0
+296099,Vacation,2,0
+8012,Get Shorty,2,0
+1574,Chicago,3,0
+9032,Big Daddy,2,0
+2770,American Pie 2,3,0
+862,Toy Story,3,0
+1637,Speed,3,0
+72570,The Vow,3,0
+27569,Extraordinary Measures,0,0
+10637,Remember the Titans,3,0
+1669,The Hunt for Red October,3,0
+132363,The Butler,3,0
+9472,DodgeBall: A True Underdog Story,2,0
+2907,The Addams Family,3,0
+9273,Ace Ventura: When Nature Calls,2,0
+9880,The Princess Diaries,3,0
+2925,The First Wives Club,2,0
+807,Se7en,3,0
+17654,District 9,3,0
+11836,The SpongeBob SquarePants Movie,2,0
+322,Mystic River,3,0
+70,Million Dollar Baby,3,0
+9535,Analyze This,2,0
+11036,The Notebook,3,0
+6557,27 Dresses,2,0
+18126,Hannah Montana: The Movie,2,0
+10333,The Prince of Tides,0,0
+4476,Legends of the Fall,3,0
+22947,Up in the Air,3,0
+2755,About Schmidt,2,0
+82654,Warm Bodies,3,0
+59967,Looper,3,0
+9598,Babe,2,0
+82696,Hope Springs,2,0
+9870,Forgetting Sarah Marshall,3,0
+8292,Four Brothers,2,0
+8780,Baby Mama,2,0
+10521,Bride Wars,2,0
+10762,Without a Paddle,2,0
+10096,13 Going on 30,2,0
+59436,Midnight in Paris,3,0
+4133,Blow,3,0
+10207,Message in a Bottle,2,0
+172,Star Trek V: The Final Frontier,2,0
+36593,The Naked Gun 33⅓: The Final Insult,2,0
+707,A View to a Kill,2,0
+533,The Curse of the Were-Rabbit,2,0
+6023,P.S. I Love You,3,0
+6439,Racing Stripes,2,0
+4347,Atonement,3,0
+4105,Black Rain,2,0
+76489,The Three Stooges,2,0
+3933,Corpse Bride,3,0
+273481,Sicario,3,0
+307081,Southpaw,3,0
+16871,Drag Me to Hell,2,0
+293863,The Age of Adaline,3,0
+41233,Step Up 3D,2,0
+9266,Blue Crush,2,0
+1262,Stranger Than Fiction,3,0
+4513,30 Days of Night,2,0
+22970,The Cabin in the Woods,3,0
+7278,Meet the Spartans,2,0
+9013,Midnight Run,1,0
+865,The Running Man,2,0
+10776,Little Shop of Horrors,2,0
+50456,Hanna,3,0
+9823,Mortal Kombat: Annihilation,2,0
+59861,Larry Crowne,2,0
+133805,Carrie,2,0
+12763,Take the Lead,2,0
+9766,Gridiron Gang,2,0
+12244,9,2,0
+109421,Side Effects,3,0
+51162,Winnie the Pooh,2,0
+10152,Dumb and Dumberer: When Harry Met Lloyd,2,0
+9452,Bulworth,0,0
+9271,Virtuosity,2,0
+48340,Sanctum,2,0
+14846,Little Black Book,2,0
+72207,The Five-Year Engagement,2,0
+16232,Mr. 3000,0,0
+43539,The Next Three Days,3,0
+9920,Ultraviolet,2,0
+8978,Assault on Precinct 13,2,0
+11702,The Replacement Killers,2,0
+18550,Fled,0,0
+43347,Love & Other Drugs,3,0
+3489,88 Minutes,2,0
+9701,North Country,2,0
+2122,The Whole Ten Yards,2,0
+10658,Howard the Duck,2,0
+13150,Pride and Glory,2,0
+9042,The Cave,2,0
+17813,Alex & Emma,0,0
+11208,Wicker Park,2,0
+58151,Fright Night,2,0
+11400,The New World,2,0
+11058,Godsend,2,0
+57089,Hoodwinked Too! Hood VS. Evil,2,0
+1947,An Unfinished Life,2,0
+8054,The Imaginarium of Doctor Parnassus,3,0
+46829,Barney's Version,0,0
+146238,Runner Runner,2,0
+9989,Antitrust,2,0
+9665,Glory,1,0
+13967,Miss Potter,2,0
+9053,DOA: Dead or Alive,0,-1
+4512,The Assassination of Jesse James by the Coward Robert Ford,3,-1
+76349,1911,0,-1
+45610,Machine Gun Preacher,2,0
+223702,Sausage Party,2,0
+254470,Pitch Perfect 2,3,0
+69,Walk the Line,3,0
+4967,Keeping the Faith,2,0
+4912,Confessions of a Dangerous Mind,2,0
+12771,Serving Sara,2,0
+323676,The Boss,2,0
+11249,Seed of Chucky,2,0
+9667,The Jacket,2,0
+812,Aladdin,3,0
+277216,Straight Outta Compton,3,0
+87,Indiana Jones and the Temple of Doom,3,0
+14444,The Rugrats Movie,2,0
+2043,Along Came a Spider,2,0
+315664,Florence Foster Jenkins,2,0
+1428,Once Upon a Time in Mexico,2,0
+562,Die Hard,3,0
+15373,Role Models,2,0
+318846,The Big Short,3,0
+14292,Miracle,2,0
+924,Dawn of the Dead,3,0
+2018,The Wedding Planner,2,0
+192577,Space Pirate Captain Harlock,2,0
+9428,The Royal Tenenbaums,3,0
+2832,Identity,3,0
+137093,Last Vegas,2,0
+699,For Your Eyes Only,3,0
+9778,Serendipity,2,0
+8831,Timecop,2,0
+9398,Zoolander,2,0
+112949,Safe Haven,3,0
+10439,Hocus Pocus,2,0
+3638,No Reservations,2,0
+23483,Kick-Ass,3,0
+62206,30 Minutes or Less,2,0
+10577,Dracula 2000,2,0
+218778,"Alexander and the Terrible, Horrible, No Good, Very Bad Day",2,0
+4348,Pride & Prejudice,3,0
+78,Blade Runner,3,-1
+11780,Rob Roy,2,0
+192102,3 Days to Kill,2,0
+2001,We Own the Night,2,0
+11516,Winged Migration,0,0
+10025,Just My Luck,2,0
+15198,"Mystery, Alaska",0,0
+23172,The Spy Next Door,2,0
+17834,A Simple Wish,0,0
+10016,Ghosts of Mars,2,0
+10317,Our Brand Is Crisis,2,0
+58431,Pride and Prejudice and Zombies,2,0
+9746,Kundun,0,0
+13092,How to Lose Friends & Alienate People,2,0
+59859,Kick-Ass 2,3,0
+13495,Alatriste,0,0
+254473,Brick Mansions,2,0
+700,Octopussy,3,0
+4964,Knocked Up,3,0
+10024,My Sister's Keeper,3,0
+13490,Welcome Home Roscoe Jenkins,2,0
+15927,A Passage to India,1,-1
+1259,Notes on a Scandal,2,0
+5125,Rendition,2,0
+174,Star Trek VI: The Undiscovered Country,2,0
+9437,Kiss the Girls,2,0
+525,The Blues Brothers,3,0
+10188,The Sisterhood of the Traveling Pants 2,2,0
+245,About a Boy,2,0
+9825,Lake Placid,2,0
+186,Lucky Number Slevin,3,0
+9549,The Right Stuff,1,-1
+61891,Anonymous,2,0
+34584,The NeverEnding Story,3,0
+2666,Dark City,3,0
+13155,Return to Oz,0,0
+42807,The Newton Boys,0,0
+28355,Case 39,2,0
+8080,Suspect Zero,0,0
+56288,Spy Kids: All the Time in the World,2,0
+303858,Money Monster,2,0
+16617,Mindhunters,2,0
+8944,What Just Happened,0,0
+14560,Paul Blart: Mall Cop,2,0
+10330,Freaky Friday,2,0
+6957,The 40 Year Old Virgin,3,0
+1934,Shakespeare in Love,3,0
+169917,A Walk Among the Tombstones,3,0
+951,Kindergarten Cop,2,0
+10189,Pineapple Express,3,0
+9454,Ever After: A Cinderella Story,2,0
+2055,Open Range,3,0
+1551,Flatliners,2,0
+5902,A Bridge Too Far,1,-1
+11460,Red Eye,2,0
+9358,Final Destination 2,2,0
+134,"O Brother, Where Art Thou?",3,0
+22894,Legion,2,0
+134374,Pain & Gain,3,0
+15028,Clockstoppers,2,0
+7445,Brothers,2,0
+17047,Agent Cody Banks 2: Destination London,2,0
+62838,New Year's Eve,2,0
+2057,Original Sin,2,0
+70436,The Raven,2,0
+16784,Welcome to Mooseport,0,0
+8011,Highlander: The Final Dimension,2,0
+36355,Flipper,0,0
+238615,Self/less,3,0
+1985,The Constant Gardener,3,0
+615,The Passion of the Christ,3,0
+788,Mrs. Doubtfire,3,0
+380,Rain Man,3,0
+13223,Gran Torino,3,0
+10523,W.,2,0
+8681,Taken,3,0
+239571,The Best of Me,3,0
+619,The Bodyguard,3,0
+424,Schindler's List,3,-1
+50014,The Help,3,0
+162903,The Fifth Estate,2,0
+6466,Freddy vs. Jason,2,0
+12589,Jimmy Neutron: Boy Genius,2,0
+7191,Cloverfield,3,0
+1497,Teenage Mutant Ninja Turtles II: The Secret of the Ooze,2,0
+117,The Untouchables,3,0
+6977,No Country for Old Men,3,0
+168530,Ride Along,2,0
+634,Bridget Jones's Diary,3,0
+392,Chocolat,3,0
+10327,"Legally Blonde 2: Red, White & Blonde",2,0
+88042,Parental Guidance,2,0
+41630,No Strings Attached,3,0
+11969,Tombstone,3,0
+2085,Romeo Must Die,2,0
+794,The Omen,1,0
+9286,Final Destination 3,2,0
+77877,The Lucky One,2,0
+1265,Bridge to Terabithia,3,0
+866,Finding Neverland,3,0
+75174,The Grey,3,0
+11096,Hide and Seek,2,0
+8699,Anchorman: The Legend of Ron Burgundy,2,0
+769,GoodFellas,3,0
+10923,Agent Cody Banks,2,0
+11283,Nanny McPhee,2,0
+111,Scarface,3,-1
+746,The Last Emperor,1,-1
+77866,Contraband,2,0
+7345,There Will Be Blood,3,0
+12277,Undercover Brother,2,0
+9779,The Sisterhood of the Traveling Pants,2,0
+2140,Kiss of the Dragon,2,0
+12620,The House Bunny,2,0
+14177,Beauty Shop,2,0
+198185,Million Dollar Arm,2,0
+227156,The Giver,3,0
+11351,Jeepers Creepers 2,2,0
+10030,Good Luck Chuck,2,0
+10623,Cradle 2 the Grave,2,0
+590,The Hours,2,0
+9655,She's the Man,2,0
+1268,Mr. Bean's Holiday,2,0
+11237,Anacondas: The Hunt for the Blood Orchid,2,0
+190955,Blood Ties,0,0
+5123,August Rush,3,0
+4518,Elizabeth,2,0
+11932,Bride of Chucky,2,0
+11165,Tora! Tora! Tora!,1,-1
+6116,Spice World,2,0
+57431,The Sitter,2,0
+278,The Shawshank Redemption,3,-1
+9290,Crocodile Dundee in Los Angeles,2,0
+11543,Kingpin,2,0
+284536,The Gambler,2,0
+152737,August: Osage County,3,0
+13374,Ice Princess,2,0
+8976,A Lot Like Love,2,0
+319888,Eddie the Eagle,3,0
+9469,He Got Game,2,0
+1909,Don Juan DeMarco,2,0
+22971,Dear John,3,0
+34813,The Losers,2,0
+46261,Don't Be Afraid of the Dark,2,0
+10431,War,2,0
+8051,Punch-Drunk Love,2,0
+9352,EuroTrip,2,0
+15487,The Greatest Game Ever Played,0,0
+22825,The Box,2,0
+1831,The Next Best Thing,0,0
+43931,My Soul to Take,2,0
+10591,The Girl Next Door,2,0
+10861,Maximum Risk,2,0
+276907,Legend,3,0
+65055,Shark Night,2,0
+200505,Draft Day,2,0
+60309,The Conspirator,2,0
+9787,Lords of Dogtown,2,0
+293646,The 33,2,0
+6978,Big Trouble in Little China,2,0
+59440,Warrior,3,0
+1770,Michael Collins,0,0
+8988,Stop-Loss,0,0
+15992,Abandon,0,0
+17707,Brokedown Palace,0,0
+77883,The Possession,2,0
+40001,Mrs. Winterbourne,0,0
+64639,Straw Dogs,0,0
+9903,The Hoax,0,0
+20766,The Road,3,0
+24264,Sheena,0,-1
+9067,Tank Girl,0,0
+8338,Blindness,2,0
+168705,BloodRayne,0,0
+72113,Carnage,2,0
+22256,Without Limits,0,0
+12404,Me and Orson Welles,0,0
+152742,The Best Offer,3,0
+11699,The Bad Lieutenant: Port of Call - New Orleans,2,0
+48034,Little White Lies,3,0
+36696,Space Dogs,0,0
+109091,The Counselor,2,0
+33157,Waterloo,1,-1
+859,Dangerous Liaisons,1,0
+83770,On the Road,2,0
+168,Star Trek IV: The Voyage Home,3,0
+1246,Rocky Balboa,2,0
+4233,Scream 2,3,0
+174751,Jane Got a Gun,0,0
+184098,Think Like a Man Too,2,0
+2069,The Whole Nine Yards,2,0
+1788,Footloose,1,0
+11635,Old School,2,0
+177,The Fisher King,1,0
+3600,I Still Know What You Did Last Summer,2,0
+2621,Return to Me,0,0
+10358,Zack and Miri Make a Porno,2,0
+10313,The Men Who Stare at Goats,2,0
+13476,Win a Date with Tad Hamilton!,2,0
+10208,Muppets from Space,0,0
+24961,The Wiz,1,-1
+20697,Ready to Rumble,0,0
+20761,Play It to the Bone,0,0
+70868,I Don't Know How She Does It,2,0
+43593,Piranha 3D,2,0
+40688,Meet the Deedles,0,0
+26672,The Thief and the Cobbler,0,-1
+41283,Faster,2,0
+4935,Howl's Moving Castle,3,0
+19908,Zombieland,3,0
+10663,The Waterboy,2,0
+1891,The Empire Strikes Back,3,0
+9737,Bad Boys,3,0
+37137,The Naked Gun 2½: The Smell of Fear,2,0
+9532,Final Destination,2,0
+10316,The Ides of March,2,0
+2787,Pitch Black,2,0
+152601,Her,3,0
+10866,Joy Ride,2,0
+21349,Anywhere But Here,0,0
+70435,Haywire,2,0
+580,Jaws: The Revenge,2,0
+20024,The End of the Affair,0,0
+2453,Harley Davidson and the Marlboro Man,0,0
+6973,In the Valley of Elah,2,0
+22215,Cheri,0,0
+11632,Vanity Fair,0,0
+30596,Bodyguards and Assassins,0,0
+3021,1408,3,0
+957,Spaceballs,2,0
+256917,The Water Diviner,2,0
+251,Ghost,3,0
+544,There's Something About Mary,3,0
+11395,The Santa Clause,2,0
+14635,The Rookie,2,0
+13680,The Game Plan,2,0
+688,The Bridges of Madison County,3,0
+11090,The Animal,2,0
+783,Gandhi,1,-1
+228194,The Hundred-Foot Journey,3,0
+1642,The Net,2,0
+10950,I Am Sam,3,0
+235260,Son of God,2,0
+277,Underworld,3,0
+8999,Derailed,2,0
+11323,The Informant!,2,0
+11453,Deuce Bigalow: European Gigolo,2,0
+146239,Delivery Man,2,0
+10878,Saving Silverman,2,0
+82650,Diary of a Wimpy Kid: Dog Days,2,0
+2294,Jay and Silent Bob Strike Back,2,0
+2176,The Glass House,2,0
+270487,"Hail, Caesar!",2,0
+204082,Homefront,2,0
+24100,The Little Vampire,0,0
+5550,RoboCop 3,2,0
+287948,The Transporter Refueled,2,0
+9075,Black Book,3,0
+11661,Joyeux Noël,2,0
+109513,Hit & Run,0,0
+204922,Before I Go to Sleep,2,0
+38985,Sorcerer,1,-1
+44113,Stone,2,0
+164457,Out of the Furnace,2,0
+4566,Michael Clayton,2,0
+153158,Underdogs,2,0
+81836,To Rome with Love,2,0
+10724,Firefox,1,-1
+1499,Teenage Mutant Ninja Turtles III,2,0
+20857,Hardball,2,0
+82693,Silver Linings Playbook,3,0
+1646,Freedom Writers,3,0
+4108,The Transporter,2,0
+8456,Never Back Down,2,0
+7341,The Rage: Carrie 2,0,0
+19255,Away We Go,2,0
+10187,Swing Vote,0,0
+31005,Moonlight Mile,0,0
+50780,The Beaver,0,0
+16363,The Best Little Whorehouse in Texas,0,-1
+1946,eXistenZ,2,0
+85,Raiders of the Lost Ark,3,0
+772,Home Alone 2: Lost in New York,3,0
+840,Close Encounters of the Third Kind,3,0
+9682,Pulse,2,0
+96,Beverly Hills Cop II,2,0
+10678,Bringing Down the House,2,0
+274,The Silence of the Lambs,3,-1
+8872,Wayne's World,2,0
+16290,Jackass 3D,2,0
+579,Jaws 2,1,0
+14405,Beverly Hills Chihuahua,2,0
+138843,The Conjuring,3,0
+11637,Are We There Yet?,2,0
+226486,Tammy,2,0
+1584,School of Rock,3,0
+9312,Mortal Kombat,2,0
+12153,White Chicks,2,0
+65057,The Descendants,3,0
+76203,12 Years a Slave,3,0
+13497,Drumline,2,0
+35688,Why Did I Get Married Too?,0,0
+162,Edward Scissorhands,3,0
+296096,Me Before You,3,0
+1051,The French Connection,1,0
+376659,Bad Moms,3,0
+10073,Date Movie,2,0
+16690,Return to Never Land,2,0
+273895,Selma,3,0
+14873,The Jungle Book 2,2,0
+8968,Boogeyman,2,0
+9963,Premonition,2,0
+15655,The Tigger Movie,2,0
+21208,Orphan,3,0
+272878,Max,2,0
+9760,Epic Movie,2,-1
+314365,Spotlight,3,0
+13279,Lakeview Terrace,2,0
+1975,The Grudge 2,2,0
+33644,How Stella Got Her Groove Back,0,0
+9895,Man of the Year,2,0
+9570,The Black Hole,1,0
+27579,The American,2,0
+16052,Selena,2,0
+40264,Vampires Suck,2,0
+1164,Babel,3,0
+239678,This Is Where I Leave You,2,0
+14359,Doubt,2,0
+3989,Team America: World Police,2,0
+76617,Texas Chainsaw 3D,2,0
+4258,Scary Movie 5,2,0
+20391,Paint Your Wagon,1,-1
+10139,Milk,3,0
+335778,Risen,2,0
+9645,Ghost Ship,2,0
+55465,A Very Harold & Kumar Christmas,2,0
+617,Wild Things,2,0
+48289,The Debt,2,0
+243,High Fidelity,3,0
+8848,The Bank Job,2,0
+38,Eternal Sunshine of the Spotless Mind,3,0
+38303,You Again,2,0
+1266,Street Kings,2,0
+107985,The World's End,3,0
+19901,Daybreakers,2,0
+34016,She's Out of My League,2,0
+59860,Monte Carlo,2,0
+10069,Stay Alive,0,0
+12819,Alpha and Omega,2,0
+9954,The Covenant,2,0
+25132,Shorts,0,0
+577,To Die For,2,0
+328387,Nerve,3,0
+12690,Appaloosa,2,0
+539,Psycho,1,-1
+13596,My Best Friend's Girl,2,0
+226857,Endless Love,2,0
+47941,Under the Rainbow,0,-1
+526,Ladyhawke,1,0
+22796,Simon Birch,0,0
+2355,Reign Over Me,2,0
+5915,Into the Wild,3,0
+9842,School for Scoundrels,2,0
+61012,Silent Hill: Revelation 3D,2,0
+755,From Dusk Till Dawn,3,0
+9470,Kung Fu Hustle,2,0
+7979,The Kite Runner,2,0
+470,21 Grams,3,0
+15644,Paparazzi,0,0
+9582,A Guy Thing,0,0
+22074,Capitalism: A Love Story,2,0
+2428,The Greatest Story Ever Told,1,-1
+290751,Secret in Their Eyes,2,0
+13805,Disaster Movie,2,-1
+4597,Armored,2,0
+9414,The Man Who Knew Too Little,0,0
+63492,What's Your Number?,2,0
+81796,Lockout,2,0
+15092,Crank: High Voltage,2,0
+15005,One Night with the King,0,0
+8198,The Quiet American,0,0
+6963,The Weather Man,2,0
+15070,Undisputed,2,0
+17134,12 Rounds,2,0
+41402,Let Me In,2,0
+146198,Triple 9,2,0
+2639,Deconstructing Harry,2,0
+295964,Burnt,2,0
+11835,Death Sentence,2,0
+14396,Code Name: The Cleaner,0,0
+15673,Connie and Carla,0,0
+42618,Sweet Charity,1,-1
+171274,Inherent Vice,3,0
+109417,Battle of the Year,0,0
+13948,An American Carol,0,-1
+106747,Machete Kills,2,0
+256962,Little Boy,2,0
+48231,A Dangerous Method,2,0
+3509,A Scanner Darkly,2,0
+12142,Alone in the Dark,2,-1
+23367,Bandslam,0,0
+241239,A Most Violent Year,2,0
+3902,I'm Not There.,0,0
+77948,The Cold Light of Day,2,0
+21755,The Brothers Bloom,0,0
+128,Princess Mononoke,3,0
+16608,The Proposition,0,0
+32316,Marci X,0,-1
+7299,Equilibrium,3,0
+13405,The Children of Huang Shi,0,0
+314385,By the Sea,0,0
+10448,Rapa Nui,0,0
+43935,Dylan Dog: Dead of Night,0,0
+44638,The Tempest,0,0
+199373,The Frozen Ground,2,0
+581,Dances with Wolves,3,-1
+52449,Bad Teacher,2,0
+12150,Sea of Love,2,0
+11247,A Cinderella Story,2,0
+4232,Scream,3,0
+694,The Shining,3,-1
+105,Back to the Future,3,0
+11377,House on Haunted Hill,2,0
+41210,The Switch,2,0
+12090,Just Married,2,0
+62630,The Devil's Double,0,0
+29427,The Crazies,2,0
+129,Spirited Away,3,0
+2669,The Bounty,1,0
+13523,Sex Drive,2,0
+25195,Leap Year,2,0
+17277,The Fall of the Roman Empire,1,-1
+50725,Take Me Home Tonight,2,0
+73191,The Nutcracker,0,-1
+10065,The Amityville Horror,2,0
+2757,Adaptation.,3,0
+11683,Land of the Dead,2,0
+1878,Fear and Loathing in Las Vegas,3,0
+23082,The Invention of Lying,2,0
+195589,Neighbors,3,0
+854,The Mask,3,0
+2280,Big,2,0
+496,Borat: Cultural Learnings of America for Make Benefit Glorious Nation of Kazakhstan,2,0
+8835,Legally Blonde,2,0
+157,Star Trek III: The Search for Spock,2,0
+8643,The Exorcism of Emily Rose,3,0
+10402,Deuce Bigalow: Male Gigolo,2,0
+218043,Left Behind,2,-1
+21301,Barbershop 2:  Back in Business,2,0
+10147,Bad Santa,2,0
+816,Austin Powers: International Man of Mystery,2,0
+302688,My Big Fat Greek Wedding 2,2,0
+60307,Diary of a Wimpy Kid: Rodrick Rules,2,0
+106,Predator,3,0
+279,Amadeus,1,-1
+10625,Mean Girls,3,0
+5279,Gosford Park,2,0
+10013,Peggy Sue Got Married,2,0
+194662,Birdman,3,0
+160588,Blue Jasmine,3,0
+9829,United 93,2,0
+10028,Honey,2,0
+790,The Fog,1,0
+43959,Soul Surfer,2,0
+10364,Catch-22,1,-1
+9610,Conan the Destroyer,2,0
+1578,Raging Bull,1,0
+25643,Love Happens,2,0
+44115,127 Hours,3,0
+10560,Center Stage,0,0
+333348,Love the Coopers,2,0
+20483,Catch That Kid,0,0
+321697,Steve Jobs,3,0
+38665,The Legend of the Lone Ranger,0,-1
+2575,The Tailor of Panama,0,0
+11644,Blow Out,1,0
+146227,Getaway,2,0
+68924,The Ice Storm,2,0
+253235,And So It Goes,2,0
+10068,Nine 1/2 Weeks,0,0
+848,Dragonslayer,0,0
+522,Ed Wood,1,0
+130150,Labor Day,2,0
+12246,Mongol: The Rise of Genghis Khan,2,0
+13809,RockNRolla,3,0
+33870,Mao's Last Dancer,0,0
+245703,Midnight Special,2,0
+127560,The Railway Man,2,0
+10017,The Wraith,0,0
+11468,Salton Sea,0,0
+193613,Metallica: Through the Never,0,0
+17436,The Informers,0,-1
+43434,Carlos,1,-1
+8408,Day of the Dead,1,0
+9389,Renaissance,0,0
+9626,Red Sonja,0,0
+75638,Red Lights,2,0
+8363,Superbad,3,0
+8328,Step Up 2: The Streets,2,0
+10982,Hoodwinked!,2,0
+205,Hotel Rwanda,3,0
+1620,Hitman,2,0
+175541,Black Nativity,0,0
+241254,The Prince,2,0
+679,Aliens,3,0
+11113,My Fair Lady,1,-1
+3597,I Know What You Did Last Summer,2,0
+193893,Let's Be Cops,3,0
+9675,Sideways,3,0
+9988,Beerfest,2,0
+948,Halloween,1,-1
+146304,The Best Man Holiday,2,0
+7516,Smokin' Aces,2,0
+41439,Saw: The Final Chapter,2,0
+9429,A Night at the Roxbury,2,0
+38117,Beastly,2,0
+9792,The Hills Have Eyes,2,0
+13960,ATL,0,0
+114150,Pitch Perfect,3,0
+26602,Summer Catch,0,0
+26390,Brooklyn's Finest,2,0
+27759,55 Days at Peking,1,-1
+109428,Evil Dead,2,0
+23049,My Life in Ruins,0,0
+9310,American Dreamz,0,0
+11411,Superman IV: The Quest for Peace,2,0
+7304,Running Scared,2,0
+1491,The Illusionist,3,0
+2989,Roar,0,-1
+10629,Veronica Guerin,0,0
+255343,Escobar: Paradise Lost,2,0
+4723,Southland Tales,0,-1
+25763,Damnation Alley,0,-1
+79694,The Apparition,0,0
+18615,Fur: An Imaginary Portrait of Diane Arbus,0,0
+10673,Wall Street,1,0
+4584,Sense and Sensibility,3,0
+2977,Becoming Jane,2,0
+10760,Sydney White,2,0
+11093,House of Sand and Fog,2,0
+207,Dead Poets Society,3,0
+8467,Dumb and Dumber,3,0
+639,When Harry Met Sally...,2,0
+24226,The Verdict,1,0
+9285,Road Trip,2,0
+74643,The Artist,3,0
+13788,The Unborn,2,0
+83666,Moonrise Kingdom,3,0
+318850,The Young Messiah,0,0
+1417,Pan's Labyrinth,3,0
+16161,Baby Boy,0,0
+49950,The Roommate,2,0
+10956,Joe Dirt,2,0
+9594,Double Impact,2,0
+4638,Hot Fuzz,3,0
+13972,The Women,2,0
+5038,Vicky Cristina Barcelona,2,0
+10571,Boys and Girls,0,0
+19994,Jennifer's Body,2,0
+25166,Drowning Mona,0,0
+12120,My Stepmother is an Alien,0,0
+9800,Philadelphia,3,0
+1090,The Thirteenth Floor,2,0
+9781,Detroit Rock City,0,0
+8009,Highlander,1,0
+3877,Things We Lost in the Fire,0,0
+8854,Steel,0,-1
+152599,The Immigrant,2,0
+68727,Trance,2,0
+12657,Soul Plane,0,0
+8265,Welcome to the Sticks,2,0
+34647,Enter the Void,0,-1
+28178,Hachi: A Dog's Tale,3,0
+264656,The Homesman,2,0
+18777,Slow Burn,0,0
+90,Beverly Hills Cop,3,0
+771,Home Alone,2,-1
+9576,Tootsie,1,0
+744,Top Gun,3,0
+146,"Crouching Tiger, Hidden Dragon",3,0
+14,American Beauty,3,0
+45269,The King's Speech,3,0
+9493,Twins,2,0
+22556,The Yellow Handkerchief,0,0
+873,The Color Purple,1,-1
+33196,Tidal Wave,0,0
+205596,The Imitation Game,3,0
+16769,Coal Miner's Daughter,1,-1
+33217,Diary of a Wimpy Kid,2,0
+132232,Mama,2,0
+11153,National Lampoon's Vacation,1,0
+208134,Bad Grandpa,2,0
+1165,The Queen,2,0
+4011,Beetlejuice,3,0
+17202,Why Did I Get Married?,0,0
+65086,The Woman in Black,2,0
+10053,When a Stranger Calls,2,0
+11870,Big Fat Liar,2,0
+11778,The Deer Hunter,1,-1
+586,Wag the Dog,2,0
+18736,The Lizzie McGuire Movie,2,0
+134411,Snitch,2,0
+287903,Krampus,2,0
+9276,The Faculty,2,0
+2142,Cop Land,2,0
+11397,Not Another Teen Movie,2,0
+77016,End of Watch,3,0
+11478,The Skulls,2,0
+266856,The Theory of Everything,3,0
+10564,Where the Heart Is,2,0
+947,Lawrence of Arabia,1,-1
+24150,Halloween II,2,0
+228970,Wild,3,0
+18405,The Last House on the Left,2,0
+6961,The Wedding Date,2,0
+11442,Halloween: Resurrection,2,0
+2493,The Princess Bride,3,0
+14047,The Great Debaters,2,0
+64690,Drive,3,0
+11132,Confessions of a Teenage Drama Queen,2,0
+17127,The Object of My Affection,0,0
+1562,28 Weeks Later,2,0
+232679,When the Game Stands Tall,2,0
+17880,Because of Winn-Dixie,0,0
+14736,Love & Basketball,0,0
+23706,All About Steve,2,0
+9100,The Craft,2,0
+116,Match Point,3,0
+1245,The Remains of the Day,1,0
+4995,Boogie Nights,3,0
+14012,Flicka,0,0
+12212,Urban Legends: Final Cut,2,0
+8975,The Marine,2,0
+342521,Keanu,2,0
+45272,Country Strong,0,0
+9424,Disturbing Behavior,0,0
+97367,The Place Beyond the Pines,3,0
+254904,The November Man,2,0
+12162,The Hurt Locker,3,0
+11495,Firestarter,1,0
+64689,Killing Them Softly,2,0
+157849,A Most Wanted Man,2,0
+37003,U2 3D,0,-1
+12211,Highlander: Endgame,2,0
+51828,One Day,2,0
+22798,Whip It,2,0
+7501,Knockaround Guys,0,0
+97430,The Man with the Iron Fists,2,0
+12257,Home Fries,0,0
+14024,Raise Your Voice,2,0
+115,The Big Lebowski,3,0
+7874,Black Snake Moan,2,0
+4911,Dark Blue,0,0
+1988,A Mighty Heart,0,0
+16222,Whatever It Takes,0,0
+9557,Boat Trip,0,0
+8321,In Bruges,3,0
+10186,The Rocker,2,0
+25704,Post Grad,0,0
+133694,Promised Land,2,0
+19265,Whatever Works,2,0
+36047,The In Crowd,0,-1
+8053,The Three Burials of Melquiades Estrada,2,0
+5236,Kiss Kiss Bang Bang,2,0
+6552,Idle Hands,0,0
+1018,Mulholland Drive,3,0
+42188,Never Let Me Go,2,0
+6687,Transsiberian,0,0
+8461,Funny Games,2,0
+19,Metropolis,1,-1
+10045,District B13,2,0
+400,Things to Do in Denver When You're Dead,0,0
+253450,The Assassin,0,0
+16353,Ong Bak 2,0,0
+23759,Centurion,2,0
+24206,Silent Trigger,0,-1
+10185,The Midnight Meat Train,2,0
+31668,All The Queen's Men,0,-1
+13501,The Good Night,0,-1
+172391,Khumba,0,0
+137,Groundhog Day,3,0
+264999,Magic Mike XXL,2,0
+454,Romeo + Juliet,3,0
+53457,Sarah's Key,2,0
+33,Unforgiven,3,0
+1951,Manderlay,0,-1
+12405,Slumdog Millionaire,3,0
+10998,Fatal Attraction,2,0
+114,Pretty Woman,3,0
+2604,Born on the Fourth of July,3,0
+864,Cool Runnings,2,0
+14435,My Bloody Valentine,2,0
+1931,Stomp the Yard,2,0
+691,The Spy Who Loved Me,1,0
+9877,Urban Legend,2,0
+12227,White Fang,2,0
+71688,The Iron Lady,2,0
+8291,Poetic Justice,0,0
+13950,All About the Benjamins,0,0
+12158,Vampire in Brooklyn,0,0
+11586,Exorcist II: The Heretic,2,-1
+12403,A Perfect Getaway,2,0
+34563,Our Family Wedding,0,0
+10368,Tea with Mussolini,0,0
+14434,I Think I Love My Wife,0,0
+11470,Jason X,2,0
+24940,Head Over Heels,0,0
+82679,Fun Size,0,0
+2013,The Diving Bell and the Butterfly,2,0
+1440,Little Children,2,0
+18041,Gossip,0,0
+87729,Jefferson in Paris,0,-1
+44754,Margaret,0,-1
+43949,Flipped,2,0
+142,Brokeback Mountain,3,0
+10712,Far from Heaven,2,0
+243938,Hot Tub Time Machine 2,2,0
+10876,Quills,0,0
+86838,Seven Psychopaths,2,0
+613,Downfall,3,0
+1913,The Sea Inside,2,0
+97370,Under the Skin,2,0
+801,"Good Morning, Vietnam",1,0
+70829,The Last Godfather,0,-1
+54518,Justin Bieber: Never Say Never,2,0
+44214,Black Swan,3,0
+240,The Godfather: Part II,1,-1
+9816,Save the Last Dance,2,0
+10131,A Nightmare on Elm Street 4: The Dream Master,2,0
+339984,Miracles from Heaven,2,0
+8859,"Dude, Where’s My Car?",2,0
+11967,Young Guns,2,0
+239563,St. Vincent,3,0
+222899,About Last Night,2,0
+4951,10 Things I Hate About You,3,0
+332567,The Shallows,2,0
+1954,The Butterfly Effect,3,0
+22345,Baby Geniuses,0,-1
+9448,The Big Hit,0,0
+11186,Child's Play 2,2,0
+136835,No Good Deed,2,0
+5876,The Mist,3,0
+264660,Ex Machina,3,0
+492,Being John Malkovich,3,0
+238603,Earth to Echo,2,0
+10691,Crazy/Beautiful,0,0
+1251,Letters from Iwo Jima,3,0
+5172,The Astronaut Farmer,0,0
+58680,Woo,0,0
+264644,Room,3,0
+11592,Serial Mom,0,0
+16406,Dick,0,0
+3682,54,2,0
+107811,21 & Over,2,0
+2266,"Paris, je t'aime",0,0
+144340,Admission,2,0
+28211,Chloe,2,0
+47502,Faithful,0,-1
+9950,Find Me Guilty,0,0
+84892,The Perks of Being a Wallflower,3,0
+24227,Excessive Force,0,-1
+9672,Infamous,0,0
+157544,The Vatican Tapes,0,0
+59678,Attack the Block,2,0
+79777,In the Land of Blood and Honey,0,0
+158011,The Call,2,0
+8952,I Love You Phillip Morris,2,0
+62204,Quest for Fire,1,0
+13435,Antwone Fisher,2,0
+319,True Romance,3,0
+9504,Glengarry Glen Ross,1,0
+26688,Sorority Row,2,0
+6615,Lars and the Real Girl,2,0
+14574,The Boy in the Striped Pyjamas,3,0
+16,Dancer in the Dark,3,0
+21612,The Funeral,0,0
+36691,Solitary Man,0,0
+23631,Machete,2,0
+45324,Casino Jack,0,0
+12144,The Land Before Time,2,0
+56601,The Perfect Game,0,-1
+9552,The Exorcist,1,0
+578,Jaws,1,0
+2105,American Pie,3,0
+126319,Ernest & Celestine,0,-1
+10136,The Golden Child,2,0
+67660,Think Like a Man,2,0
+10611,Barbershop,2,0
+154,Star Trek II: The Wrath of Khan,1,0
+3049,Ace Ventura: Pet Detective,2,0
+860,WarGames,1,0
+9281,Witness,1,0
+75674,Act of Valor,2,0
+9762,Step Up,3,0
+184,Jackie Brown,3,0
+13335,Harold & Kumar Escape from Guantanamo Bay,2,0
+76726,Chronicle,3,0
+10269,Yentl,1,-1
+36819,Time Bandits,1,0
+17130,Crossroads,2,0
+57214,Project X,2,0
+11202,Patton,1,-1
+9357,One Hour Photo,2,0
+13812,Quarantine,2,0
+9030,The Eye,2,0
+19084,Johnson Family Vacation,0,0
+8386,How High,2,0
+1360,Frida,3,0
+101267,Katy Perry: Part of Me,0,0
+222935,The Fault in Our Stars,3,0
+10220,Rounders,2,0
+31915,Prophecy,0,-1
+11601,Stir of Echoes,2,0
+205220,Philomena,3,0
+14191,Aquamarine,2,0
+286565,Paper Towns,3,0
+129670,Nebraska,3,0
+34549,Max Keeble's Big Move,0,0
+57157,Young Adult,2,0
+1948,Crank,2,0
+46889,Living Out Loud,0,0
+387,Das Boot,1,-1
+60599,Arbitrage,2,0
+227719,Project Almanac,2,0
+12088,Fortress,0,0
+14799,For Your Consideration,0,0
+7510,Running with Scissors,0,0
+31246,From Justin to Kelly,0,-1
+61752,Girl 6,0,0
+10362,Two Lovers,0,0
+1255,The Host,2,0
+179144,The Great Beauty,3,0
+86825,Stoker,2,0
+844,2046,2,0
+38448,Ondine,0,0
+327,Brother,0,0
+21345,City of Life and Death,0,0
+173931,Legend of a Rabbit,0,-1
+61984,Space Battleship Yamato,0,0
+50601,5 Days of War,0,-1
+236751,Heaven is for Real,2,0
+107,Snatch,3,0
+8913,Pet Sematary,2,0
+927,Gremlins,3,0
+11,Star Wars,3,0
+291870,Dirty Grandpa,2,0
+907,Doctor Zhivago,1,-1
+45317,The Fighter,3,0
+12094,Jackass Number Two,2,0
+10377,My Cousin Vinny,1,0
+249164,If I Stay,3,0
+9942,Major League,2,0
+1817,Phone Booth,2,0
+10229,A Walk to Remember,3,0
+687,Dead Man Walking,1,0
+796,Cruel Intentions,2,0
+22804,Saw VI,2,0
+10156,History of the World: Part I,1,0
+12837,The Secret Life of Bees,2,0
+17708,Corky Romano,0,0
+13937,Raising Cain,0,0
+31909,Invaders from Mars,0,0
+167073,Brooklyn,3,0
+3175,Barry Lyndon,1,-1
+14369,Out Cold,0,0
+16888,The Ladies Man,0,0
+121826,Quartet,2,0
+10646,Tomcats,0,0
+12149,Frailty,2,0
+304357,Woman in Gold,3,0
+20009,Slackers,0,0
+1587,What's Eating Gilbert Grape,3,0
+30973,The Visual Bible: The Gospel of John,0,-1
+63020,The Perez Family,0,-1
+86829,Inside Llewyn Davis,3,0
+13888,Return to the Blue Lagoon,0,0
+42345,The Molly Maguires,0,-1
+11917,Saw V,2,0
+14395,Kabhi Alvida Naa Kehna,0,-1
+24137,An Ideal Husband,0,0
+62,2001: A Space Odyssey,1,-1
+601,E.T. the Extra-Terrestrial,3,0
+13067,In the Land of Women,2,0
+88641,There Goes My Baby,0,-1
+96399,For Greater Glory - The True Story of Cristiada,0,0
+489,Good Will Hunting,3,0
+214,Saw III,2,0
+10890,Stripes,1,0
+1588,Bring It On,2,0
+316727,The Purge: Election Year,2,0
+10314,She's All That,2,0
+663,Saw IV,2,0
+11804,White Noise,2,0
+16781,Madea's Family Reunion,0,0
+11873,The Color of Money,1,0
+9289,The Longest Day,1,-1
+10414,The Mighty Ducks,2,0
+1970,The Grudge,2,0
+9614,Happy Gilmore,2,0
+8922,Jeepers Creepers,2,0
+1648,Bill & Ted's Excellent Adventure,2,0
+17917,Oliver!,1,-1
+74534,The Best Exotic Marigold Hotel,3,0
+19405,Recess: School's Out,0,0
+9355,Mad Max Beyond Thunderdome,2,0
+10999,Commando,2,0
+321258,The Boy,2,0
+44040,Devil,2,0
+10426,Friday After Next,2,0
+280092,Insidious: Chapter 3,2,0
+13938,The Last Dragon,0,0
+10163,The Lawnmower Man,2,0
+12182,Nick and Norah's Infinite Playlist,2,0
+1832,Dogma,2,0
+15301,Twilight Zone: The Movie,1,0
+10135,Road House,2,0
+26352,A Low Down Dirty Shame,0,0
+20616,Swimfan,0,0
+9794,Employee of the Month,2,0
+15037,Can't Hardly Wait,2,0
+227,The Outsiders,1,0
+294272,Pete's Dragon,2,0
+11336,The Dead Zone,1,0
+283445,Sinister 2,2,0
+88036,Sparkle,0,0
+22824,The Fourth Kind,2,0
+11545,Rushmore,2,0
+42684,Skyline,2,0
+268238,The Second Best Exotic Marigold Hotel,2,0
+41823,Mo' Better Blues,0,0
+9362,Tremors,2,0
+9902,Wrong Turn,2,0
+14729,The Long Riders,0,0
+9455,The Corruptor,0,0
+103731,Mud,3,0
+10090,Reno 911!: Miami,0,0
+75900,My Week with Marilyn,2,0
+9515,The Matador,0,0
+328425,The Gift,2,0
+1542,Office Space,2,0
+10490,Drop Dead Gorgeous,0,0
+87093,Big Eyes,2,0
+10029,Very Bad Things,0,0
+11507,Body Double,1,0
+37931,MacGruber,0,0
+87818,Movie 43,2,0
+88005,Seeking a Friend for the End of the World,2,0
+73,American History X,3,0
+14283,The Red Violin,0,0
+209403,Bad Words,2,0
+7942,"Run, Fatboy, Run",2,0
+73247,Heartbeeps,0,-1
+253331,Black or White,2,0
+9952,Rescue Dawn,2,0
+256924,Danny Collins,2,0
+82532,"Jeff, Who Lives at Home",0,0
+2088,Romeo Is Bleeding,0,0
+10388,The Limey,0,0
+1640,Crash,3,0
+25520,The House of Mirth,0,-1
+329440,The Forest,2,0
+47890,Sphinx,0,-1
+252512,While We're Young,2,0
+55720,A Better Life,0,0
+29076,Gun Shy,0,0
+68812,The Iceman,2,0
+73567,Killer Joe,2,0
+41479,The Joneses,0,0
+1989,My Blueberry Nights,2,0
+12779,Swept Away,0,0
+13191,"War, Inc.",0,0
+101173,Coriolanus,0,0
+20178,World's Greatest Dad,0,0
+78149,"An Alan Smithee Film: Burn, Hollywood, Burn",0,-1
+245846,Strangerland,0,-1
+16614,Adventureland,2,0
+9700,The Lost City,0,0
+10471,Next Friday,2,0
+667,You Only Live Twice,1,0
+86837,Amour,2,0
+10306,Poltergeist III,0,0
+11576,"It's a Mad, Mad, Mad, Mad World",1,-1
+219,Volver,3,0
+62215,Melancholia,3,0
+348,Alien,3,0
+30497,The Texas Chain Saw Massacre,1,-1
+27586,The Runaways,0,0
+14811,Fiddler on the Roof,1,-1
+660,Thunderball,1,0
+40794,Loose Cannons,0,0
+9400,Set It Off,0,0
+16162,The Best Man,0,0
+10585,Child's Play,2,0
+2359,Sicko,2,0
+238636,The Purge: Anarchy,3,0
+11282,Harold & Kumar Go to White Castle,2,0
+14181,Boiler Room,2,0
+1621,Trading Places,3,0
+9656,Black Christmas,0,0
+1619,The Way of the Gun,0,0
+9685,Igby Goes Down,0,0
+14425,PCU,0,0
+15568,Gracie,0,0
+67675,Glee: The Concert Movie,0,0
+250349,Barbecue,0,0
+39806,Princess Kaiulani,0,-1
+15699,Opal Dream,0,-1
+17926,Undiscovered,0,-1
+9671,Crocodile Dundee,2,0
+13483,Awake,2,0
+1547,The Lost Boys,2,0
+25196,Crazy Heart,2,0
+16323,The Rose,1,-1
+175528,Baggage Claim,0,0
+8069,Barbarella,1,-1
+16727,The Namesake,0,0
+272693,The DUFF,2,0
+10696,Glitter,0,-1
+29963,Bright Star,0,0
+26022,My Name Is Khan,3,0
+152747,All Is Lost,2,0
+62676,Limbo,0,-1
+1116,The Wind That Shakes the Barley,0,0
+185008,Yeh Jawaani Hai Deewani,0,-1
+11620,Quo Vadis,1,-1
+680,Pulp Fiction,3,-1
+242582,Nightcrawler,3,0
+11217,Club Dread,0,0
+15121,The Sound of Music,1,-1
+2619,Splash,1,0
+773,Little Miss Sunshine,3,0
+235,Stand by Me,3,0
+170,28 Days Later,3,0
+10734,Escape from Alcatraz,1,0
+37964,Brown Sugar,0,0
+40807,50/50,2,0
+225565,That Awkward Moment,2,0
+668,On Her Majesty's Secret Service,1,-1
+11596,New Nightmare,2,0
+14429,Drive Me Crazy,0,0
+13751,Akeelah and the Bee,0,0
+9490,Half Baked,0,0
+14536,New in Town,2,0
+1359,American Psycho,3,0
+9962,The Good Girl,0,0
+15049,Bon Cop Bad Cop,0,0
+22821,The Boondock Saints II: All Saints Day,2,0
+37735,Easy A,3,0
+10873,Shadow of the Vampire,0,0
+51588,Prom,0,0
+291270,Anomalisa,2,0
+44009,Another Year,0,0
+13154,Showdown in Little Tokyo,0,0
+43923,It's Kind of a Funny Story,2,0
+26306,Prefontaine,0,0
+198277,Begin Again,3,0
+7870,Down in the Valley,0,0
+13072,Brooklyn Rules,0,0
+10288,Fido,0,0
+44147,Wild Target,0,0
+13197,10th & Wolf,0,0
+251321,Aloft,0,-1
+149,Akira,1,-1
+10425,The Death and Life of Bobby Z,0,0
+49081,The Rocket: The Legend of Rocket Richard,0,-1
+302,Swimming Pool,0,0
+403,Driving Miss Daisy,2,0
+33542,Rumble in the Bronx,2,0
+9388,Thank You for Smoking,2,0
+1691,Hostel: Part II,2,0
+24684,An Education,2,0
+2610,Shopgirl,0,0
+11022,Narc,0,0
+34341,Men with Brooms,0,-1
+36046,The Work and the Glory,0,-1
+12569,Extract,2,0
+73873,Albert Nobbs,0,0
+7735,The Wave,2,0
+301365,The Neon Demon,2,0
+25941,Harry Brown,2,0
+7326,Juno,3,0
+681,Diamonds Are Forever,1,0
+238,The Godfather,3,-1
+535,Flashdance,1,0
+19913,(500) Days of Summer,3,0
+713,The Piano,1,0
+77930,Magic Mike,2,0
+253,Live and Let Die,1,0
+57119,Jumping the Broom,0,0
+3291,"Good Night, and Good Luck.",2,0
+398,Capote,2,0
+8068,Desperado,2,0
+10803,Logan's Run,1,0
+682,The Man with the Golden Gun,1,0
+10117,Action Jackson,0,0
+79316,Devil's Due,2,0
+2074,Flirting with Disaster,0,0
+308639,Dope,2,0
+22314,In Too Deep,0,0
+2662,House of 1000 Corpses,2,0
+12573,A Serious Man,2,0
+241771,Beyond the Lights,0,0
+11051,The Last Temptation of Christ,1,-1
+14578,Outside Providence,0,0
+16651,The Other Side of Heaven,0,0
+4251,Veer-Zaara,1,-1
+14112,Auto Focus,0,0
+71859,We Need to Talk About Kevin,2,0
+33676,Losin' It,0,-1
+30128,I Hope They Serve Beer in Hell,0,0
+44835,Hesher,0,0
+306745,Freeheld,0,0
+47088,The Extra Man,0,0
+110402,Hard to Be a God,0,-1
+27004,Ca$h,0,-1
+8374,The Boondock Saints,0,-1
+164372,The Snow Queen,0,0
+13001,Stargate: The Ark of Truth,0,0
+9571,Dazed and Confused,1,0
+82505,House at the End of the Street,2,0
+46738,Incendies,3,0
+250546,Annabelle,2,0
+650,Boyz n the Hood,1,0
+16620,La Bamba,1,0
+11033,Dressed to Kill,1,0
+9430,Go,2,0
+8998,Friends with Money,0,0
+10514,The Andromeda Strain,1,0
+76025,Shame,2,0
+4836,Layer Cake,2,0
+14631,The Work and the Glory II: American Zion,0,-1
+87499,The East,0,0
+18923,A Home at the End of the World,0,0
+28089,The Messenger,0,0
+218,The Terminator,3,0
+338,"Good bye, Lenin!",2,0
+10925,The Return of the Living Dead,1,0
+2293,Mallrats,0,0
+621,Grease,1,0
+792,Platoon,3,0
+1777,Fahrenheit 9/11,2,0
+642,Butch Cassidy and the Sundance Kid,1,0
+433,Mary Poppins,1,-1
+1725,West Side Story,1,-1
+11977,Caddyshack,1,0
+16158,The Wood,0,0
+629,The Usual Suspects,3,0
+10160,A Nightmare on Elm Street 5: The Dream Child,2,0
+11452,National Lampoon’s Van Wilder,2,0
+12163,The Wrestler,3,0
+32275,Duel in the Sun,1,-1
+1103,Escape from New York,1,0
+14144,Daddy Day Camp,0,0
+10622,Mr. Nice Guy,0,0
+13370,A Mighty Wind,0,0
+10215,Sliding Doors,2,0
+25066,Tales from the Hood,0,0
+1523,The Last King of Scotland,3,0
+11361,Halloween 5: The Revenge of Michael Myers,0,0
+92591,Bernie,0,0
+57612,Dolphins and Whales: Tribes of the Ocean,0,-1
+15256,200 Cigarettes,0,0
+83686,The Words,2,0
+28053,City Island,0,0
+67913,The Guard,2,0
+13991,College,0,0
+1443,The Virgin Suicides,2,0
+231576,Wish I Was Here,0,0
+16172,Simply Irresistible,0,0
+15797,Only the Strong,0,0
+13537,Shattered Glass,0,0
+20794,Novocaine,0,0
+576,The Wild Bunch,1,-1
+13990,The Wackness,0,0
+27549,Beastmaster 2: Through the Portal of Time,0,-1
+59728,The 5th Quarter,0,-1
+58882,Snow Flower and the Secret Fan,0,-1
+13827,"Surfer, Dude",0,-1
+97614,Deadfall,0,-1
+837,Videodrome,1,-1
+1555,The Spanish Apartment,0,0
+244783,Song One,0,-1
+16564,Winter in Wartime,0,0
+3482,The Train,1,-1
+8982,The Protector,2,0
+455,Bend It Like Beckham,2,0
+14351,Crossover,0,-1
+10664,[REC]²,2,0
+9277,The Sting,1,-1
+9443,Chariots of Fire,1,0
+11901,High Plains Drifter,1,0
+33155,Galaxina,0,-1
+321,Mambo Italiano,0,0
+4997,Wonderland,0,0
+925,Do the Right Thing,1,0
+7913,Rang De Basanti,0,-1
+230266,Miss Julie,0,0
+215,Saw II,2,0
+333371,10 Cloverfield Lane,3,0
+9012,Jackass: The Movie,2,0
+345911,Lights Out,2,0
+72571,Paranormal Activity 3,2,0
+242512,Ouija,2,0
+10072,A Nightmare on Elm Street 3: Dream Warriors,1,0
+211954,Instructions Not Included,2,0
+82990,Paranormal Activity 4,2,0
+29912,The Robe,1,-1
+11843,The Return of the Pink Panther,1,0
+11284,Freddy's Dead: The Final Nightmare,2,0
+504,Monster,2,0
+173,"20,000 Leagues Under the Sea",1,-1
+227348,Paranormal Activity: The Marked Ones,2,0
+1955,The Elephant Man,1,0
+152532,Dallas Buyers Club,3,0
+243940,The Lazarus Effect,2,0
+77,Memento,3,0
+157547,Oculus,2,0
+2295,Clerks II,2,0
+71,Billy Elliot,3,0
+147773,The Way Way Back,2,0
+24266,The Man from Snowy River,0,0
+59968,Our Idiot Brother,2,0
+323677,Race,3,0
+256274,"As Above, So Below",2,0
+284293,Still Alice,3,0
+24973,The Egyptian,1,-1
+21610,Nighthawks,1,0
+10283,Friday the 13th Part VIII: Jason Takes Manhattan,0,0
+8346,My Big Fat Greek Wedding,2,0
+122081,Spring Breakers,2,0
+10987,Halloween: The Curse of Michael Myers,0,0
+1391,Y Tu Mamá También,2,0
+747,Shaun of the Dead,3,0
+26748,Lone Star,0,0
+11357,Halloween 4: The Return of Michael Myers,0,0
+14854,Lone Wolf McQuade,0,0
+50357,Apollo 18,2,0
+13090,Sunshine Cleaning,2,0
+192141,No Escape,2,0
+29996,Solomon and Sheba,1,-1
+351819,Fifty Shades of Black,2,0
+11042,The Barbarian Invasions,0,0
+17339,Force 10 from Navarone,1,0
+335,Once Upon a Time in the West,1,-1
+15745,Made,0,0
+17431,Moon,3,0
+78394,Sea Rex 3D: Journey to a Prehistoric World,0,-1
+10217,The Sweet Hereafter,0,0
+46332,Of Gods and Men,0,0
+13996,Bottle Shock,0,0
+1024,Heavenly Creatures,0,0
+343795,90 Minutes in Heaven,0,0
+45658,Everything Must Go,0,0
+16148,Zero Effect,0,0
+4553,The Machinist,2,0
+245916,Kill the Messenger,0,0
+27585,Rabbit Hole,0,0
+1415,Party Monster,0,0
+313922,Green Room,2,0
+199933,Atlas Shrugged Part III: Who is John Galt?,0,-1
+13685,Bottle Rocket,0,-1
+46838,Tucker and Dale vs Evil,2,0
+298312,The Visit,2,0
+11600,Redacted,0,0
+31175,Soul Kitchen,0,0
+12498,Sling Blade,1,-1
+77949,The Awakening,0,-1
+1690,Hostel,2,0
+64720,Take Shelter,0,0
+16337,The Texas Chainsaw Massacre 2,0,0
+11577,Pat Garrett & Billy the Kid,1,0
+77987,Only God Forgives,2,0
+9336,Police Academy,1,0
+5689,The Blue Lagoon,1,0
+712,Four Weddings and a Funeral,3,0
+13342,Fast Times at Ridgemont High,1,0
+10339,Moby Dick,1,-1
+1429,25th Hour,3,0
+9303,Bound,0,0
+641,Requiem for a Dream,1,-1
+252680,Moms' Night Out,0,0
+141,Donnie Darko,3,-1
+39800,Life During Wartime,0,0
+36419,After.Life,0,0
+510,One Flew Over the Cuckoo's Nest,1,-1
+375290,Airlift,0,-1
+116613,The Sweeney,0,0
+1088,Whale Rider,2,0
+3040,Night Watch,2,0
+11386,The Crying Game,1,0
+10246,Porky's,1,0
+10331,Night of the Living Dead,1,-1
+153,Lost in Translation,3,0
+703,Annie Hall,1,-1
+27191,The Greatest Show on Earth,1,-1
+1365,Monster's Ball,2,0
+287424,Maggie,0,-1
+451,Leaving Las Vegas,1,0
+241251,The Boy Next Door,2,-1
+40494,Trapeze,1,-1
+39781,The Kids Are All Right,2,0
+8337,They Live,1,0
+5925,The Great Escape,1,-1
+146203,The Last Exorcism Part II,0,0
+85350,Boyhood,3,-1
+512,Scoop,2,0
+13408,The Wash,0,0
+47816,3 Strikes,0,0
+11536,The Misfits,1,-1
+2370,Topaz,1,-1
+9809,Let's Go to Prison,0,0
+5,Four Rooms,0,0
+11013,Secretary,2,0
+10132,Talk Radio,0,0
+8141,You Kill Me,0,0
+48572,Red State,0,0
+14517,Mirrormask,0,0
+157847,Joe,0,0
+25719,Shooting Fish,0,-1
+48309,Prison,0,-1
+44945,Trust,0,-1
+111190,Adore,0,0
+54580,Mondays in the Sun,0,0
+52015,Stake Land,0,-1
+60422,Another Happy Day,0,0
+81390,A Lonely Place to Die,0,0
+22301,Hell's Angels,1,-1
+874,A Man for All Seasons,1,0
+10774,Network,1,0
+770,Gone with the Wind,1,-1
+29715,Major Dundee,0,-1
+25209,Annie Get Your Gun,1,-1
+37495,Four Lions,0,0
+34769,Defendor,0,-1
+35032,The Pirate,1,-1
+8618,The History Boys,0,0
+3116,Midnight Cowboy,1,0
+9427,The Full Monty,2,0
+813,Airplane!,1,0
+10634,Friday,2,0
+9516,Menace II Society,0,0
+16288,Creepshow 2,0,0
+23330,The Ballad of Cable Hogue,1,-1
+18900,In Cold Blood,1,0
+27029,The Nun's Story,1,-1
+26268,Harper,1,-1
+573,Frenzy,1,0
+310131,The Witch,2,0
+11363,She's the One,0,0
+3033,Gods and Monsters,0,0
+25376,The Secret in Their Eyes,3,0
+765,Evil Dead II,1,0
+46146,Troll Hunter,0,0
+14256,Winter Passing,0,0
+12535,High Anxiety,1,0
+1667,March of the Penguins,2,0
+50839,Margin Call,2,0
+13973,Choke,0,0
+244786,Whiplash,3,-1
+598,City of God,3,-1
+11129,Human Traffic,0,0
+103663,The Hunt,3,0
+301748,The Opposite Sex,0,-1
+805,Rosemary's Baby,1,-1
+11697,The Man Who Shot Liberty Valance,1,0
+55347,Beginners,0,0
+8469,Animal House,1,0
+658,Goldfinger,1,-1
+1585,It's a Wonderful Life,1,-1
+627,Trainspotting,3,0
+41436,Paranormal Activity 2,2,0
+1430,Bowling for Columbine,2,0
+10014,A Nightmare on Elm Street Part 2: Freddy's Revenge,2,0
+11257,A Room with a View,1,0
+158015,The Purge,2,0
+82507,Sinister,3,0
+20337,Martin Lawrence Live: Runteldat,0,-1
+261,Cat on a Hot Tin Roof,1,-1
+1685,Beneath the Planet of the Apes,1,0
+20737,Air Bud,0,0
+10991,Pokémon: Spell of the Unknown,2,0
+10225,Friday the 13th Part VI: Jason Lives,0,0
+826,The Bridge on the River Kwai,1,-1
+34086,Spaced Invaders,0,-1
+5854,Family Plot,1,-1
+284,The Apartment,1,-1
+10285,Jason Goes to Hell: The Final Friday,0,0
+5780,Torn Curtain,1,0
+292,Dave Chappelle's Block Party,0,0
+22013,Elmer Gantry,1,-1
+821,Judgment at Nuremberg,1,-1
+3089,Red River,1,-1
+132344,Before Midnight,2,0
+15158,Phantasm II,0,0
+44634,Woman Thou Art Loosed,0,-1
+10557,East Is East,0,0
+28005,Kama Sutra - A Tale of Love,0,0
+252,Willy Wonka & the Chocolate Factory,1,-1
+18892,Jawbreaker,0,0
+549,Basquiat,0,0
+868,Tsotsi,0,0
+10683,Happiness,1,0
+246403,Tusk,0,0
+670,Oldboy,3,-1
+49010,Hobo with a Shotgun,0,0
+24469,Fish Tank,0,0
+84174,Bachelorette,2,0
+38541,The Divide,0,-1
+234212,Demonic,0,0
+26039,Point Blank,1,-1
+666,Central Station,0,0
+248,Pocketful of Miracles,1,-1
+43942,Freakonomics,0,-1
+10476,Hustle & Flow,0,0
+239,Some Like It Hot,1,-1
+10281,Friday the 13th Part VII: The New Blood,0,0
+630,The Wizard of Oz,1,-1
+3034,Young Frankenstein,1,0
+13025,Diary of the Dead,0,0
+17264,The Black Stallion,1,0
+15875,Donovan's Reef,1,-1
+43306,A Guy Named Joe,1,-1
+11072,Blazing Saddles,1,0
+9730,Friday the 13th: The Final Chapter,1,0
+209274,Ida,0,0
+291,Riding Giants,0,-1
+14139,Timecrimes,0,0
+872,Singin' in the Rain,1,-1
+139038,A Haunted House,2,0
+126509,2016: Obama's America,0,-1
+10676,Halloween III: Season of the Witch,0,0
+1687,Escape from the Planet of the Apes,1,-1
+24748,Hud,1,0
+401,Garden State,2,0
+76,Before Sunrise,1,0
+84329,Robot & Frank,0,0
+157386,The Spectacular Now,2,0
+46849,Eye of the Dolphin,0,-1
+20764,Sleep Dealer,0,0
+45132,Super,0,0
+49471,Get on the Bus,0,-1
+7512,Idiocracy,2,0
+11798,This Is England,0,0
+43546,Bathing Beauty,1,-1
+17820,Show Boat,1,-1
+756,Fantasia,1,-1
+9728,Friday the 13th Part III,1,0
+9731,Friday the 13th: A New Beginning,0,0
+43610,The Valley of Decision,1,-1
+887,The Best Years of Our Lives,1,-1
+8329,[REC],2,0
+657,From Russia with Love,1,-1
+11561,Sleeper,1,0
+270303,It Follows,3,0
+11624,Everything You Always Wanted to Know About Sex *But Were Afraid to Ask,1,-1
+595,To Kill a Mockingbird,1,-1
+8810,Mad Max 2: The Road Warrior,1,0
+226,Boys Don't Cry,1,0
+92182,Silent House,0,0
+582,The Lives of Others,3,-1
+72213,Courageous,0,0
+990,The Hustler,1,-1
+55604,Boom Town,1,-1
+9662,The Triplets of Belleville,0,-1
+80,Before Sunset,2,0
+55,Amores perros,1,-1
+11023,Thirteen,0,0
+33667,Gentleman's Agreement,1,-1
+39013,Winter's Bone,2,0
+43839,Alexander's Ragtime Band,1,-1
+44639,Inside Job,0,0
+301351,We Are Your Friends,2,0
+7873,Harsh Times,0,0
+331190,Captive,0,0
+15186,Full Frontal,0,0
+1378,Shortbus,0,0
+8885,Waltz with Bashir,0,0
+48382,"The Book of Mormon Movie, Volume 1: The Journey",0,-1
+12901,No End in Sight,0,0
+250124,The Diary of a Teenage Girl,0,0
+12228,Inside Deep Throat,0,0
+42889,The Virginity Hit,0,-1
+10656,Subway,0,-1
+24746,Six-String Samurai,0,-1
+12109,It's All Gone Pete Tong,0,0
+27023,Saint John of Las Vegas,0,-1
+273899,Stonewall,0,-1
+20653,Roadside Romeo,0,-1
+28260,Return of the Living Dead 3,0,-1
+13075,Sherrybaby,0,0
+115210,Stitches,0,-1
+11302,Bananas,1,-1
+26388,Buried,2,0
+38358,The Last Exorcism,2,0
+702,A Streetcar Named Desire,1,-1
+935,Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb,1,-1
+84175,Beasts of the Southern Wild,0,0
+1705,Battle for the Planet of the Apes,1,0
+50875,Higher Ground,0,-1
+4929,Hang 'em High,1,0
+104,Run Lola Run,0,0
+10894,May,0,-1
+1688,Conquest of the Planet of the Apes,1,-1
+43947,I Spit on Your Grave,0,0
+24066,"Happy, Texas",0,0
+191714,The Lunchbox,0,0
+34106,You Can't Take It With You,1,-1
+11426,From Here to Eternity,1,-1
+13909,She Wore a Yellow Ribbon,1,-1
+592,The Conversation,1,-1
+10758,Waitress,0,0
+11690,Bloodsport,1,0
+3083,Mr. Smith Goes to Washington,1,-1
+9344,Kids,0,0
+10707,The Squid and the Whale,0,0
+15647,Kissing Jessica Stein,0,-1
+4174,Spellbound,1,-1
+9464,Buffalo '66,0,0
+49018,Insidious,3,0
+13820,Repo Man,0,0
+17113,The Ballad of Jack and Rose,0,0
+129139,The To Do List,0,0
+507,Killing Zoe,0,-1
+4012,The Believer,0,0
+10972,Session 9,0,-1
+1961,My Name Is Bruce,0,-1
+23963,Pontypool,0,-1
+104755,The Lords of Salem,0,0
+408,Snow White and the Seven Dwarfs,1,-1
+39209,Shalako,0,-1
+100,"Lock, Stock and Two Smoking Barrels",1,-1
+25784,Journey from the Fall,0,-1
+223,Rebecca,1,-1
+9725,Friday the 13th Part 2,1,0
+28580,The Lost Weekend,1,-1
+23730,C.H.U.D.,0,-1
+19997,Niagara,1,-1
+43266,How Green Was My Valley,1,-1
+176,Saw,3,0
+39939,Super Troopers,2,0
+11219,The Trouble with Harry,1,-1
+176124,Home Run,0,-1
+500,Reservoir Dogs,1,-1
+429,"The Good, the Bad and the Ugly",1,-1
+89750,"Pink Ribbons, Inc.",0,-1
+43884,The Charge of the Light Brigade,1,-1
+13064,Airborne,0,-1
+7553,Waiting...,0,0
+39895,From a Whisper to a Scream,0,-1
+94329,The Raid,2,0
+289,Casablanca,1,-1
+1366,Rocky,1,-1
+5769,Tom Jones,1,-1
+277685,Unfriended,2,-1
+103,Taxi Driver,1,-1
+11298,The Howling,1,-1
+646,Dr. No,1,-1
+9003,Hellraiser,1,0
+347126,God's Not Dead 2,0,0
+10092,Cry_Wolf,0,0
+10643,Godzilla 2000,0,-1
+46705,Blue Valentine,2,0
+546,Transamerica,0,0
+76487,The Devil Inside,2,-1
+5722,Beyond the Valley of the Dolls,1,0
+39833,Love Me Tender,1,-1
+1781,An Inconvenient Truth,0,0
+18712,Sands of Iwo Jima,1,-1
+171424,The Green Inferno,2,0
+113947,The Sessions,0,0
+32456,Two Girls and a Guy,0,-1
+13508,Who Killed the Electric Car?,0,0
+22597,The Broken Hearts Club: A Romantic Comedy,0,0
+26791,Brigham City,0,-1
+56666,Fiza,0,-1
+46989,Blue Car,0,-1
+123678,The Act of Killing,0,-1
+13362,Taxi to the Dark Side,0,-1
+18206,Alone With Her,0,-1
+29146,Charly,0,-1
+654,On the Waterfront,1,-1
+91070,L!fe Happens,0,-1
+2009,"4 Months, 3 Weeks and 2 Days",0,-1
+2652,Hard Candy,0,0
+9813,The Quiet,0,0
+3170,Bambi,1,-1
+15708,Latter Days,0,0
+84200,"For a Good Time, Call...",0,-1
+47889,Ruby in Paradise,0,-1
+25461,Raising Victor Vargas,0,-1
+26899,The Mudge Boy,0,-1
+14451,Dead Snow,0,0
+838,American Graffiti,1,0
+84332,Safety Not Guaranteed,0,0
+74725,Kill List,0,-1
+58428,The Innkeepers,0,-1
+288,High Noon,1,-1
+14275,Hoop Dreams,1,-1
+18734,L.I.E.,0,0
+7859,Half Nelson,0,0
+3080,Top Hat,1,-1
+2667,The Blair Witch Project,1,-1
+9459,Woodstock,1,-1
+704,A Hard Day's Night,1,-1
+14438,Fireproof,0,-1
+83,Open Water,0,-1
+30315,Kingdom of the Spiders,0,-1
+2056,The Station Agent,0,0
+14271,Beyond the Mat,0,-1
+84401,Sholem Aleichem: Laughing In The Darkness,0,-1
+12281,Mean Creek,0,-1
+346,Seven Samurai,1,-1
+45649,Rubber,0,-1
+43933,Monsters,0,0
+15624,Conversations with Other Women,0,-1
+3062,42nd Street,1,-1
+8193,Napoleon Dynamite,2,-1
+23827,Paranormal Activity,2,-1
+762,Monty Python and the Holy Grail,1,-1
+9029,What Happens in Vegas,2,0
+11240,My Beautiful Laundrette,0,-1
+3059,Intolerance,1,-1
+65203,The Broadway Melody,1,-1
+764,The Evil Dead,1,-1
+103620,Maniac,0,-1
+14278,Murderball,0,-1
+389,12 Angry Men,1,-1
+3078,It Happened One Night,1,-1
+21525,Tupac: Resurrection,0,-1
+55123,Tumbleweeds,0,-1
+73981,Ayurveda: Art of Being,0,-1
+118452,"First Love, Last Rites",0,-1
+13282,Death Race 2000,1,-1
+2255,Chasing Amy,1,-1
+50035,Lovely & Amazing,0,-1
+431,Cube,0,-1
+60420,Like Crazy,0,-1
+109729,The Canyons,0,-1
+3060,The Big Parade,1,-1
+18533,Bronson,0,-1
+139948,Burn,0,-1
+70478,The Stewardesses,0,-1
+35073,"The Beast from 20,000 Fathoms",1,-1
+9659,Mad Max,1,-1
+10218,Swingers,0,-1
+391,A Fistful of Dollars,1,-1
+43595,She Done Him Wrong,1,-1
+54897,The Grace Card,0,-1
+21334,Children of Heaven,0,-1
+55420,Another Earth,0,-1
+5822,Sweet Sweetback's Baadasssss Song,0,-1
+39141,Tadpole,0,-1
+5723,Once,0,-1
+1779,Roger & Me,0,-1
+84355,Your Sister's Sister,0,-1
+339408,The Birth of a Nation,0,0
+18925,Facing the Giants,0,-1
+299245,The Gallows,0,-1
+985,Eraserhead,1,-1
+473,Pi,0,-1
+9372,Super Size Me,0,-1
+47607,Tiny Furniture,0,-1
+242095,The Signal,0,-1
+42151,Down Terrace,0,-1
+2292,Clerks,1,-1
+692,Pink Flamingos,1,-1
+36095,Cure,0,-1
+9367,El Mariachi,0,-1

@@ -76,7 +76,7 @@ From these questions we derive four hypotheses, which are examined in the remain
 \end{enumerate}
 We will distinguish predictive features from descriptive variables. In particular, \texttt{vote\_average} and \texttt{vote\_count} are only observed after audience voting has occurred, while the \texttt{popularity} value in this static data set is a time-dependent snapshot. Using these variables as if they were available before release would make a pre-release revenue model unrealistically optimistic.
 
-The rest of this report is organized as follows. Section~\ref{sec:related} reviews related work. Section~\ref{sec:data} describes the data set, its metadata, statistics, categorical and temporal attributes, data-quality issues, numeric distributions, and scatter plots. Section~\ref{sec:prep} describes the preprocessing steps: missing-value handling, outlier detection, discretization, correlation analysis, attribute selection, scaling, encoding, principal component analysis, data augmentation, and imputation. Section~\ref{sec:classification} presents the classification experiments and results, and Section~\ref{sec:regression} presents the regression experiments.
+The rest of this report is organized as follows. Section~\ref{sec:related} reviews related work. Section~\ref{sec:data} describes the data set, its metadata, statistics, categorical and temporal attributes, data-quality issues, numeric distributions, and scatter plots. Section~\ref{sec:prep} describes the preprocessing steps: missing-value handling, outlier detection, discretization, correlation analysis, attribute selection, scaling, encoding, principal component analysis, data augmentation, and imputation. Section~\ref{sec:classification} presents the classification experiments and results, and Section~\ref{sec:regression} presents the regression experiments. Section~\ref{sec:association} presents the association mining results.
 
 \section{Background and Related Work}\label{sec:related}
 
@@ -1126,6 +1126,131 @@ Target & Model & RMSE & MAPE & Corr. \\
 \textit{About MAPE.} For $\log_{10}$ ROI the MAPE is not reliable. The target is close to zero for films that roughly break even, and a percentage error divided by a value near zero becomes very large, which explains values of 1.7 to 2.5. This is also why Linear Regression has a lower MAPE than Random Forest (1.71 against 2.01) although it is worse on RMSE and correlation; the difference comes from a few films with actual values near zero. On the original ROI scale the MAPE is about 6.8 for all three models (6.84, 6.83 and 6.79), so no model is useful when the error is measured in percent of the real ROI. For the weighted rating, whose values lie between about 3.2 and 8.5, MAPE is meaningful: the models are off by about 8\% on average, compared with 10.2\% for the baseline. We therefore base the comparison mainly on RMSE and correlation.
  
 \textit{Limitations.} The predictors are only pre-release metadata, and the split was made once with \texttt{random\_state=42}, so the differences between Linear Regression and Random Forest (for example 0.632 against 0.616 RMSE) may change with another split. Ratings are also better predicted than financial return, which suggests that revenue-related outcomes depend strongly on information that is unavailable before release.
+
+\section{Association Mining}\label{sec:association}
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{figures/association_genre_itemsets.png}
+\caption{The five genre itemsets with the highest support at each itemset size.}
+\label{fig:association_genre_itemsets}
+\end{figure*}
+
+\subsection{Transaction Preparation}
+We used all 4,803 movies in \texttt{tmdb\_5000\_movies.csv}, representing each movie as one transaction. We parsed the JSON-like \texttt{genres} and \texttt{keywords} lists, extracted and trimmed the names, and removed duplicate items within each transaction. The prefixes \texttt{genre:} and \texttt{keyword:} distinguished the two item types.
+
+After parsing, 28 movies had no usable genres and 412 had no usable keywords. These counts overlap for 26 movies with neither type of item. The parser found no malformed genre entries and discarded one whitespace-only keyword entry in each of two movies, retaining their other tags. All movies with missing or empty lists remained in the denominator for every support calculation.
+
+\subsection{Apriori Algorithm and Experimental Setup}
+We used the \texttt{mlxtend} implementation of Apriori with a maximum itemset size of three. Apriori starts with frequent single items and extends them to larger candidates. By downward closure, every subset of a frequent itemset must also be frequent because any transaction containing the full set contains each subset. This lets Apriori discard candidates with infrequent subsets before counting their support.
+
+The analyses covered genre-only, keyword-only, and mixed genre--keyword itemsets. Table~\ref{tab:association_summary} gives the baseline support thresholds. The transactions contain 20 distinct genres and 9,810 distinct keywords. Genres use the highest threshold because their labels recur more often. The lower keyword cutoff lets recurring pairs of sparse tags enter the analysis. The mixed cutoff is intermediate and requires each reported combination to appear in at least 49 movies.
+
+We evaluated both directions of each split of a mixed itemset, including splits with both item types on one side. Rules qualified at confidence of at least $40\%$ and lift greater than one. We ranked the highlighted rules by leverage and screened them for redundancy by using one consequent item, keeping at most one rule per itemset, and excluding nested antecedents for the same consequent. Additional antecedent items had to improve confidence over simpler versions of the rule.
+
+For disjoint itemsets $A$ and $B$, write $s(X)=n(X)/N$, where $n(X)$ is the number of movies containing every item in $X$ and $N=4{,}803$. The metrics for $A\to B$ are
+\begin{align*}
+ \operatorname{support}(A\to B) &= s(A\cup B),\\
+ \operatorname{confidence}(A\to B) &= \frac{s(A\cup B)}{s(A)},\\
+ \operatorname{lift}(A\to B) &= \frac{s(A\cup B)}{s(A)s(B)},\\
+ \operatorname{leverage}(A\to B) &= s(A\cup B)-s(A)s(B),\\
+ \operatorname{conviction}(A\to B) &= \frac{1-s(B)}{1-\operatorname{confidence}(A\to B)}.
+\end{align*}
+The co-occurrence count is $n(A\cup B)$. Conviction compares the expected rate of exceptions under independence with the observed conditional rate. For a qualifying rule with confidence one, conviction is infinite.
+
+\subsection{Frequent Itemsets}
+Table~\ref{tab:association_summary} shows the baseline results. Of the 200 frequent keyword itemsets, 190 were single keywords and ten were pairs. The 64 mixed itemsets comprised 53 pairs and 11 triples.
+
+\begin{table}[t]
+\caption{Baseline Apriori Settings and Results}
+\label{tab:association_summary}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Analysis & Min. supp. & Min. conf. & Itemsets & Rules \\
+\midrule
+Genre & 3\% & 40\% & 49 & 28 \\
+Keyword & 0.5\% & 40\% & 200 & 6 \\
+Genre--Keyword & 1\% & 40\% & 64 & 58 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Fig.~\ref{fig:association_genre_itemsets} shows the most frequent genre itemsets by size. Drama appears in 47.8\% of movies and is present in the three most frequent genre pairs. Drama and Romance form the most frequent pair (12.6\%), and Comedy, Drama, and Romance form the most frequent triple (4.9\%). These combinations show that films commonly carry overlapping genre labels.
+
+\subsection{Association Rules}
+Table~\ref{tab:association_rules} reports representative rules and their metrics. In Fig.~\ref{fig:association_genre_rules}, Adventure $\to$ Action ranks first by leverage, with 465 co-occurrences and a lift of 2.45. Animation $\to$ Family has higher confidence (83.33\%) and lift (7.80) across 195 co-occurrences.
+
+\begin{table*}[!t]
+\caption{Representative Positive Association Rules}
+\label{tab:association_rules}
+\centering
+\footnotesize
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+Analysis & Association rule & Co-occurrences & Support & Confidence & Lift & Leverage & Conviction \\
+\midrule
+Genre & Adventure $\to$ Action & 465 & 9.68\% & 58.86\% & 2.45 & 0.0573 & 1.85 \\
+Genre & Animation $\to$ Family & 195 & 4.06\% & 83.33\% & 7.80 & 0.0354 & 5.36 \\
+Keyword & based on comic book $\to$ superhero & 32 & 0.67\% & 61.54\% & 42.84 & 0.0065 & 2.56 \\
+Genre--Keyword & dystopia $\to$ Science Fiction & 122 & 2.54\% & 87.77\% & 7.88 & 0.0222 & 7.27 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.82\textwidth]{figures/association_genre_rules.png}
+\caption{Highlighted genre rules ranked by leverage, with lift, confidence, and co-occurrence counts.}
+\label{fig:association_genre_rules}
+\end{figure*}
+
+Fig.~\ref{fig:association_keyword_rules} shows that \emph{based on comic book} and \emph{marvel comic} both point to \emph{superhero}. These rules have lifts of 42.84 and 55.28, respectively, across 32 and 27 movies. The pairing of the two credits-scene tags, \emph{aftercreditsstinger} and \emph{duringcreditsstinger}, is more frequent (69 movies), with a lift of 6.35.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.82\textwidth]{figures/association_keyword_rules.png}
+\caption{Highlighted keyword rules ranked by leverage, with lift, confidence, and co-occurrence counts.}
+\label{fig:association_keyword_rules}
+\end{figure*}
+
+In Fig.~\ref{fig:association_genre_keyword_rules}, \emph{dystopia} $\to$ Science Fiction ranks first by leverage, and \emph{alien} $\to$ Science Fiction has 94.74\% confidence across 72 co-occurrences. Of the 58 qualifying mixed rules, 41 had keyword-only antecedents and 17 had mixed antecedents. All had genre consequents. Among the mixed itemsets that met the support cutoff, every candidate rule with a keyword in its consequent fell below 40\% confidence. Broad genres span many themes, so a strong keyword-to-genre rule can have a much weaker reverse. For example, 122 of 139 movies tagged \emph{dystopia} were Science Fiction, while only 122 of 535 Science Fiction movies carried that keyword (22.80\%).
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.88\textwidth]{figures/association_genre_keyword_rules.png}
+\caption{Highlighted mixed genre--keyword rules ranked by leverage, with lift, confidence, and co-occurrence counts.}
+\label{fig:association_genre_keyword_rules}
+\end{figure*}
+
+\subsection{Support Sensitivity Analysis}
+Table~\ref{tab:association_sensitivity} compares nine support settings at fixed confidence and lift cutoffs. Raising minimum support reduced both the number of frequent itemsets and the number of qualifying rules in every analysis. Raising keyword support from 0.50\% to 0.75\% reduced the rule count from six to one.
+
+\begin{table*}[!t]
+\caption{Sensitivity to Minimum Support}
+\label{tab:association_sensitivity}
+\centering
+\footnotesize
+\begin{tabular}{@{}lrrr@{\qquad}rrr@{\qquad}rrr@{}}
+\toprule
+ & \multicolumn{3}{c}{Lower threshold} & \multicolumn{3}{c}{Baseline} & \multicolumn{3}{c}{Higher threshold} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(l){8-10}
+Analysis & Support & Itemsets & Rules & Support & Itemsets & Rules & Support & Itemsets & Rules \\
+\midrule
+Genre & 2.00\% & 68 & 45 & 3.00\% & 49 & 28 & 4.00\% & 37 & 19 \\
+Keyword & 0.40\% & 275 & 15 & 0.50\% & 200 & 6 & 0.75\% & 106 & 1 \\
+Genre--Keyword & 0.75\% & 126 & 118 & 1.00\% & 64 & 58 & 1.50\% & 22 & 21 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Discussion}
+Frequent combinations such as Drama and Romance describe how genres overlap in the catalog. Support measures how widespread that overlap is, confidence measures how consistently the consequent appears given the antecedent, and lift compares the conditional rate with the consequent's overall frequency. Drama's high base rate helps explain why Romance $\to$ Drama reaches 67.45\% confidence with a lift of 1.41. A rare consequent can yield much higher lift from few movies. The tag \emph{superhero} occurs in only 69 of 4,803 movies, yet appears in 32 of the 52 tagged \emph{based on comic book}. The absolute count shows how many observations support the rule, while leverage measures the excess joint frequency above independence on the scale of the full data set.
+
+Keywords can identify specific themes within broad genres, as the Science Fiction examples illustrate. Sparse and missing keyword metadata limit these results because an unrecorded tag can reflect incomplete annotation. Lowering minimum support admits more rare pairs, and raising it removes some high-lift rules that occur in few films. The reported patterns therefore describe tag co-occurrence under the chosen thresholds. Association does not imply causation.
+
 \clearpage
 \raggedbottom
 \section*{AI Use Disclosure}

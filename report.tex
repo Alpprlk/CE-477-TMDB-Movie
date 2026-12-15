@@ -1127,6 +1127,36 @@ Target & Model & RMSE & MAPE & Corr. \\
  
 \textit{Limitations.} The predictors are only pre-release metadata, and the split was made once with \texttt{random\_state=42}, so the differences between Linear Regression and Random Forest (for example 0.632 against 0.616 RMSE) may change with another split. Ratings are also better predicted than financial return, which suggests that revenue-related outcomes depend strongly on information that is unavailable before release.
 
+\subsection{Feature Effect Plots (Bonus)}\label{sec:reg_effects}
+To see \emph{how} the predictors influence the two targets, and not only how well they predict them, we drew partial dependence plots (PDP) and individual conditional expectation (ICE) curves for the numeric predictors (\texttt{regression\_effects.py}). A PDP shows the average prediction when one attribute is moved over its range while all other attributes keep their observed values; an ICE curve shows the same for a single film. We used the training set and the same two models as before. The grid covers the 2nd to 98th percentile of each attribute, so that a few extreme films do not stretch the axes. The Random Forest PDP is drawn together with 100 ICE curves, and the Linear Regression PDP, which is a straight line by construction, is drawn for comparison (Fig.~\ref{fig:eff_rating} and Fig.~\ref{fig:eff_roi}). For the binary attributes (language and genres), Fig.~\ref{fig:eff_genre} shows the mean change in the prediction when the attribute is switched from 0 to 1.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.9\textwidth]{regression_effects_weighted_rating_numeric.png}
+\caption{Partial dependence (Random Forest and Linear Regression) and ICE curves (Random Forest) for the weighted rating. Tick marks at the bottom show the distribution of the training data.}
+\label{fig:eff_rating}
+\end{figure*}
+
+\textit{Weighted rating.} The effects are clear and the two models mostly agree. Runtime has the strongest effect: the Random Forest prediction rises from 5.96 at 81 minutes to 6.89 at 165 minutes, an increase of 0.93 points. Release year and budget lower the rating: the prediction falls from 6.64 for films of the mid-1960s to 6.14 for the newest films (about 0.5 points), and from 6.57 to 6.08 between the smallest and the largest budgets. The Random Forest curve for budget is flat up to about 5 million USD and then drops between 10 and 20 million USD, which a straight line cannot represent. Larger cast and crew sizes are associated with slightly higher ratings (an increase of 0.25 and 0.31 points), and the curve levels off at about 40 cast members and 80 crew members. Release month has almost no effect (0.04 points). The ICE curves are almost parallel for these attributes, which means that the effect of each attribute is similar for most films and that the model finds few strong interactions. The exception is runtime, where the curves of the films with the lowest predictions rise more steeply. Taken together, long, older, low-budget films with large crews receive the highest predicted ratings, which agrees with the long, old and highly rated cluster found in the clustering section. Among the binary attributes (Fig.~\ref{fig:eff_genre}), Documentary (+0.25), Animation (+0.24) and Drama (+0.21) have the largest positive Random Forest effects, and English-language films are rated 0.13 points lower than others (0.38 in the linear model). Action (--0.08), Horror (--0.08) and Thriller (--0.06) have negative effects.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.9\textwidth]{regression_effects_log10_roi_numeric.png}
+\caption{Partial dependence and ICE curves for $\log_{10}$ ROI.}
+\label{fig:eff_roi}
+\end{figure*}
+
+\textit{$\log_{10}$ ROI.} Effects are weaker and less stable, in line with the low accuracy of this target. The strongest effect is the budget: the Random Forest prediction falls from 0.60 for the smallest budgets to 0.19 for the largest, which means that small films return more per dollar invested, as expected, because the budget is the denominator of the ROI. Release year also lowers the prediction (0.33 to 0.23). The curves for cast and crew size rise from about 0 to about 0.45 for the Random Forest, but the training data are sparse in the upper range of both attributes (see the tick marks), and the Linear Regression curve for budget is much steeper (0.86 to 0.00) than the Random Forest curve. The ICE curves of ROI are more scattered and cross each other more often than those of the rating, so these averages hide larger differences between films. Runtime and release month have almost no effect (range of 0.07 in the Random Forest). Genre effects on ROI are small: Animation (+0.04) and Horror (+0.02) are positive, and Western (--0.16) and War (--0.15) are negative, but the last two have only 42 and 80 training films.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=0.95\columnwidth]{regression_effects_weighted_rating_genres.png}
+\caption{Mean change in the predicted weighted rating when a language or genre attribute is switched from 0 to 1 (Random Forest and Linear Regression).}
+\label{fig:eff_genre}
+\end{figure}
+
+\textit{Interpretation and limits.} The PDP shows the behavior of the \emph{model} and not a causal effect: for example, a larger crew is associated with a higher rating, but adding crew members to a film would not necessarily raise its rating. PDP and ICE also assume that an attribute can change independently of the others, while budget, cast size and crew size are moderately correlated (pairwise $r$ between 0.26 and 0.36 in our data); in the sparsely populated parts of the plots, the curves therefore rest on unrealistic combinations and should be read with caution. Finally, the Linear Regression effects of rare genres are noisy (for instance, the \emph{Foreign} coefficient for ROI is based on three films), and we do not interpret them.
+
 \section{Association Mining}\label{sec:association}
 
 \begin{figure*}[!t]
@@ -1252,7 +1282,7 @@ Frequent combinations such as Drama and Romance describe how genres overlap in t
 Keywords can identify specific themes within broad genres, as the Science Fiction examples illustrate. Sparse and missing keyword metadata limit these results because an unrecorded tag can reflect incomplete annotation. Lowering minimum support admits more rare pairs, and raising it removes some high-lift rules that occur in few films. The reported patterns therefore describe tag co-occurrence under the chosen thresholds. Association does not imply causation.
 
 \section{Clustering}\label{sec:clustering}
-This section addresses the fourth research question: whether films form natural groups. Clustering is descriptive, so unlike the prediction experiments it may use post-release attributes such as vote count and popularity. This part covers K-Means and DBSCAN; all results are produced by \texttt{clustering1.py}.
+This section addresses the fourth research question: whether films form natural groups. Clustering is descriptive, so unlike the prediction experiments it may use post-release attributes such as vote count and popularity. This part covers K-Means and DBSCAN (produced by \texttt{clustering1.py}) and hierarchical clustering with single and complete linkage (produced by \texttt{clustering2.py}).
 
 \subsection{Data and Feature Preparation}\label{sec:clust_data}
 We used the same film subset as the regression experiments: films with a budget and a revenue of at least 10,000 USD (Section~\ref{sec:data_quality}). One of these 3,205 films has no votes and was removed, leaving 3,204 films. Each film is described by seven numeric attributes: $\log_{10}$ budget, $\log_{10}$ revenue, runtime, release year, \texttt{vote\_average}, $\log_{10}(\texttt{vote\_count}+1)$, and $\log_{10}(\texttt{popularity}+1)$. Budget, revenue, vote count and popularity are strongly right-skewed (Section~\ref{sec:prep}), so we log-transformed them; otherwise a few blockbusters would dominate the Euclidean distances. All seven attributes were then standardized to zero mean and unit variance so that each contributes on the same scale.
@@ -1375,10 +1405,72 @@ DBSCAN looks for dense regions separated by sparse regions, and it finds only on
 
 Taken together, the results suggest that films in this data set do not form well-separated natural groups. They form one dense core with a gradient from small to large productions, plus a sparse tail of old, very cheap or very long films. K-Means is the more useful method for describing typical segments, and DBSCAN is the more useful method for finding unusual films. Both results depend on the selected attributes and on the log transformation and standardization. The release-year attribute in particular has a strong effect, because a few very old films are far from the rest of the data.
 
-% ---------------------------------------------------------------------------
-% Clustering Part II (Hierarchical clustering: single/complete linkage,
-% dendrograms) goes here. It can reuse clustering_out/clustering_data.csv.
-% ---------------------------------------------------------------------------
+\subsection{Hierarchical Clustering}\label{sec:hier}
+\textit{Setup.} We applied agglomerative hierarchical clustering to the same standardized $3{,}204\times7$ matrix as K-Means and DBSCAN, using Euclidean distance and two linkage criteria: single linkage (the distance between two clusters is the distance of their closest pair of films) and complete linkage (the distance of their farthest pair). Each tree was built with SciPy and cut so that it has $k=4$ clusters, the same number as in K-Means, which makes the partitions comparable. The quality of each tree is summarized by its cophenetic correlation, the correlation between the original pairwise distances and the distances implied by the tree. It is 0.678 for single linkage and 0.548 for complete linkage.
+
+\textit{Dendrograms.} Fig.~\ref{fig:hier_dend_single} and Fig.~\ref{fig:hier_dend_complete} show the two dendrograms, truncated to their last 40 merges; the number under each leaf is the number of films it contains. The dashed line marks the cut that yields four clusters. The two trees differ strongly. In the single-linkage tree, the last merges join one film at a time to a large, growing cluster: the five highest merges each add a single film, at distances of 6.30, 3.41, 2.84, 2.81 and 2.80. Below that, the tree is a staircase at distances between 1.7 and 2.8, which is the typical ``chaining'' of single linkage: because only the nearest pair matters, a continuous stream of films keeps joining the main group. The complete-linkage tree is balanced. Its highest merges occur at 14.90 (one film), 13.46, 12.13 and 9.90, and several compact groups of tens or hundreds of films appear well below the cut.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=0.95\columnwidth]{clustering_hier_dendrogram_single.png}
+\caption{Dendrogram of single-linkage clustering (last 40 merges). The dashed line is the cut for $k=4$.}
+\label{fig:hier_dend_single}
+\end{figure}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=0.95\columnwidth]{clustering_hier_dendrogram_complete.png}
+\caption{Dendrogram of complete-linkage clustering (last 40 merges). The dashed line is the cut for $k=4$.}
+\label{fig:hier_dend_complete}
+\end{figure}
+
+\textit{Single linkage, $k=4$.} The cut gives one cluster with 3,201 films (99.9\%) and three clusters with a single film each: \emph{Carlos} (338 min runtime, $z=10.9$), \emph{Metropolis} (1927, with a recorded budget of 92.6 million USD) and \emph{Woodstock} (225 min, 1970). All three were also DBSCAN noise points, and \emph{Carlos} and \emph{Metropolis} are the films discussed in the noise analysis above. Single linkage therefore behaves as an outlier detector and not as a segmentation method. The same happens for larger $k$: from $k=2$ to $k=10$, the largest cluster always keeps at least 3,195 films (Fig.~\ref{fig:hier_k}). Its silhouette of 0.50 is high only because 99.9\% of the films sit in one cluster and the three singletons count as zero; it should not be read as a sign of good clusters.
+
+\textit{Complete linkage, $k=4$.} Complete linkage, which prefers compact clusters of similar diameter, gives a more informative partition (Table~\ref{tab:hier} and Fig.~\ref{fig:hier_pca}):
+\begin{itemize}[leftmargin=*,nosep]
+  \item \textbf{C0: mainstream films (2,922; 91.2\%).} The centroid is slightly above average on almost every attribute (all $|z|\leq0.15$): a budget of about 25 million USD, a revenue of 55 million USD, 524 votes and release around 2003. It contains all of the K-Means mid-budget films (C2), 99\% of the hits (C3) and about 70\% of the K-Means clusters C0 and C1.
+  \item \textbf{C1: small, obscure films (222; 6.9\%).} Low on every attribute related to size: budget 3.1 million USD, revenue 1.7 million USD, about 26 votes (vote count $z=-1.91$, popularity $z=-1.81$), and the lowest mean rating (5.92). Of these films, 188 come from the K-Means cluster C0 (low-budget, low-visibility films).
+  \item \textbf{C2: long classic films (59; 1.8\%).} Old (mean year 1966, $z=-2.67$), long (168 min, $z=+2.74$) and highly rated (7.56, $z=+1.45$). This group contains films such as \emph{Intolerance}, \emph{Metropolis}, \emph{Gone with the Wind} and \emph{Seven Samurai}. It is a small, tight version of the older-films cluster found by K-Means (C1); 50 of its films come from that cluster.
+  \item \textbf{C3: a single film (1).} \emph{Carlos}, whose 338-minute runtime is more than ten standard deviations above the mean.
+\end{itemize}
+The last merge in the tree, at distance 14.90, separates \emph{Carlos} from every other film, the next one (13.46) separates the small and obscure films from the rest, and the one after that (12.13) separates the long classics from the mainstream group. Complete linkage identifies the same extremes as DBSCAN, but also describes them: of the 222 films in C1, 146 (65.8\%) and of the 59 films in C2, 53 (89.8\%) are DBSCAN noise, while only 209 of the 2,922 films in C0 (7.2\%) are.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.85\textwidth]{clustering_hier_pca.png}
+\caption{Single-linkage (left) and complete-linkage (right) clusters for $k=4$ in the principal-component plane. Clusters with fewer than 1\% of the films are drawn with larger, outlined markers.}
+\label{fig:hier_pca}
+\end{figure*}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=0.95\columnwidth]{clustering_hier_k_selection.png}
+\caption{(a) Mean silhouette and (b) share of the largest cluster for $k=2,\ldots,10$. The dashed line marks $k=4$.}
+\label{fig:hier_k}
+\end{figure}
+
+\begin{table}[t]
+\caption{Hierarchical Clustering Cut at $k=4$, Compared with K-Means}
+\label{tab:hier}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+ & Single & Complete & K-Means \\
+\midrule
+Cluster sizes & 3,201 / 1 / 1 / 1 & 2,922 / 222 / 59 / 1 & 1,317 / 985 / 611 / 291 \\
+Silhouette & 0.504 & 0.320 & 0.198 \\
+Cophenetic corr. & 0.678 & 0.548 & -- \\
+ARI vs.\ K-Means & 0.001 & 0.093 & 1 \\
+ARI single vs.\ complete & \multicolumn{2}{c}{0.019} & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textit{Discussion.} Neither linkage reproduces the K-Means segmentation (adjusted Rand index of 0.001 for single and 0.093 for complete linkage), and the two linkages disagree with each other (0.019). The reason is the same one that DBSCAN revealed: the films form one dense core without a clear gap, and the K-Means clusters C2 and C3 split this core only along a smooth scale gradient. A hierarchical method cuts the tree at its largest distances, which are always spent on the few extreme films, so it separates those films first. Single linkage does this in its extreme form, because it can only be stopped at a point where outliers are removed one by one. Complete linkage limits cluster diameter, so it additionally isolates two meaningful minorities, small unnoticed films and long classics, but it still places 91\% of the films in one cluster.
+
+The silhouette values in Table~\ref{tab:hier} must be interpreted with care: they are higher for the hierarchical partitions (0.50 and 0.32) than for K-Means (0.198), but only because most films fall into one very large cluster and very few into small ones. They do not mean that the hierarchical partitions describe the data better. Increasing $k$ does not help: the largest complete-linkage cluster still contains 1,737 films at $k=5$ and does not break up into clearly interpretable groups, and the silhouette decreases from 0.35 at $k=3$ to 0.17 at $k=5$ (Fig.~\ref{fig:hier_k}). We therefore conclude that the dendrograms support the findings of K-Means and DBSCAN: there is no strong natural cluster structure in the attributes used here. The most robust structure is one large group of modern commercial films, plus a sparse periphery of films that are old, long, cheap or little-known. Hierarchical clustering is the most useful of the three methods for showing \emph{how far} each group lies from the core, while K-Means remains the most useful for describing typical film segments. A practical limitation is cost: a hierarchical method needs all pairwise distances ($3{,}204^2/2\approx5.1$ million), which is manageable here but would not scale to much larger data sets.
 
 \clearpage
 \raggedbottom

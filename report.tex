@@ -49,7 +49,7 @@
 \maketitle
 
 \begin{abstract}
-Film production is an economically prominent industry, and both commercial performance and audience reception are crucial to estimate before release. In this term project, as a group we study the TMDB 5000 Movie Data Set, which contains metadata for 4,803 films and covers recorded release dates from 1916 to 2017. Data includes budget, revenue, genres, keywords, runtime, language, popularity, and audience ratings. Our main goals are to use these data to reach conclusions on the success of a potential movie or an upcoming one, investigate genre and keyword co-occurrence through association mining, and explore natural movie groups through clustering. This report presents our motivation and goals, reviews the related work of the project, describes the data set and the preprocessing pipeline, and reports classification and regression experiments. Classifying films into three rating groups reaches a test accuracy of 0.58 with Random Forest. For regression we derive two new targets, the return on investment and a weighted rating; pre-release metadata predict the rating moderately well (correlation 0.62) but the financial return only weakly (correlation 0.41). We identify important data-quality issues: 21.59\% of films have a budget value of zero and 29.71\% have a revenue value of zero, values that are likely to represent missing or unreported financial information in many cases. In addition, audience-derived variables such as \texttt{vote\_average} and \texttt{vote\_count}, and the snapshot-based \texttt{popularity} measure, should not be treated as pre-release predictors of revenue because this would introduce information leakage. Several attributes are stored as JSON-like text and require parsing before analysis.
+Film production is an economically prominent industry, and both commercial performance and audience reception are crucial to estimate before release. In this term project, as a group we study the TMDB 5000 Movie Data Set, which contains metadata for 4,803 films and covers recorded release dates from 1916 to 2017. Data includes budget, revenue, genres, keywords, runtime, language, popularity, and audience ratings. Our main goals are to use these data to reach conclusions on the success of a potential movie or an upcoming one, investigate genre and keyword co-occurrence through association mining, and explore natural movie groups through clustering. This report presents our motivation and goals, reviews the related work of the project, describes the data set and the preprocessing pipeline, reports classification and regression experiments, and applies association mining, clustering and ensemble learning. Classifying films into three rating groups reaches a test accuracy of 0.58 with Random Forest. For regression we derive two new targets, the return on investment and a weighted rating; pre-release metadata predict the rating moderately well (correlation 0.62) but the financial return only weakly (correlation 0.41). Apriori finds clear genre and keyword rules, for example Romance $\to$ Drama (confidence 67\%) and \emph{based on comic book} $\to$ \emph{superhero} (lift 43). K-Means, DBSCAN and hierarchical clustering show no well-separated natural groups, but one dense core of mainstream films surrounded by a sparse periphery of old, very small or very long films. AdaBoost and a Random Forest raise the test accuracy of a single decision tree from 0.53 to 0.58, and runtime is the most important attribute. We identify important data-quality issues: 21.59\% of films have a budget value of zero and 29.71\% have a revenue value of zero, values that are likely to represent missing or unreported financial information in many cases. In addition, audience-derived variables such as \texttt{vote\_average} and \texttt{vote\_count}, and the snapshot-based \texttt{popularity} measure, should not be treated as pre-release predictors of revenue because this would introduce information leakage. Several attributes are stored as JSON-like text and require parsing before analysis.
 
 Our project repository is available at \url{https://github.com/Alpprlk/CE-477-TMDB-Movie}.
 \end{abstract}
@@ -76,7 +76,7 @@ From these questions we derive four hypotheses, which are examined in the remain
 \end{enumerate}
 We will distinguish predictive features from descriptive variables. In particular, \texttt{vote\_average} and \texttt{vote\_count} are only observed after audience voting has occurred, while the \texttt{popularity} value in this static data set is a time-dependent snapshot. Using these variables as if they were available before release would make a pre-release revenue model unrealistically optimistic.
 
-The rest of this report is organized as follows. Section~\ref{sec:related} reviews related work. Section~\ref{sec:data} describes the data set, its metadata, statistics, categorical and temporal attributes, data-quality issues, numeric distributions, and scatter plots. Section~\ref{sec:prep} describes the preprocessing steps: missing-value handling, outlier detection, discretization, correlation analysis, attribute selection, scaling, encoding, principal component analysis, data augmentation, and imputation. Section~\ref{sec:classification} presents the classification experiments and results, and Section~\ref{sec:regression} presents the regression experiments. Section~\ref{sec:association} presents the association mining results, and Section~\ref{sec:clustering} presents the clustering results.
+The rest of this report is organized as follows. Section~\ref{sec:related} reviews related work. Section~\ref{sec:data} describes the data set, its metadata, statistics, categorical and temporal attributes, data-quality issues, numeric distributions, and scatter plots. Section~\ref{sec:prep} describes the preprocessing steps: missing-value handling, outlier detection, discretization, correlation analysis, attribute selection, scaling, encoding, principal component analysis, data augmentation, and imputation. Section~\ref{sec:classification} presents the classification experiments and results, and Section~\ref{sec:regression} presents the regression experiments. Section~\ref{sec:association} presents the association mining results, and Section~\ref{sec:clustering} presents the clustering results. Section~\ref{sec:ensemble} compares a single Decision Tree with AdaBoost and a Random Forest. Section~\ref{sec:conclusion} concludes the report.
 
 \section{Background and Related Work}\label{sec:related}
 
@@ -1471,6 +1471,93 @@ ARI single vs.\ complete & \multicolumn{2}{c}{0.019} & -- \\
 \textit{Discussion.} Neither linkage reproduces the K-Means segmentation (adjusted Rand index of 0.001 for single and 0.093 for complete linkage), and the two linkages disagree with each other (0.019). The reason is the same one that DBSCAN revealed: the films form one dense core without a clear gap, and the K-Means clusters C2 and C3 split this core only along a smooth scale gradient. A hierarchical method cuts the tree at its largest distances, which are always spent on the few extreme films, so it separates those films first. Single linkage does this in its extreme form, because it can only be stopped at a point where outliers are removed one by one. Complete linkage limits cluster diameter, so it additionally isolates two meaningful minorities, small unnoticed films and long classics, but it still places 91\% of the films in one cluster.
 
 The silhouette values in Table~\ref{tab:hier} must be interpreted with care: they are higher for the hierarchical partitions (0.50 and 0.32) than for K-Means (0.198), but only because most films fall into one very large cluster and very few into small ones. They do not mean that the hierarchical partitions describe the data better. Increasing $k$ does not help: the largest complete-linkage cluster still contains 1,737 films at $k=5$ and does not break up into clearly interpretable groups, and the silhouette decreases from 0.35 at $k=3$ to 0.17 at $k=5$ (Fig.~\ref{fig:hier_k}). We therefore conclude that the dendrograms support the findings of K-Means and DBSCAN: there is no strong natural cluster structure in the attributes used here. The most robust structure is one large group of modern commercial films, plus a sparse periphery of films that are old, long, cheap or little-known. Hierarchical clustering is the most useful of the three methods for showing \emph{how far} each group lies from the core, while K-Means remains the most useful for describing typical film segments. A practical limitation is cost: a hierarchical method needs all pairwise distances ($3{,}204^2/2\approx5.1$ million), which is manageable here but would not scale to much larger data sets.
+
+\section{Ensemble Learning}\label{sec:ensemble}
+
+\subsection{Setup}
+We used the classification task of Section~\ref{sec:classification} as the test bed: the target is the Low/Medium/High rating class of the 4,138 films with \texttt{vote\_count} $\geq 20$, the predictors are the same 27 pre-release attributes, and the stratified 60/20/20 split (2,482 training, 828 validation and 828 test films, \texttt{random\_state=42}) and the training-median imputation are identical. The results can therefore be compared directly with Table~\ref{tab:classification_metrics}. All experiments are in \texttt{ensemble\_learning.py}.
+
+We selected the Decision Tree as the base classifier and compared three models:
+\begin{itemize}[leftmargin=*,nosep]
+  \item \textbf{Decision Tree.} The single tree of Section~\ref{sec:classification} (maximum depth 6, at least 10 samples per leaf).
+  \item \textbf{AdaBoost.} Boosting with a Decision Tree as the weak learner. Each new tree is trained with higher weights on the films that the previous trees misclassified, and the trees vote with weights that depend on their accuracy. Boosting needs weak, high-bias learners, so we used shallow trees and a learning rate of 0.5.
+  \item \textbf{Random Forest.} Bagging of 300 deep trees, each trained on a bootstrap sample and with a random subset of attributes considered at every split. Averaging many trees reduces the variance of the individual trees.
+\end{itemize}
+Unlike in Section~\ref{sec:classification}, we used the validation set to choose a few hyperparameters, and the test set only once for the final comparison. For AdaBoost we tried tree depths of 1, 2 and 3 with 100 or 300 trees; the best validation macro F1-score (0.584) was reached with trees of depth 2 and 300 trees. Stumps (depth 1) were clearly too weak (0.534 and 0.548). For the Random Forest we tried a maximum depth of 8, 12 or unlimited and a minimum leaf size of 1, 3 or 5; the best setting (depth 12, leaf size 3, validation F1 0.576) is the same as in Section~\ref{sec:classification}, so the Random Forest results below are identical to those reported there.
+
+\subsection{Performance Comparison}
+Table~\ref{tab:ens_metrics} lists accuracy and the macro-averaged precision, recall and F1-score on the training, validation and test sets. Fig.~\ref{fig:ens_comparison} compares the test scores, and Fig.~\ref{fig:ens_cm} shows the test confusion matrices.
+
+\begin{table}[t]
+\caption{Decision Tree, AdaBoost and Random Forest on the Rating Classes (macro-averaged metrics)}
+\label{tab:ens_metrics}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Model & Split & Accuracy & Precision & Recall & F1 \\
+\midrule
+Decision Tree & Train & 0.5894 & 0.5964 & 0.5901 & 0.5921 \\
+ & Validation & 0.5181 & 0.5261 & 0.5202 & 0.5217 \\
+ & Test & 0.5290 & 0.5397 & 0.5296 & 0.5326 \\
+\midrule
+AdaBoost & Train & 0.5741 & 0.5924 & 0.5730 & 0.5793 \\
+ & Validation & 0.5809 & 0.5979 & 0.5788 & 0.5840 \\
+ & Test & 0.5773 & 0.5934 & 0.5770 & 0.5820 \\
+\midrule
+Random Forest & Train & 0.8457 & 0.8480 & 0.8454 & 0.8464 \\
+ & Validation & 0.5725 & 0.5794 & 0.5743 & 0.5764 \\
+ & Test & \textbf{0.5833} & \textbf{0.5965} & \textbf{0.5848} & \textbf{0.5889} \\
+\midrule
+Majority baseline & Test & 0.3659 & 0.1220 & 0.3333 & 0.1786 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.8\textwidth]{ensemble_comparison.png}
+\caption{Test-set accuracy and macro-averaged precision, recall and F1-score of the single Decision Tree, AdaBoost with Decision Trees, and the Random Forest. The dashed line is the accuracy of the majority baseline.}
+\label{fig:ens_comparison}
+\end{figure*}
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.95\textwidth]{ensemble_confusion_matrices.png}
+\caption{Test confusion matrices (828 films; rows are actual classes, columns are predicted classes).}
+\label{fig:ens_cm}
+\end{figure*}
+
+\subsection{Discussion}
+\textit{Both ensembles improve on the single tree.} AdaBoost raises the test accuracy from 0.529 to 0.577 and the macro F1-score from 0.533 to 0.582; the Random Forest reaches 0.583 and 0.589. The gain of about five points comes from all three classes: the recall of the Medium class rises from 0.46 for the single tree to 0.53 for AdaBoost and 0.52 for the Random Forest, and the recall of the High class from 0.51 to 0.55 and 0.58 (Fig.~\ref{fig:ens_cm}). All three models remain far above the majority baseline (0.366), and, as for the other classifiers, most errors are between neighboring classes; direct Low--High confusions are rare (12 to 29 films).
+
+\textit{AdaBoost versus Random Forest.} The Random Forest is slightly better on every test metric, but the difference is small. On the 828 test films, the Random Forest is correct on 81 films that AdaBoost misclassifies and AdaBoost on 76 films that the Random Forest misclassifies; a McNemar test gives $p=0.75$, so the two ensembles perform equally well on this data. On the validation set AdaBoost was even slightly ahead (F1 0.584 against 0.576), which shows that the order of the two methods depends on the sample.
+
+\textit{Two different ways to reduce error.} The training scores show how differently the two ensembles work. The Random Forest fits the training data far better than the test data (0.846 against 0.583), because its individual trees are deep and almost memorize the training films; averaging 300 such trees removes much of their variance, so the forest still generalizes well. AdaBoost combines very shallow trees that cannot memorize the data, and its training, validation and test accuracies are almost equal (0.574, 0.581 and 0.577). Boosting therefore reduces the bias of weak learners, whereas bagging reduces the variance of strong learners. Both reach the same ceiling of about 58\% accuracy, which agrees with the earlier conclusion that the limit is set by the information in the pre-release metadata and not by the model.
+
+\subsection{Random Forest Feature Importance (Bonus)}
+Fig.~\ref{fig:ens_importance} shows two importance measures for the Random Forest. The impurity-based importance (mean decrease in impurity, MDI) is computed from the training data during fitting. The permutation importance measures how much the macro F1-score on the test set drops when the values of one attribute are randomly shuffled (10 repetitions; the bars show the mean and the error bars the standard deviation).
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.9\textwidth]{ensemble_rf_feature_importance.png}
+\caption{Random Forest feature importance for the twelve attributes with the highest impurity-based importance: (a) mean decrease in impurity on the training data, (b) drop in macro F1-score on the test set when the attribute is permuted.}
+\label{fig:ens_importance}
+\end{figure*}
+
+Both measures rank runtime first by a clear margin (MDI 0.19; permutation drop 0.076), followed by release year and budget. This agrees with the first split of the Decision Tree (Section~\ref{sec:classification}) and with the feature effect plots of the regression experiments (Section~\ref{sec:reg_effects}), where longer films received higher ratings. The two measures disagree in an instructive way. MDI places the continuous attributes cast size, crew size and release month high, whereas the Drama genre, a binary attribute, is only seventh. In the permutation importance, Drama is the second most important attribute (0.042), and the release month has almost no effect on the test score (0.003, within one standard deviation of zero). This is a known bias of MDI: attributes with many possible split points can reduce impurity on the training data by chance, so their importance is inflated. The permutation importance, which is measured on unseen data, is the more reliable ranking. It shows that a few attributes (runtime, the Drama genre, release year and budget) carry most of the predictive information, while most other genres contribute little.
+
+\section{Conclusion}\label{sec:conclusion}
+This project asked how well the success of a film can be judged from information that is available before its release, and what structure the TMDB 5000 metadata contain beyond the stored columns. The four research questions of the introduction can now be answered.
+
+\textit{Prediction.} Pre-release metadata predict audience reception moderately well. The three rating classes are recognized with a test accuracy of about 0.58, far above the majority baseline of 0.37 (Sections~\ref{sec:classification} and~\ref{sec:ensemble}), and the weighted rating is predicted with a correlation of 0.62 (Section~\ref{sec:regression}). The financial return is much harder to predict: the best correlation for $\log_{10}$ ROI is only 0.41. Stronger models did not change this picture. AdaBoost and the Random Forest improve on a single tree by about five points, but they reach the same ceiling, and the feature effect and importance plots show that a few attributes (runtime, the Drama genre, release year and budget) carry most of the information. The limit is therefore set by the data and not by the model; factors such as marketing, the cast and the quality of the film itself are not part of the metadata.
+
+\textit{Structure in the data.} Association mining (Section~\ref{sec:association}) shows that genres and keywords co-occur in stable patterns, such as Drama with Romance and comic-book adaptations with superhero themes. Clustering (Section~\ref{sec:clustering}) shows that the films do not form clearly separated groups: K-Means, DBSCAN and hierarchical clustering all find one large, dense core of mainstream films with a gradient from small to large productions, and a sparse periphery of old classics, very small productions and a few extreme films.
+
+\textit{Hypotheses.} The results support all four hypotheses. Budget is the strongest single pre-release predictor of revenue (H1); budget, revenue, popularity and vote count are strongly right-skewed and most of their outliers are genuine blockbusters (H2); vote count and popularity are as strongly related to revenue as budget is, which is why they were excluded from all prediction models to avoid information leakage (H3); and the data are dominated by recent English-language films (H4), so all conclusions mainly hold for this part of cinema.
+
+\textit{Limitations and future work.} Monetary values are not adjusted for inflation, more than a fifth of the budgets and revenues are missing, and every model was evaluated on a single random split. Future work could add information that is available before release but not used here, such as the director and lead actors, the text of the overview, and the release competition, and could evaluate the models with repeated cross-validation.
 
 \clearpage
 \raggedbottom

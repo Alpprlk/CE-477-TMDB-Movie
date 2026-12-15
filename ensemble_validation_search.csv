@@ -1,0 +1,16 @@
+Model,Setting,Validation F1
+AdaBoost,"depth=1, n=100",0.5338332963332962
+AdaBoost,"depth=1, n=300",0.5483377922100017
+AdaBoost,"depth=2, n=100",0.5697998440764748
+AdaBoost,"depth=2, n=300",0.5839723991831863
+AdaBoost,"depth=3, n=100",0.5717651971986425
+AdaBoost,"depth=3, n=300",0.5667748541224151
+Random Forest,"max_depth=8, leaf=1",0.5653965631656467
+Random Forest,"max_depth=8, leaf=3",0.5691610673598899
+Random Forest,"max_depth=8, leaf=5",0.5746404625211913
+Random Forest,"max_depth=12, leaf=1",0.5686958515999665
+Random Forest,"max_depth=12, leaf=3",0.5763931898704583
+Random Forest,"max_depth=12, leaf=5",0.5663881113478099
+Random Forest,"max_depth=None, leaf=1",0.5618195319565636
+Random Forest,"max_depth=None, leaf=3",0.5632387056314737
+Random Forest,"max_depth=None, leaf=5",0.5725729551611524

@@ -1,0 +1,43 @@
+{
+  "n": {
+    "train": 2482,
+    "val": 828,
+    "test": 828
+  },
+  "ada_cfg": {
+    "max_depth": 2,
+    "n_estimators": 300,
+    "learning_rate": 0.5
+  },
+  "rf_cfg": {
+    "n_estimators": 300,
+    "max_depth": 12,
+    "min_samples_leaf": 3
+  },
+  "majority_baseline_test_acc": 0.36594202898550726,
+  "mcnemar_rf_vs_ada": {
+    "rf_only_correct": 81,
+    "ada_only_correct": 76,
+    "p": 0.7495485048794944
+  },
+  "top_mdi": {
+    "runtime": 0.1908,
+    "budget": 0.1199,
+    "release_year": 0.1183,
+    "cast_size": 0.1082,
+    "crew_size": 0.1043,
+    "release_month": 0.0689,
+    "genre_Drama": 0.0632,
+    "genre_Comedy": 0.0302
+  },
+  "top_perm": {
+    "runtime": 0.0755,
+    "genre_Drama": 0.0424,
+    "release_year": 0.0287,
+    "budget": 0.0276,
+    "genre_Thriller": 0.0203,
+    "is_english": 0.0185,
+    "crew_size": 0.0155,
+    "genre_Horror": 0.0129
+  }
+}

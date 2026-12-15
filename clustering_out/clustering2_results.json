@@ -1,0 +1,37 @@
+{
+  "n_films": 3204,
+  "k": 4,
+  "summaries": {
+    "single": {
+      "sizes": {
+        "0": 3201,
+        "1": 1,
+        "2": 1,
+        "3": 1
+      },
+      "silhouette": 0.5043413068995413,
+      "davies_bouldin": 0.31145498524335474,
+      "calinski_harabasz": 10.82605511431333,
+      "ari_vs_kmeans": 0.0011784459122812043,
+      "cut_height": 2.8237752244311958,
+      "cophenetic_corr": 0.6779818945273135
+    },
+    "complete": {
+      "sizes": {
+        "0": 2922,
+        "1": 222,
+        "2": 59,
+        "3": 1
+      },
+      "silhouette": 0.32014533389396843,
+      "davies_bouldin": 0.9521215750134632,
+      "calinski_harabasz": 252.31616665482147,
+      "ari_vs_kmeans": 0.09301537756625385,
+      "cut_height": 11.540997018465099,
+      "cophenetic_corr": 0.5475165189922968
+    }
+  },
+  "ari_single_vs_complete": 0.018778981473629663,
+  "dbscan_noise_in_single_small_clusters_pct": 0.7334963325183375,
+  "dbscan_noise_pct_overall": 12.765293383270912
+}

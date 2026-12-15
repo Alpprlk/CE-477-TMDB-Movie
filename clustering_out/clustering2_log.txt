@@ -1,0 +1,79 @@
+Hierarchical clustering data: 3204 films x 7 features
+Single linkage: cophenetic correlation = 0.6780, last merge height = 6.303
+Complete linkage: cophenetic correlation = 0.5475, last merge height = 14.897
+
+Cluster-count scan
+  linkage  k  silhouette  davies_bouldin  calinski_harabasz  largest_cluster  smallest_cluster  n_clusters_below_1pct
+  single  2       0.707           0.208             18.823             3203                 1                      1
+  single  3       0.524           0.300             12.805             3202                 1                      2
+  single  4       0.504           0.311             10.826             3201                 1                      3
+  single  5       0.429           0.335              9.482             3200                 1                      4
+  single  6       0.424           0.329              9.413             3199                 1                      5
+  single  7       0.424           0.321              9.673             3198                 1                      6
+  single  8       0.420           0.321              9.402             3197                 1                      7
+  single  9       0.399           0.331              8.872             3196                 1                      8
+  single 10       0.399           0.331              8.726             3195                 1                      9
+complete  2       0.707           0.208             18.823             3203                 1                      1
+complete  3       0.354           0.909            269.491             2981                 1                      1
+complete  4       0.320           0.952            252.316             2922                 1                      1
+complete  5       0.174           1.346            410.002             1737                 1                      1
+complete  6       0.165           1.324            342.736             1737                 1                      2
+complete  7       0.166           1.339            344.724             1737                 1                      2
+complete  8       0.155           1.326            302.139             1737                 1                      3
+complete  9       0.156           1.460            295.796             1737                 1                      3
+complete 10       0.157           1.410            289.348             1737                 1                      3
+
+Single linkage cut at k=4: sizes {0: 3201, 1: 1, 2: 1, 3: 1}, silhouette 0.5043, ARI vs K-Means 0.0012
+Centroids (z-scores)
+          log_budget  log_revenue  runtime  release_year  vote_average  log_vote_count  log_popularity
+cluster                                                                                              
+0              0.00         0.00    -0.01          0.00         -0.00            0.00            0.00
+1             -0.11        -2.17    10.85          0.63          0.45           -1.48           -2.43
+2              1.06        -2.34     2.01         -5.66          1.97            0.30            0.54
+3             -2.56        -0.12     5.45         -2.40          0.92           -1.29           -1.64
+Profile (original units)
+          size  share_pct  budget_musd  revenue_musd  runtime_min  release_year  vote_average  vote_count  popularity
+cluster                                                                                                             
+0        3201      99.91        21.13         43.15       110.71       2001.74          6.31      425.05       19.29
+1           1       0.03        18.00          0.87       338.00       2010.00          6.70       50.00        1.14
+2           1       0.03        92.62          0.65       153.00       1927.00          8.00      657.00       32.35
+3           1       0.03         0.60         34.51       225.00       1970.00          7.10       66.00        3.41
+K-Means x single 
+ single     0  1  2  3
+kmeans               
+0        611  0  0  0
+1        288  1  1  1
+2       1317  0  0  0
+3        985  0  0  0
+
+Complete linkage cut at k=4: sizes {0: 2922, 1: 222, 2: 59, 3: 1}, silhouette 0.3201, ARI vs K-Means 0.0930
+Centroids (z-scores)
+          log_budget  log_revenue  runtime  release_year  vote_average  log_vote_count  log_popularity
+cluster                                                                                              
+0              0.12         0.14    -0.02          0.10          0.00            0.15            0.14
+1             -1.39        -1.81    -0.48         -0.67         -0.45           -1.91           -1.81
+2             -0.74        -0.17     2.74         -2.67          1.45           -0.00            0.12
+3             -0.11        -2.17    10.85          0.63          0.45           -1.48           -2.43
+Profile (original units)
+          size  share_pct  budget_musd  revenue_musd  runtime_min  release_year  vote_average  vote_count  popularity
+cluster                                                                                                             
+0        2922      91.20        24.96         55.46       110.36       2003.10          6.32      523.56       21.99
+1         222       6.93         3.07          1.68       100.72       1992.82          5.92       26.41        2.80
+2          59       1.84         7.53         31.98       168.24       1966.42          7.56      424.19       21.72
+3           1       0.03        18.00          0.87       338.00       2010.00          6.70       50.00        1.14
+K-Means x complete 
+ complete     0    1   2  3
+kmeans                    
+0          423  188   0  0
+1          206   34  50  1
+2         1317    0   0  0
+3          976    0   9  0
+
+ARI single vs complete: 0.0188 {'ari_single_vs_complete': 0.018778981473629663, 'dbscan_noise_in_single_small_clusters_pct': 0.7334963325183375, 'dbscan_noise_pct_overall': 12.765293383270912}
+Films outside the largest single-linkage cluster:
+      title  single_cluster  dbscan_label
+    Carlos               1            -1
+Metropolis               2            -1
+ Woodstock               3            -1
+
+Saved results to /home/claude/CE-477-TMDB-Movie/clustering_out and figures to /home/claude/CE-477-TMDB-Movie/figures

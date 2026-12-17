@@ -1,0 +1,168 @@
+{
+  "inputs_sha256": {
+    "data\\tmdb_5000_movies.csv": "1e07d98f14a2f7bc139acbb551edb85d3cf00a56d7ae92e19b5e2b061c2f2995",
+    "data\\tmdb_5000_credits.csv": "9d0050599ff88d40366c4841204b1489862bca346bfa46c20b05a65d14508435",
+    "regression_out\\regression_results.json": "8a50eb274b6ff0cb967c03b5d2d2084ffc975bbbdb15b9b8745dd53c1a5bff4e",
+    "regression_out\\regression_predictions.csv": "42450c347e2b99f79e66ad67a5cfa15bc0487b8d9446fada9071cbd83726f23e",
+    "RegressionFeatureSelection.py": "680c4d07a2a26b02dadef99107c8ab890c6ff57eaec2a7d82b7710d42dc20196"
+  },
+  "versions": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.14",
+    "numpy": "2.5.5",
+    "pandas": "3.0.1",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.0",
+    "matplotlib": "3.11.2"
+  },
+  "targets": {
+    "log10_roi": "log10(revenue / budget), both recorded amounts >= 10000. A gross multiple, not profit.",
+    "weighted_rating": "v/(v+20) * vote_average + 20/(v+20) * C for vote_count v >= 20.",
+    "C": 6.264306428226196,
+    "limitation": "Historical C uses all eligible ratings, including held-out outcomes. This couples the labels across splits. No vote data or C enter the predictors."
+  },
+  "test": "Original random 30% holdouts, already used in Assignment 2. Retrospective comparisons only.",
+  "split": "train_test_split followed by shuffled five-fold KFold on each training partition.",
+  "random_state": 42,
+  "folds": 5,
+  "preprocessing": "Fixed original columns. Zero budget/runtime treated as missing. Median imputation fitted on each fit partition, then log10 budget.",
+  "models": {
+    "Linear Regression": "LinearRegression() with intercept",
+    "Random Forest": {
+      "n_estimators": 300,
+      "max_depth": 12,
+      "min_samples_leaf": 3,
+      "random_state": 42,
+      "n_jobs": -1
+    }
+  },
+  "features": [
+    "budget",
+    "runtime",
+    "cast_size",
+    "crew_size",
+    "release_year",
+    "release_month",
+    "is_english",
+    "genre_Action",
+    "genre_Adventure",
+    "genre_Animation",
+    "genre_Comedy",
+    "genre_Crime",
+    "genre_Documentary",
+    "genre_Drama",
+    "genre_Family",
+    "genre_Fantasy",
+    "genre_Foreign",
+    "genre_History",
+    "genre_Horror",
+    "genre_Music",
+    "genre_Mystery",
+    "genre_Romance",
+    "genre_Science Fiction",
+    "genre_TV Movie",
+    "genre_Thriller",
+    "genre_War",
+    "genre_Western"
+  ],
+  "ablations": {
+    "No budget": [
+      "budget"
+    ],
+    "No cast or crew": [
+      "cast_size",
+      "crew_size"
+    ],
+    "No genres": [
+      "genre_Action",
+      "genre_Adventure",
+      "genre_Animation",
+      "genre_Comedy",
+      "genre_Crime",
+      "genre_Documentary",
+      "genre_Drama",
+      "genre_Family",
+      "genre_Fantasy",
+      "genre_Foreign",
+      "genre_History",
+      "genre_Horror",
+      "genre_Music",
+      "genre_Mystery",
+      "genre_Romance",
+      "genre_Science Fiction",
+      "genre_TV Movie",
+      "genre_Thriller",
+      "genre_War",
+      "genre_Western"
+    ],
+    "No timing": [
+      "release_year",
+      "release_month"
+    ],
+    "No runtime": [
+      "runtime"
+    ],
+    "No language": [
+      "is_english"
+    ]
+  },
+  "mi": {
+    "method": "mutual_info_regression",
+    "n_neighbors": 3,
+    "top_k": [
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "discrete": [
+      "release_month",
+      "is_english",
+      "genre_Action",
+      "genre_Adventure",
+      "genre_Animation",
+      "genre_Comedy",
+      "genre_Crime",
+      "genre_Documentary",
+      "genre_Drama",
+      "genre_Family",
+      "genre_Fantasy",
+      "genre_Foreign",
+      "genre_History",
+      "genre_Horror",
+      "genre_Music",
+      "genre_Mystery",
+      "genre_Romance",
+      "genre_Science Fiction",
+      "genre_TV Movie",
+      "genre_Thriller",
+      "genre_War",
+      "genre_Western"
+    ],
+    "rationale": "Marginal nonlinear association with a continuous target. Mixed discrete and continuous inputs. No interaction or causality claims.",
+    "ranking": "Recomputed on each fold's fitting rows, then on full training data for refit. Constants last, ties by schema order. Fold stability is descriptive."
+  },
+  "selection": "Smallest unweighted mean validation RMSE per target and model. Exact ties by subset order.",
+  "subset_order": [
+    "All 27",
+    "Budget only",
+    "Production",
+    "Content",
+    "Timing",
+    "No budget",
+    "No cast or crew",
+    "No genres",
+    "No timing",
+    "No runtime",
+    "No language",
+    "MI top 5",
+    "MI top 10",
+    "MI top 15",
+    "MI top 20",
+    "MI top 25"
+  ],
+  "delta_rmse": "Subset minus all 27 on the same fold. Positive means worse. SD uses ddof=1.",
+  "test_roles": "archived = original export, full = same-environment refit, selected = CV choice. No test values enter selection. See baseline_reproduction.csv for numerical checks.",
+  "metrics": "R2 is 1 - SSE/SST. corr is Pearson r. MAPE is a fraction. Log ROI MAPE is unstable near zero (revenue near budget), so use RMSE for selection. Suffix _ratio indicates the original revenue/budget scale and only applies to ROI."
+}
